@@ -199,19 +199,93 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 140,
-      "date": "2026-12-27T01:33:34Z",
-      "size": 207749387,
-      "sha256": "cfea720cbeaafe151f4376b99019719cdf09bde76b3b345d4adf6711b0f7f4e9",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-140/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-140",
+      "build": 146,
+      "date": "2026-12-27T08:40:10Z",
+      "size": 207790343,
+      "sha256": "ebda1914ee276c3751d49aebecb9027979f7ba40b3b9c626399d2fcf54fa07ff",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-146/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-146",
       "phone": {
-        "size": 61380852,
-        "sha256": "429ba096b2afd569ba62570ba606fb0dc526d40b42e41ffabdfcd4d4c97fc50d",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-140/CuttleTube-arm64-v8a.apk"
+        "size": 61421808,
+        "sha256": "701f55b9a15a093148d9ead5f8c0c6c51674f4243651a4f142dbdf111ba50f13",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-146/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 146,
+        "date": "2026-12-27T08:40:10Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-146",
+        "items": [
+          {
+            "title": "Several videos at once",
+            "body": "In History and playlists, hold a video down and tap others to pick them. Then add them all to the queue or a playlist, download them, or remove them in one go. Titles in lists are also never translated by mistake any more, and channel pages no longer repeat the channel's name under every video."
+          },
+          {
+            "title": "Tidier playlists",
+            "body": "Your playlists now show how long they take to watch. You can sort them by title, channel or length, and take out everything you've already watched. Both can be undone."
+          },
+          {
+            "title": "Watch later, no account needed",
+            "body": "Save to Watch later now works without signing in. The list is kept on your phone, under Playlists in the You tab."
+          }
+        ]
+      },
+      {
+        "build": 145,
+        "date": "2026-12-27T06:37:49Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-145",
+        "items": [
+          {
+            "title": "History, day by day",
+            "body": "History is now sorted under the day you watched each video, and you can clear just the last hour or just today. Removing a video by mistake can be undone. The keyboard also no longer pops up over your search results."
+          }
+        ]
+      },
+      {
+        "build": 144,
+        "date": "2026-12-27T05:36:21Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-144",
+        "items": [
+          {
+            "title": "Views and dates, said properly",
+            "body": "In languages other than English, the line under every video mixed English with misplaced words. View counts and dates now read the way your language writes them, and titles and channel names are left alone."
+          }
+        ]
+      },
+      {
+        "build": 143,
+        "date": "2026-12-27T04:36:52Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-143",
+        "items": [
+          {
+            "title": "Catch up in order",
+            "body": "Subscriptions are now sorted under Today, Yesterday, This week and so on. The new button at the top shows only today's videos, the ones you haven't watched, the ones you started, or what's live."
+          }
+        ]
+      },
+      {
+        "build": 142,
+        "date": "2026-12-27T03:34:59Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-142",
+        "items": [
+          {
+            "title": "Easier on the eyes",
+            "body": "Titles and buttons on Shorts stay readable over pale videos. In search, the keyboard stays away once your results are up, even after you change the filters."
+          }
+        ]
+      },
+      {
+        "build": 141,
+        "date": "2026-12-27T02:35:33Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-141",
+        "items": [
+          {
+            "title": "Join in on Shorts",
+            "body": "Comments on Shorts now go all the way down, open their replies, and let you write your own when you're signed in. Tap a time in one to jump there. Long lists of replies, here and under other videos, no longer stop at the first few."
+          }
+        ]
+      },
       {
         "build": 140,
         "date": "2026-12-27T01:33:34Z",
@@ -279,72 +353,6 @@
           {
             "title": "Not interested",
             "body": "Tap the three dots on a suggested video or Short and choose Not interested. It makes way at once, with an Undo, and its channel is suggested less each time you do it. This stays on your phone. The same menu can now download a video, too."
-          }
-        ]
-      },
-      {
-        "build": 133,
-        "date": "2026-12-26T18:09:54Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-133",
-        "items": [
-          {
-            "title": "Tidier Shorts and channels",
-            "body": "The buttons on Shorts stay readable on any video. On a channel's page, tap its description to read all of it."
-          }
-        ]
-      },
-      {
-        "build": 132,
-        "date": "2026-12-26T17:13:55Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-132",
-        "items": [
-          {
-            "title": "Find any setting",
-            "body": "Settings has a search box, which works in your language too. Captions and their size are now under Playback."
-          }
-        ]
-      },
-      {
-        "build": 131,
-        "date": "2026-12-26T16:15:03Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-131",
-        "items": [
-          {
-            "title": "Your time, your choice",
-            "body": "Time watched, in the You tab, shows your week. If you like, it can also suggest a break after a long sitting."
-          }
-        ]
-      },
-      {
-        "build": 130,
-        "date": "2026-12-26T15:10:27Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-130",
-        "items": [
-          {
-            "title": "Hear it better",
-            "body": "Sound, in the player's options, can skip the silences in a talk and make quiet videos louder."
-          }
-        ]
-      },
-      {
-        "build": 129,
-        "date": "2026-12-26T14:16:07Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-129",
-        "items": [
-          {
-            "title": "Captions that stay on",
-            "body": "Turn captions on once and the next videos have them too, in the language you picked. Choose from four text sizes."
-          }
-        ]
-      },
-      {
-        "build": 128,
-        "date": "2026-12-26T13:14:03Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-128",
-        "items": [
-          {
-            "title": "Fill the whole screen",
-            "body": "In full screen, spread two fingers to zoom away the black bars, and pinch to see the whole picture again. It remembers which you like."
           }
         ]
       }
@@ -506,14 +514,92 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 83,
-      "date": "2026-12-27T01:01:02Z",
-      "size": 7547840,
-      "sha256": "00c117a57bc8335f9ab08198bc17168ef31fa273d2d87cb15c7bffd82058f3a8",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-83/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-83"
+      "build": 91,
+      "date": "2026-12-27T08:49:32Z",
+      "size": 7481676,
+      "sha256": "9a9491c440b6fd75159ac3e285abdf2b583efc906719c826590c0db304377ab3",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-91/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-91"
     },
     "notes": [
+      {
+        "build": 91,
+        "date": "2026-12-27T08:49:32Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-91",
+        "items": [
+          {
+            "title": "See when an app updates itself",
+            "body": "With daily or weekly updates, a waiting update now says when it goes in."
+          },
+          {
+            "title": "A cuttlefish you can see",
+            "body": "With medium or high contrast turned on in Android, it was dark on a dark sea."
+          }
+        ]
+      },
+      {
+        "build": 88,
+        "date": "2026-12-27T07:20:59Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-88",
+        "items": [
+          {
+            "title": "Choose how often apps update",
+            "body": "Right away, daily or weekly, in Settings. Good for saving data when an app has a new build every few hours."
+          }
+        ]
+      },
+      {
+        "build": 87,
+        "date": "2026-12-27T06:29:03Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-87",
+        "items": [
+          {
+            "title": "Clearer with a screen reader",
+            "body": "Each button on the home screen says which app it's for, and results are read out as they come in."
+          }
+        ]
+      },
+      {
+        "build": 86,
+        "date": "2026-12-27T05:19:29Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-86",
+        "items": [
+          {
+            "title": "A sky over the sea",
+            "body": "The sun crosses the home screen by day, the horizon turns red in the evening, and stars and the moon come out at night. The moon has its real phase."
+          }
+        ]
+      },
+      {
+        "build": 85,
+        "date": "2026-12-27T03:51:44Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-85",
+        "items": [
+          {
+            "title": "Easier to read",
+            "body": "With very large text, buttons move under the words instead of squeezing them."
+          },
+          {
+            "title": "Better in 18 more languages",
+            "body": "Machine translations that made no sense are gone. The main screens are rewritten in Arabic, Bulgarian, Catalan, Chinese, Czech, Danish, Finnish, Greek, Hebrew, Hindi, Hungarian, Indonesian, Norwegian, Persian, Romanian, Slovak, Ukrainian and Vietnamese."
+          }
+        ]
+      },
+      {
+        "build": 84,
+        "date": "2026-12-27T02:36:21Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-84",
+        "items": [
+          {
+            "title": "Fewer notifications",
+            "body": "Turn it on in Settings to hear about waiting updates at most once a day. Updates that go in by themselves then arrive without a sound."
+          },
+          {
+            "title": "Downloads that don't get stuck",
+            "body": "When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was."
+          }
+        ]
+      },
       {
         "build": 83,
         "date": "2026-12-27T01:01:02Z",
@@ -585,72 +671,6 @@
           {
             "title": "Installing while you leave Wi-Fi",
             "body": "Tap Install just as your phone changes networks and it waits a moment instead of giving up. If a download can't go on, it now says plainly why."
-          }
-        ]
-      },
-      {
-        "build": 77,
-        "date": "2026-12-26T14:07:55Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-77",
-        "items": [
-          {
-            "title": "Report a problem",
-            "body": "Every app's page can now report a problem or suggest an idea. It opens GitHub's form with the app, its build, your Android version and your phone already filled in, and nothing is sent until you send it."
-          }
-        ]
-      },
-      {
-        "build": 76,
-        "date": "2026-12-26T13:16:12Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-76",
-        "items": [
-          {
-            "title": "Updates never interrupt you",
-            "body": "An update that installs by itself now waits until you've stopped using the app, so a video, a song or a note isn't cut off. It's downloaded already and goes in soon after. If an app is always in use, you get a notification after a day."
-          }
-        ]
-      },
-      {
-        "build": 75,
-        "date": "2026-12-26T10:53:29Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-75",
-        "items": [
-          {
-            "title": "Told when updates can't arrive",
-            "body": "If your phone blocks Cuttle Apps in the background, saves data or runs out of space, the home screen says so and leads you to what to do. You can put it aside for a month. On tablets, the list now marks the app whose page is open next to it."
-          }
-        ]
-      },
-      {
-        "build": 74,
-        "date": "2026-12-26T09:50:50Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-74",
-        "items": [
-          {
-            "title": "Search every change",
-            "body": "What's new has a search over everything that changed in every app. It shows each change that has your words, with them marked, and the list is now sorted under the day each build came out."
-          }
-        ]
-      },
-      {
-        "build": 73,
-        "date": "2026-12-26T09:12:00Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-73",
-        "items": [
-          {
-            "title": "Five more languages put right",
-            "body": "The main screens are rewritten in Russian, Turkish, Japanese, Korean and Swedish, and Portuguese now reads as it does in Portugal. Hundreds of broken automatic translations are gone from the other languages, which show English there instead."
-          }
-        ]
-      },
-      {
-        "build": 72,
-        "date": "2026-12-26T08:35:07Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-72",
-        "items": [
-          {
-            "title": "Check-up",
-            "body": "Updates not arriving? Settings has a check-up that goes through everything they depend on, from your connection to Android's battery limits, and has a button to fix what's in the way."
           }
         ]
       }
