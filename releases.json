@@ -2,64 +2,97 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 48,
-      "date": "2026-12-25T09:31:04Z",
-      "size": 5628545,
-      "sha256": "a0e978692e2dadd501886ba4c58280153142bfb77602a8f5e9d1992346fd9bcf",
-      "url": "https://github.com/ShoalApps/squill/releases/download/build-48/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/squill/releases/tag/build-48"
+      "build": 52,
+      "date": "2026-12-27T13:13:32Z",
+      "size": 5650773,
+      "sha256": "74b31e32eecc5756ee98d605a046279da0743c42e22f46dc209eebd87e08b910",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-52/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-52"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
-        "size": 57375028,
-        "sha256": "2f5699bc212cd0d83fc8d65416557c2dd51a2617ee7d201fbcfd4e0398c195f3",
+        "size": 57419756,
+        "sha256": "3dcef196e87d81584adc3c2fa75bd1587050cd59d1b5482830b7478adb2319f7",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
-        "size": 66856930,
-        "sha256": "d696f76eaf3d0c597177581a0ddadc34a932e56930f23415fdb1328639eef948",
+        "size": 66928344,
+        "sha256": "7144ade4845a665b716e4ecef1736b20ed26862ec078d3c0c48bff3fa683d1c1",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
         "name": "CuttleNotes-mac.dmg",
-        "size": 63719971,
-        "sha256": "7b4e6c808463875bd032685ea5e37e88c9ae2bf57fc6a8d1ae664876622dfd05",
+        "size": 63782797,
+        "sha256": "8c3af00be7c487f05d678a5bafca0beb08fba284081afbdb4ce3061325335017",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-mac.dmg"
       },
       {
         "name": "CuttleNotes-windows.msi",
-        "size": 63688497,
-        "sha256": "d56b67fe9ce98a12e02b01db581b51f71156d859698e537503fb3a08a9a63821",
+        "size": 63749937,
+        "sha256": "1112b5c8fb301ba14aef4b5546ac36703b28c7444af80c196931b349d83ad103",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
         "name": "Squill-linux.deb",
-        "size": 57375028,
-        "sha256": "2f5699bc212cd0d83fc8d65416557c2dd51a2617ee7d201fbcfd4e0398c195f3",
+        "size": 57419756,
+        "sha256": "3dcef196e87d81584adc3c2fa75bd1587050cd59d1b5482830b7478adb2319f7",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
-        "size": 66856930,
-        "sha256": "d696f76eaf3d0c597177581a0ddadc34a932e56930f23415fdb1328639eef948",
+        "size": 66928344,
+        "sha256": "7144ade4845a665b716e4ecef1736b20ed26862ec078d3c0c48bff3fa683d1c1",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
         "name": "Squill-mac.dmg",
-        "size": 63719971,
-        "sha256": "7b4e6c808463875bd032685ea5e37e88c9ae2bf57fc6a8d1ae664876622dfd05",
+        "size": 63782797,
+        "sha256": "8c3af00be7c487f05d678a5bafca0beb08fba284081afbdb4ce3061325335017",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-mac.dmg"
       },
       {
         "name": "Squill-windows.msi",
-        "size": 63688497,
-        "sha256": "d56b67fe9ce98a12e02b01db581b51f71156d859698e537503fb3a08a9a63821",
+        "size": 63749937,
+        "sha256": "1112b5c8fb301ba14aef4b5546ac36703b28c7444af80c196931b349d83ad103",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
     "notes": [
+      {
+        "build": 52,
+        "date": "2026-12-27T13:13:32Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-52",
+        "items": [
+          {
+            "title": "Templates",
+            "body": "Start notes from your own template: press New, then From a template. On a computer, press Template or Ctrl+Shift+N. Any note in the Templates folder is one, and the date, day, time and title fill themselves in. One called Today starts each new day's note."
+          }
+        ]
+      },
+      {
+        "build": 51,
+        "date": "2026-12-27T12:27:48Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-51",
+        "items": [
+          {
+            "title": "Tidier Settings",
+            "body": "Settings are now in groups of cards, like in the other Cuttle apps: reminders, your notes, your computer, backups, bringing in notes, and about."
+          }
+        ]
+      },
+      {
+        "build": 50,
+        "date": "2026-12-27T11:11:12Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-50",
+        "items": [
+          {
+            "title": "Select several on your computer",
+            "body": "Hold Ctrl (Cmd on a Mac) and click notes, drawings, paintings or presentations, or Shift+click for everything in between. Then move, pin or delete them together. Deleting has Undo. There's a Select button too."
+          }
+        ]
+      },
       {
         "build": 47,
         "date": "2026-12-25T08:51:09Z",
@@ -361,14 +394,51 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 125,
-      "date": "2026-12-26T19:41:54Z",
-      "size": 9441133,
-      "sha256": "dfd31b9ba0c607472b47d6ff2cf7d173b27777c7b702983f5b28363c50e6f10d",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-125/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-125"
+      "build": 128,
+      "date": "2026-12-27T14:12:35Z",
+      "size": 9492825,
+      "sha256": "dadb54f41ca6b2fe2ebf8dca40cab380d02706557aec37c85c02682997d982b8",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-128/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-128"
     },
     "notes": [
+      {
+        "build": 128,
+        "date": "2026-12-27T14:12:35Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-128",
+        "items": [
+          {
+            "title": "Sharper, smoother videos",
+            "body": "Videos now start in the highest quality your screen can show, on mobile data too. While you swipe through Videos, the next ones load ahead so they start straight away. To use less data, turn on Data Saver in Android's settings."
+          }
+        ]
+      },
+      {
+        "build": 127,
+        "date": "2026-12-27T13:07:56Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-127",
+        "items": [
+          {
+            "title": "Look after your things on Lemmy",
+            "body": "Edit or delete your own Lemmy posts and comments, and report or block what you don't want to see. It's all under the three dots. To let someone back in, open Feeds, Lemmy, Blocked on Lemmy."
+          }
+        ]
+      },
+      {
+        "build": 126,
+        "date": "2026-12-27T11:48:20Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-126",
+        "items": [
+          {
+            "title": "Line up podcasts",
+            "body": "Add episodes to Up next and they play one after another, screen off or not. You can put them in the order you like, and the list is kept when you close the app."
+          },
+          {
+            "title": "Hear when someone posts",
+            "body": "Choose the Bluesky accounts whose new posts you want to be told about. Open the menu on the profile of someone you follow, then tap Notify me of new posts."
+          }
+        ]
+      },
       {
         "build": 125,
         "date": "2026-12-26T19:41:54Z",
@@ -467,61 +537,31 @@
             "body": "The words on buttons, tabs and notifications are rewritten in Spanish, French, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Swedish, and translations that made no sense are gone from every language."
           }
         ]
-      },
-      {
-        "build": 116,
-        "date": "2026-12-26T09:12:14Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-116",
-        "items": [
-          {
-            "title": "Whole articles",
-            "body": "When a feed only gives the opening lines, Show the whole article gets the rest from the website and lays it out like any other article, without menus or pop-ups. You can have it happen for every article of a feed."
-          }
-        ]
-      },
-      {
-        "build": 115,
-        "date": "2026-12-26T07:47:33Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-115",
-        "items": [
-          {
-            "title": "Write threads",
-            "body": "Add another post while writing one, as many as you need, and post them all at once. They're sent together, so a thread never stops halfway. Tap any of them to change it first."
-          },
-          {
-            "title": "Share into CuttleFeed",
-            "body": "CuttleFeed is now in Android's share menu. Send it a link, some words, up to four pictures or a video from any app, and a new Bluesky post starts with it."
-          },
-          {
-            "title": "Link previews",
-            "body": "Links in your posts now get a card with the page's title and picture. Take it off with the cross, or delete the link's text and keep the card."
-          }
-        ]
-      },
-      {
-        "build": 113,
-        "date": "2026-12-26T02:20:59Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-113",
-        "items": [
-          {
-            "title": "Post videos",
-            "body": "Add a video of up to 10 minutes to a Bluesky post, with alt text. Large ones are made smaller on your phone first, so they upload faster."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 91,
-      "date": "2026-12-27T08:49:32Z",
-      "size": 7481676,
-      "sha256": "9a9491c440b6fd75159ac3e285abdf2b583efc906719c826590c0db304377ab3",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-91/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-91"
+      "build": 92,
+      "date": "2026-12-27T09:44:07Z",
+      "size": 7481932,
+      "sha256": "93ed832aa367af847f65e31cf2f6160469612a797b764d0a66f5e456c7e6fdf2",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-92/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-92"
     },
     "notes": [
+      {
+        "build": 92,
+        "date": "2026-12-27T09:44:07Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-92",
+        "items": [
+          {
+            "title": "While you were away",
+            "body": "The home screen tells you which apps updated by themselves, and what's new in them."
+          }
+        ]
+      },
       {
         "build": 91,
         "date": "2026-12-27T08:49:32Z",
@@ -656,21 +696,6 @@
           {
             "title": "Send an app without internet",
             "body": "Open an app's page, tap Share, then Send the app itself. It goes straight to a phone nearby with Quick Share or Bluetooth, and Cuttle Apps can send itself too."
-          }
-        ]
-      },
-      {
-        "build": 78,
-        "date": "2026-12-26T19:23:38Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-78",
-        "items": [
-          {
-            "title": "Five languages finished",
-            "body": "Russian, Turkish, Japanese, Korean and Swedish now cover the app pages, the check-up, accounts and error messages as well, instead of falling back to English."
-          },
-          {
-            "title": "Installing while you leave Wi-Fi",
-            "body": "Tap Install just as your phone changes networks and it waits a moment instead of giving up. If a download can't go on, it now says plainly why."
           }
         ]
       }

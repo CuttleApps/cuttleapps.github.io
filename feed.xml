@@ -6,8 +6,71 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-27T08:49:32Z</updated>
+  <updated>2026-12-27T14:12:35Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 128</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-128</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-128"/>
+    <published>2026-12-27T14:12:35Z</published>
+    <updated>2026-12-27T14:12:35Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sharper, smoother videos:&lt;/strong&gt; Videos now start in the highest quality your screen can show, on mobile data too. While you swipe through Videos, the next ones load ahead so they start straight away. To use less data, turn on Data Saver in Android's settings.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 52</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-52</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-52"/>
+    <published>2026-12-27T13:13:32Z</published>
+    <updated>2026-12-27T13:13:32Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Templates:&lt;/strong&gt; Start notes from your own template: press New, then From a template. On a computer, press Template or Ctrl+Shift+N. Any note in the Templates folder is one, and the date, day, time and title fill themselves in. One called Today starts each new day's note.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 127</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-127</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-127"/>
+    <published>2026-12-27T13:07:56Z</published>
+    <updated>2026-12-27T13:07:56Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Look after your things on Lemmy:&lt;/strong&gt; Edit or delete your own Lemmy posts and comments, and report or block what you don't want to see. It's all under the three dots. To let someone back in, open Feeds, Lemmy, Blocked on Lemmy.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 51</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-51</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-51"/>
+    <published>2026-12-27T12:27:48Z</published>
+    <updated>2026-12-27T12:27:48Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tidier Settings:&lt;/strong&gt; Settings are now in groups of cards, like in the other Cuttle apps: reminders, your notes, your computer, backups, bringing in notes, and about.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 126</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-126</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-126"/>
+    <published>2026-12-27T11:48:20Z</published>
+    <updated>2026-12-27T11:48:20Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Line up podcasts:&lt;/strong&gt; Add episodes to Up next and they play one after another, screen off or not. You can put them in the order you like, and the list is kept when you close the app.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hear when someone posts:&lt;/strong&gt; Choose the Bluesky accounts whose new posts you want to be told about. Open the menu on the profile of someone you follow, then tap Notify me of new posts.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 50</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-50</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-50"/>
+    <published>2026-12-27T11:11:12Z</published>
+    <updated>2026-12-27T11:11:12Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Select several on your computer:&lt;/strong&gt; Hold Ctrl (Cmd on a Mac) and click notes, drawings, paintings or presentations, or Shift+click for everything in between. Then move, pin or delete them together. Deleting has Undo. There's a Select button too.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 92</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-92</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-92"/>
+    <published>2026-12-27T09:44:07Z</published>
+    <updated>2026-12-27T09:44:07Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;While you were away:&lt;/strong&gt; The home screen tells you which apps updated by themselves, and what's new in them.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Cuttle Apps build 91</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-91</id>
@@ -216,15 +279,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Long episodes download fully:&lt;/strong&gt; Downloading a long podcast episode carries on when you leave the app, and if you allow notifications, one shows how far it is.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Cuttle Apps build 78</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-78</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-78"/>
-    <published>2026-12-26T19:23:38Z</published>
-    <updated>2026-12-26T19:23:38Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Five languages finished:&lt;/strong&gt; Russian, Turkish, Japanese, Korean and Swedish now cover the app pages, the check-up, accounts and error messages as well, instead of falling back to English.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Installing while you leave Wi-Fi:&lt;/strong&gt; Tap Install just as your phone changes networks and it waits a moment instead of giving up. If a download can't go on, it now says plainly why.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleTube build 134</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-134</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-134"/>
@@ -304,33 +358,6 @@
     <updated>2026-12-26T09:36:27Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Better translations:&lt;/strong&gt; The words on buttons, tabs and notifications are rewritten in Spanish, French, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Swedish, and translations that made no sense are gone from every language.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 116</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-116</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-116"/>
-    <published>2026-12-26T09:12:14Z</published>
-    <updated>2026-12-26T09:12:14Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Whole articles:&lt;/strong&gt; When a feed only gives the opening lines, Show the whole article gets the rest from the website and lays it out like any other article, without menus or pop-ups. You can have it happen for every article of a feed.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 115</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-115</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-115"/>
-    <published>2026-12-26T07:47:33Z</published>
-    <updated>2026-12-26T07:47:33Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Write threads:&lt;/strong&gt; Add another post while writing one, as many as you need, and post them all at once. They're sent together, so a thread never stops halfway. Tap any of them to change it first.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Share into CuttleFeed:&lt;/strong&gt; CuttleFeed is now in Android's share menu. Send it a link, some words, up to four pictures or a video from any app, and a new Bluesky post starts with it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Link previews:&lt;/strong&gt; Links in your posts now get a card with the page's title and picture. Take it off with the cross, or delete the link's text and keep the card.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 113</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-113</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-113"/>
-    <published>2026-12-26T02:20:59Z</published>
-    <updated>2026-12-26T02:20:59Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Post videos:&lt;/strong&gt; Add a video of up to 10 minutes to a Bluesky post, with alt text. Large ones are made smaller on your phone first, so they upload faster.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleNotes build 47</title>
