@@ -199,19 +199,52 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 137,
-      "date": "2026-12-26T22:29:27Z",
-      "size": 207716039,
-      "sha256": "75e08dfb7d6b22c7d4005bc74d51eb261dc72997191b61f889b56a0376b312ac",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-137/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-137",
+      "build": 140,
+      "date": "2026-12-27T01:33:34Z",
+      "size": 207749387,
+      "sha256": "cfea720cbeaafe151f4376b99019719cdf09bde76b3b345d4adf6711b0f7f4e9",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-140/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-140",
       "phone": {
-        "size": 61347504,
-        "sha256": "3bb32a64c0ac735add32d3cedf7b8af45f8dc181d20f6b40b936e305e058316b",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-137/CuttleTube-arm64-v8a.apk"
+        "size": 61380852,
+        "sha256": "429ba096b2afd569ba62570ba606fb0dc526d40b42e41ffabdfcd4d4c97fc50d",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-140/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 140,
+        "date": "2026-12-27T01:33:34Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-140",
+        "items": [
+          {
+            "title": "Say what you're looking for",
+            "body": "The search bar has a microphone. Your phone's own voice app does the listening, so CuttleTube never asks for the microphone. Your past searches also stay exactly as you typed them, whichever language the app is in."
+          }
+        ]
+      },
+      {
+        "build": 139,
+        "date": "2026-12-27T00:27:56Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-139",
+        "items": [
+          {
+            "title": "Fewer words left in English",
+            "body": "Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names."
+          }
+        ]
+      },
+      {
+        "build": 138,
+        "date": "2026-12-26T23:25:23Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-138",
+        "items": [
+          {
+            "title": "Playlists, your way round",
+            "body": "Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next."
+          }
+        ]
+      },
       {
         "build": 137,
         "date": "2026-12-26T22:29:27Z",
@@ -312,39 +345,6 @@
           {
             "title": "Fill the whole screen",
             "body": "In full screen, spread two fingers to zoom away the black bars, and pinch to see the whole picture again. It remembers which you like."
-          }
-        ]
-      },
-      {
-        "build": 127,
-        "date": "2026-12-26T11:57:35Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-127",
-        "items": [
-          {
-            "title": "The player follows your finger",
-            "body": "A short swipe now shrinks or opens the player even if your finger slows before it lifts. Thank you to the person who tested it again."
-          }
-        ]
-      },
-      {
-        "build": 126,
-        "date": "2026-12-26T10:56:10Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-126",
-        "items": [
-          {
-            "title": "A speed for each channel",
-            "body": "In Playback speed, turn on Always for a channel, and all its videos start at that speed. Talks fast, music as it was meant."
-          }
-        ]
-      },
-      {
-        "build": 124,
-        "date": "2026-12-26T09:01:12Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-124",
-        "items": [
-          {
-            "title": "Clearer in your language",
-            "body": "About 150 labels are rewritten in 13 languages, from Spanish to Korean. Elsewhere, broken translations show in English for now."
           }
         ]
       }
@@ -506,14 +506,36 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 81,
-      "date": "2026-12-26T22:50:57Z",
-      "size": 7526836,
-      "sha256": "943526a74cf6f4a5d18e1eff7119f22eed89c224b56224a0638e7b2a4348b872",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-81/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-81"
+      "build": 83,
+      "date": "2026-12-27T01:01:02Z",
+      "size": 7547840,
+      "sha256": "00c117a57bc8335f9ab08198bc17168ef31fa273d2d87cb15c7bffd82058f3a8",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-83/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-83"
     },
     "notes": [
+      {
+        "build": 83,
+        "date": "2026-12-27T01:01:02Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-83",
+        "items": [
+          {
+            "title": "Take your setup to a new phone",
+            "body": "Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file."
+          }
+        ]
+      },
+      {
+        "build": 82,
+        "date": "2026-12-27T00:12:06Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-82",
+        "items": [
+          {
+            "title": "Your apps swim along",
+            "body": "Each app you have gets its own cuttlefish in the sea on the home screen, in its own colour. It leaps while an update is waiting, and a tap opens the app's page."
+          }
+        ]
+      },
       {
         "build": 81,
         "date": "2026-12-26T22:50:57Z",
@@ -629,32 +651,6 @@
           {
             "title": "Check-up",
             "body": "Updates not arriving? Settings has a check-up that goes through everything they depend on, from your connection to Android's battery limits, and has a button to fix what's in the way."
-          }
-        ]
-      },
-      {
-        "build": 71,
-        "date": "2026-12-26T07:34:06Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-71",
-        "items": [
-          {
-            "title": "Choose your icon",
-            "body": "Cuttle Apps' icon now comes in seven colours, from Reef to Deep sea. Pick yours in Settings, under Appearance."
-          },
-          {
-            "title": "Installs wait for you",
-            "body": "If you leave while Android is asking about an install, a notification now leads you back to it."
-          }
-        ]
-      },
-      {
-        "build": 70,
-        "date": "2026-12-26T06:36:00Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-70",
-        "items": [
-          {
-            "title": "New pictures on the app pages",
-            "body": "Each app's page shows what it can do on cards in its own colour, with new pictures of CuttleTube and Cuttle Apps. Tap one to fill the screen, then pinch or tap twice to look closer."
           }
         ]
       }

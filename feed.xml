@@ -6,8 +6,53 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-26T22:50:57Z</updated>
+  <updated>2026-12-27T01:33:34Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 140</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-140</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-140"/>
+    <published>2026-12-27T01:33:34Z</published>
+    <updated>2026-12-27T01:33:34Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Say what you're looking for:&lt;/strong&gt; The search bar has a microphone. Your phone's own voice app does the listening, so CuttleTube never asks for the microphone. Your past searches also stay exactly as you typed them, whichever language the app is in.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 83</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-83</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-83"/>
+    <published>2026-12-27T01:01:02Z</published>
+    <updated>2026-12-27T01:01:02Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Take your setup to a new phone:&lt;/strong&gt; Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 139</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-139</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-139"/>
+    <published>2026-12-27T00:27:56Z</published>
+    <updated>2026-12-27T00:27:56Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer words left in English:&lt;/strong&gt; Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 82</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-82</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-82"/>
+    <published>2026-12-27T00:12:06Z</published>
+    <updated>2026-12-27T00:12:06Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your apps swim along:&lt;/strong&gt; Each app you have gets its own cuttlefish in the sea on the home screen, in its own colour. It leaps while an update is waiting, and a tap opens the app's page.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 138</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-138</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-138"/>
+    <published>2026-12-26T23:25:23Z</published>
+    <updated>2026-12-26T23:25:23Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Playlists, your way round:&lt;/strong&gt; Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Cuttle Apps build 81</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-81</id>
@@ -198,15 +243,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Search your articles:&lt;/strong&gt; Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 127</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-127</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-127"/>
-    <published>2026-12-26T11:57:35Z</published>
-    <updated>2026-12-26T11:57:35Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The player follows your finger:&lt;/strong&gt; A short swipe now shrinks or opens the player even if your finger slows before it lifts. Thank you to the person who tested it again.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 119</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-119</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-119"/>
@@ -214,15 +250,6 @@
     <updated>2026-12-26T11:43:20Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sleep timer for podcasts:&lt;/strong&gt; Have an episode stop by itself after 15, 30, 45 or 60 minutes. The timer is under the episode's controls.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 126</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-126</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-126"/>
-    <published>2026-12-26T10:56:10Z</published>
-    <updated>2026-12-26T10:56:10Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A speed for each channel:&lt;/strong&gt; In Playback speed, turn on Always for a channel, and all its videos start at that speed. Talks fast, music as it was meant.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Cuttle Apps build 75</title>
@@ -279,15 +306,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Five more languages put right:&lt;/strong&gt; The main screens are rewritten in Russian, Turkish, Japanese, Korean and Swedish, and Portuguese now reads as it does in Portugal. Hundreds of broken automatic translations are gone from the other languages, which show English there instead.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 124</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-124</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-124"/>
-    <published>2026-12-26T09:01:12Z</published>
-    <updated>2026-12-26T09:01:12Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Clearer in your language:&lt;/strong&gt; About 150 labels are rewritten in 13 languages, from Spanish to Korean. Elsewhere, broken translations show in English for now.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>Cuttle Apps build 72</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-72</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-72"/>
@@ -304,24 +322,6 @@
     <updated>2026-12-26T07:47:33Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Write threads:&lt;/strong&gt; Add another post while writing one, as many as you need, and post them all at once. They're sent together, so a thread never stops halfway. Tap any of them to change it first.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Share into CuttleFeed:&lt;/strong&gt; CuttleFeed is now in Android's share menu. Send it a link, some words, up to four pictures or a video from any app, and a new Bluesky post starts with it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Link previews:&lt;/strong&gt; Links in your posts now get a card with the page's title and picture. Take it off with the cross, or delete the link's text and keep the card.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 71</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-71</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-71"/>
-    <published>2026-12-26T07:34:06Z</published>
-    <updated>2026-12-26T07:34:06Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Choose your icon:&lt;/strong&gt; Cuttle Apps' icon now comes in seven colours, from Reef to Deep sea. Pick yours in Settings, under Appearance.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Installs wait for you:&lt;/strong&gt; If you leave while Android is asking about an install, a notification now leads you back to it.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 70</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-70</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-70"/>
-    <published>2026-12-26T06:36:00Z</published>
-    <updated>2026-12-26T06:36:00Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New pictures on the app pages:&lt;/strong&gt; Each app's page shows what it can do on cards in its own colour, with new pictures of CuttleTube and Cuttle Apps. Tap one to fill the screen, then pinch or tap twice to look closer.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleFeed build 113</title>
