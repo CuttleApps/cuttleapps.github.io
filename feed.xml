@@ -6,8 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-27T14:12:35Z</updated>
+  <updated>2026-12-27T18:30:23Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 147</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-147</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-147"/>
+    <published>2026-12-27T18:30:23Z</published>
+    <updated>2026-12-27T18:30:23Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A page for your downloads:&lt;/strong&gt; Show all, under Downloads in the You tab, now opens a page of its own. See what takes the most room, how much is left, and remove several at once. Dates such as 7d ago are also written out, in your language.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;All your channels in one list:&lt;/strong&gt; The new button at the top of Subscriptions lists every channel you follow, by name. Search it, change a channel's bell, or unsubscribe. A channel you leave stays there until you close the page, in case it was a mistake.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 93</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-93</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-93"/>
+    <published>2026-12-27T16:25:54Z</published>
+    <updated>2026-12-27T16:25:54Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your week in updates:&lt;/strong&gt; Update history shows how much went in over the last 7 days, and how much data it took.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fireworks:&lt;/strong&gt; Open Cuttle Apps on New Year's Eve and look at the sky over the sea.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 128</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-128</id>
@@ -261,15 +279,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New videos, at a glance:&lt;/strong&gt; A notification about a new video now shows its picture and the channel's, with buttons to add it to your queue or download it without opening the app. Videos you filter out of your feeds, such as Shorts when they're off, no longer notify you.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Cuttle Apps build 79</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-79</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-79"/>
-    <published>2026-12-26T20:03:59Z</published>
-    <updated>2026-12-26T20:03:59Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Send an app without internet:&lt;/strong&gt; Open an app's page, tap Share, then Send the app itself. It goes straight to a phone nearby with Quick Share or Bluetooth, and Cuttle Apps can send itself too.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 125</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-125"/>
@@ -277,15 +286,6 @@
     <updated>2026-12-26T19:41:54Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Long episodes download fully:&lt;/strong&gt; Downloading a long podcast episode carries on when you leave the app, and if you allow notifications, one shows how far it is.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 134</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-134</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-134"/>
-    <published>2026-12-26T19:11:52Z</published>
-    <updated>2026-12-26T19:11:52Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Not interested:&lt;/strong&gt; Tap the three dots on a suggested video or Short and choose Not interested. It makes way at once, with an Undo, and its channel is suggested less each time you do it. This stays on your phone. The same menu can now download a video, too.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleFeed build 124</title>

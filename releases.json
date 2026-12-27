@@ -232,19 +232,34 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 146,
-      "date": "2026-12-27T08:40:10Z",
-      "size": 207790343,
-      "sha256": "ebda1914ee276c3751d49aebecb9027979f7ba40b3b9c626399d2fcf54fa07ff",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-146/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-146",
+      "build": 147,
+      "date": "2026-12-27T18:30:23Z",
+      "size": 207806807,
+      "sha256": "c9169dc16125a6b69708105cc494c7522c4dee315c0f16fd22d42cd15fcb06dd",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-147/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-147",
       "phone": {
-        "size": 61421808,
-        "sha256": "701f55b9a15a093148d9ead5f8c0c6c51674f4243651a4f142dbdf111ba50f13",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-146/CuttleTube-arm64-v8a.apk"
+        "size": 61438272,
+        "sha256": "9ee5c93cdc33b5738ae81c13867c4751a44060089bff9f6ba8249889817ddcc6",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-147/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 147,
+        "date": "2026-12-27T18:30:23Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-147",
+        "items": [
+          {
+            "title": "A page for your downloads",
+            "body": "Show all, under Downloads in the You tab, now opens a page of its own. See what takes the most room, how much is left, and remove several at once. Dates such as 7d ago are also written out, in your language."
+          },
+          {
+            "title": "All your channels in one list",
+            "body": "The new button at the top of Subscriptions lists every channel you follow, by name. Search it, change a channel's bell, or unsubscribe. A channel you leave stays there until you close the page, in case it was a mistake."
+          }
+        ]
+      },
       {
         "build": 146,
         "date": "2026-12-27T08:40:10Z",
@@ -375,17 +390,6 @@
           {
             "title": "New videos, at a glance",
             "body": "A notification about a new video now shows its picture and the channel's, with buttons to add it to your queue or download it without opening the app. Videos you filter out of your feeds, such as Shorts when they're off, no longer notify you."
-          }
-        ]
-      },
-      {
-        "build": 134,
-        "date": "2026-12-26T19:11:52Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-134",
-        "items": [
-          {
-            "title": "Not interested",
-            "body": "Tap the three dots on a suggested video or Short and choose Not interested. It makes way at once, with an Undo, and its channel is suggested less each time you do it. This stays on your phone. The same menu can now download a video, too."
           }
         ]
       }
@@ -543,14 +547,29 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 92,
-      "date": "2026-12-27T09:44:07Z",
-      "size": 7481932,
-      "sha256": "93ed832aa367af847f65e31cf2f6160469612a797b764d0a66f5e456c7e6fdf2",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-92/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-92"
+      "build": 93,
+      "date": "2026-12-27T16:25:54Z",
+      "size": 7483724,
+      "sha256": "2a9ff441f3bf6d806c950dd93f14e9610989ccc735bda570ccd500571f5ef713",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-93/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-93"
     },
     "notes": [
+      {
+        "build": 93,
+        "date": "2026-12-27T16:25:54Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-93",
+        "items": [
+          {
+            "title": "Your week in updates",
+            "body": "Update history shows how much went in over the last 7 days, and how much data it took."
+          },
+          {
+            "title": "Fireworks",
+            "body": "Open Cuttle Apps on New Year's Eve and look at the sky over the sea."
+          }
+        ]
+      },
       {
         "build": 92,
         "date": "2026-12-27T09:44:07Z",
@@ -685,17 +704,6 @@
           {
             "title": "Calmer installs on older phones",
             "body": "On Android 8 and 9, Cuttle Apps could ask you to install an app twice, or say an install didn't finish when it had. It now waits for Android's answer."
-          }
-        ]
-      },
-      {
-        "build": 79,
-        "date": "2026-12-26T20:03:59Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-79",
-        "items": [
-          {
-            "title": "Send an app without internet",
-            "body": "Open an app's page, tap Share, then Send the app itself. It goes straight to a phone nearby with Quick Share or Bluetooth, and Cuttle Apps can send itself too."
           }
         ]
       }
