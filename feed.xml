@@ -6,12 +6,66 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-28T07:37:33Z</updated>
+  <updated>2026-12-28T13:33:34Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleNotes build 56</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-56</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-56"/>
+    <published>2026-12-28T13:33:34Z</published>
+    <updated>2026-12-28T13:33:34Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Undo for deleted folders:&lt;/strong&gt; Delete a folder on your phone by mistake, and Undo puts it back with everything in it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 55</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-55</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-55"/>
+    <published>2026-12-28T12:17:27Z</published>
+    <updated>2026-12-28T12:17:27Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Room for titles on computers:&lt;/strong&gt; In smaller windows, the buttons beside a note's title now fold into a menu, so the title is no longer cut off.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 53</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-53</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-53"/>
+    <published>2026-12-28T10:06:34Z</published>
+    <updated>2026-12-28T10:06:34Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Links finish themselves on computers:&lt;/strong&gt; Type [[ and a few letters of a note's name, then pick it with the arrow keys and Enter, or click it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rename and delete folders on computers:&lt;/strong&gt; Press the dots beside a folder. Links to the notes inside keep working, and deleting has Undo.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidier links on phones:&lt;/strong&gt; Using the [[ button and then picking a note no longer leaves extra brackets behind.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 94</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-94</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-94"/>
+    <published>2026-12-28T09:50:06Z</published>
+    <updated>2026-12-28T09:50:06Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Take a break from updates:&lt;/strong&gt; For 3 days, a week or two, nothing updates by itself and no notifications arrive, for a holiday or exams. It's in Settings, and the cuttlefish sleeps until it's over.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;New pictures of the apps:&lt;/strong&gt; Each app's page shows how it looks today, and CuttleFeed has four pictures instead of one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads that don't get stuck:&lt;/strong&gt; When a connection slows to a trickle, the download carries on over a new one.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 130</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-130</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-130"/>
+    <published>2026-12-28T08:49:25Z</published>
+    <updated>2026-12-28T08:49:25Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Say which language you post in:&lt;/strong&gt; Writing on Lemmy? Tap Language under your post to mark it, so it reaches people who read that language. Some communities only take certain ones, and you're shown just those.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 148</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-148</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-148"/>
+    <published>2026-12-28T08:30:27Z</published>
+    <updated>2026-12-28T08:30:27Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Up next, if you like:&lt;/strong&gt; With Autoplay on, the next video is announced for five seconds when one ends. Tap Play now to skip the wait, or Cancel to stay where you are. It now works in full screen too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Quiet hours:&lt;/strong&gt; Notifications about new videos can wait until morning. Turn on Quiet hours in Settings, under Notifications, and choose when they start and end. Whatever came out meanwhile is announced afterwards.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find it in a long list:&lt;/strong&gt; Playlists on this phone and the Downloads page have a search box once they hold eight videos or more. Type part of a title or a channel's name.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 129</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-129</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-129"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-129"/>
     <published>2026-12-28T07:37:33Z</published>
     <updated>2026-12-28T07:37:33Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -20,7 +74,7 @@
   <entry>
     <title>CuttleTube build 147</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-147</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-147"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-147"/>
     <published>2026-12-27T18:30:23Z</published>
     <updated>2026-12-27T18:30:23Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -29,7 +83,7 @@
   <entry>
     <title>Cuttle Apps build 93</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-93</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-93"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-93"/>
     <published>2026-12-27T16:25:54Z</published>
     <updated>2026-12-27T16:25:54Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -38,7 +92,7 @@
   <entry>
     <title>CuttleFeed build 128</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-128</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-128"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-128"/>
     <published>2026-12-27T14:12:35Z</published>
     <updated>2026-12-27T14:12:35Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -47,7 +101,7 @@
   <entry>
     <title>CuttleNotes build 52</title>
     <id>tag:shoalapps.github.io,2026:squill/build-52</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-52"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-52"/>
     <published>2026-12-27T13:13:32Z</published>
     <updated>2026-12-27T13:13:32Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -56,7 +110,7 @@
   <entry>
     <title>CuttleFeed build 127</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-127</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-127"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-127"/>
     <published>2026-12-27T13:07:56Z</published>
     <updated>2026-12-27T13:07:56Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -65,7 +119,7 @@
   <entry>
     <title>CuttleNotes build 51</title>
     <id>tag:shoalapps.github.io,2026:squill/build-51</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-51"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-51"/>
     <published>2026-12-27T12:27:48Z</published>
     <updated>2026-12-27T12:27:48Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -74,7 +128,7 @@
   <entry>
     <title>CuttleFeed build 126</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-126</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-126"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-126"/>
     <published>2026-12-27T11:48:20Z</published>
     <updated>2026-12-27T11:48:20Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -83,7 +137,7 @@
   <entry>
     <title>CuttleNotes build 50</title>
     <id>tag:shoalapps.github.io,2026:squill/build-50</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-50"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-50"/>
     <published>2026-12-27T11:11:12Z</published>
     <updated>2026-12-27T11:11:12Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -92,7 +146,7 @@
   <entry>
     <title>Cuttle Apps build 92</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-92</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-92"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-92"/>
     <published>2026-12-27T09:44:07Z</published>
     <updated>2026-12-27T09:44:07Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -101,7 +155,7 @@
   <entry>
     <title>Cuttle Apps build 91</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-91</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-91"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-91"/>
     <published>2026-12-27T08:49:32Z</published>
     <updated>2026-12-27T08:49:32Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -110,7 +164,7 @@
   <entry>
     <title>CuttleTube build 146</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-146</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-146"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-146"/>
     <published>2026-12-27T08:40:10Z</published>
     <updated>2026-12-27T08:40:10Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -119,7 +173,7 @@
   <entry>
     <title>Cuttle Apps build 88</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-88</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-88"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-88"/>
     <published>2026-12-27T07:20:59Z</published>
     <updated>2026-12-27T07:20:59Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -128,7 +182,7 @@
   <entry>
     <title>CuttleTube build 145</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-145</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-145"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-145"/>
     <published>2026-12-27T06:37:49Z</published>
     <updated>2026-12-27T06:37:49Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -137,7 +191,7 @@
   <entry>
     <title>Cuttle Apps build 87</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-87</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-87"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-87"/>
     <published>2026-12-27T06:29:03Z</published>
     <updated>2026-12-27T06:29:03Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -146,7 +200,7 @@
   <entry>
     <title>CuttleTube build 144</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-144</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-144"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-144"/>
     <published>2026-12-27T05:36:21Z</published>
     <updated>2026-12-27T05:36:21Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -155,7 +209,7 @@
   <entry>
     <title>Cuttle Apps build 86</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-86</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-86"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-86"/>
     <published>2026-12-27T05:19:29Z</published>
     <updated>2026-12-27T05:19:29Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -164,7 +218,7 @@
   <entry>
     <title>CuttleTube build 143</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-143</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-143"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-143"/>
     <published>2026-12-27T04:36:52Z</published>
     <updated>2026-12-27T04:36:52Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -173,7 +227,7 @@
   <entry>
     <title>Cuttle Apps build 85</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-85</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-85"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-85"/>
     <published>2026-12-27T03:51:44Z</published>
     <updated>2026-12-27T03:51:44Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -182,7 +236,7 @@
   <entry>
     <title>CuttleTube build 142</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-142</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-142"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-142"/>
     <published>2026-12-27T03:34:59Z</published>
     <updated>2026-12-27T03:34:59Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -191,7 +245,7 @@
   <entry>
     <title>Cuttle Apps build 84</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-84</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-84"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-84"/>
     <published>2026-12-27T02:36:21Z</published>
     <updated>2026-12-27T02:36:21Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -200,7 +254,7 @@
   <entry>
     <title>CuttleTube build 141</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-141</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-141"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-141"/>
     <published>2026-12-27T02:35:33Z</published>
     <updated>2026-12-27T02:35:33Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -209,7 +263,7 @@
   <entry>
     <title>CuttleTube build 140</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-140</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-140"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-140"/>
     <published>2026-12-27T01:33:34Z</published>
     <updated>2026-12-27T01:33:34Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -218,7 +272,7 @@
   <entry>
     <title>Cuttle Apps build 83</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-83</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-83"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-83"/>
     <published>2026-12-27T01:01:02Z</published>
     <updated>2026-12-27T01:01:02Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -227,7 +281,7 @@
   <entry>
     <title>CuttleTube build 139</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-139</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-139"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-139"/>
     <published>2026-12-27T00:27:56Z</published>
     <updated>2026-12-27T00:27:56Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -236,7 +290,7 @@
   <entry>
     <title>Cuttle Apps build 82</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-82</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-82"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-82"/>
     <published>2026-12-27T00:12:06Z</published>
     <updated>2026-12-27T00:12:06Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -245,7 +299,7 @@
   <entry>
     <title>CuttleTube build 138</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-138</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-138"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-138"/>
     <published>2026-12-26T23:25:23Z</published>
     <updated>2026-12-26T23:25:23Z</updated>
     <category term="angelfish" label="CuttleTube"/>
@@ -254,7 +308,7 @@
   <entry>
     <title>Cuttle Apps build 81</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-81</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-81"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-81"/>
     <published>2026-12-26T22:50:57Z</published>
     <updated>2026-12-26T22:50:57Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
@@ -263,34 +317,16 @@
   <entry>
     <title>CuttleTube build 137</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-137</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-137"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-137"/>
     <published>2026-12-26T22:29:27Z</published>
     <updated>2026-12-26T22:29:27Z</updated>
     <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shorts without a connection:&lt;/strong&gt; Opening Shorts just as your connection drops could close the app. It now stays open and tells you what's wrong.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A queue you can shape:&lt;/strong&gt; The queue now shows each video's picture and how long it all takes. Drag a video by its handle to move it, shuffle the lot, or save the queue as a playlist. Removed something by mistake? Undo puts it back where it was.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Cuttle Apps build 80</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-80</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-80"/>
-    <published>2026-12-26T21:38:55Z</published>
-    <updated>2026-12-26T21:38:55Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Choose the app's colours:&lt;/strong&gt; Settings has a palette for each icon: Reef, Ocean, Coral, Urchin, Anemone, Kelp and Deep sea, or your wallpaper's colours as before. The widget follows, and phones older than Android 12 finally have a choice.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Calmer installs on older phones:&lt;/strong&gt; On Android 8 and 9, Cuttle Apps could ask you to install an app twice, or say an install didn't finish when it had. It now waits for Android's answer.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 135</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-135</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-135"/>
-    <published>2026-12-26T20:22:33Z</published>
-    <updated>2026-12-26T20:22:33Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New videos, at a glance:&lt;/strong&gt; A notification about a new video now shows its picture and the channel's, with buttons to add it to your queue or download it without opening the app. Videos you filter out of your feeds, such as Shorts when they're off, no longer notify you.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 125</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-125"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-125"/>
     <published>2026-12-26T19:41:54Z</published>
     <updated>2026-12-26T19:41:54Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -299,7 +335,7 @@
   <entry>
     <title>CuttleFeed build 124</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-124</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-124"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-124"/>
     <published>2026-12-26T17:57:19Z</published>
     <updated>2026-12-26T17:57:19Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -308,7 +344,7 @@
   <entry>
     <title>CuttleFeed build 123</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-123</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-123"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-123"/>
     <published>2026-12-26T16:49:36Z</published>
     <updated>2026-12-26T16:49:36Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -317,7 +353,7 @@
   <entry>
     <title>CuttleFeed build 122</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-122</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-122"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-122"/>
     <published>2026-12-26T14:42:21Z</published>
     <updated>2026-12-26T14:42:21Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -326,7 +362,7 @@
   <entry>
     <title>CuttleFeed build 121</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-121</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-121"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-121"/>
     <published>2026-12-26T13:40:26Z</published>
     <updated>2026-12-26T13:40:26Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -335,7 +371,7 @@
   <entry>
     <title>CuttleFeed build 120</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-120</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-120"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-120"/>
     <published>2026-12-26T12:41:33Z</published>
     <updated>2026-12-26T12:41:33Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
@@ -344,25 +380,16 @@
   <entry>
     <title>CuttleFeed build 119</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-119</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-119"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-119"/>
     <published>2026-12-26T11:43:20Z</published>
     <updated>2026-12-26T11:43:20Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sleep timer for podcasts:&lt;/strong&gt; Have an episode stop by itself after 15, 30, 45 or 60 minutes. The timer is under the episode's controls.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleFeed build 118</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-118</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-118"/>
-    <published>2026-12-26T10:45:01Z</published>
-    <updated>2026-12-26T10:45:01Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Listen to podcasts:&lt;/strong&gt; Episodes from your RSS feeds now play in CuttleFeed, with the screen off and while you do something else. Skip, change the speed or pause from the app or Android's own controls. Each episode carries on where you stopped.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleNotes build 47</title>
     <id>tag:shoalapps.github.io,2026:squill/build-47</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-47"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-47"/>
     <published>2026-12-25T08:51:09Z</published>
     <updated>2026-12-25T08:51:09Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -371,7 +398,7 @@
   <entry>
     <title>CuttleNotes build 46</title>
     <id>tag:shoalapps.github.io,2026:squill/build-46</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-46"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-46"/>
     <published>2026-12-25T07:34:22Z</published>
     <updated>2026-12-25T07:34:22Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -380,7 +407,7 @@
   <entry>
     <title>CuttleNotes build 45</title>
     <id>tag:shoalapps.github.io,2026:squill/build-45</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-45"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-45"/>
     <published>2026-12-25T04:50:10Z</published>
     <updated>2026-12-25T04:50:10Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -389,7 +416,7 @@
   <entry>
     <title>CuttleNotes build 44</title>
     <id>tag:shoalapps.github.io,2026:squill/build-44</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-44"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-44"/>
     <published>2026-12-25T04:35:20Z</published>
     <updated>2026-12-25T04:35:20Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -398,7 +425,7 @@
   <entry>
     <title>CuttleNotes build 42</title>
     <id>tag:shoalapps.github.io,2026:squill/build-42</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-42"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-42"/>
     <published>2026-12-25T00:02:00Z</published>
     <updated>2026-12-25T00:02:00Z</updated>
     <category term="squill" label="CuttleNotes"/>
@@ -407,7 +434,7 @@
   <entry>
     <title>CuttleNotes build 40</title>
     <id>tag:shoalapps.github.io,2026:squill/build-40</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-40"/>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-40"/>
     <published>2026-12-24T23:37:37Z</published>
     <updated>2026-12-24T23:37:37Z</updated>
     <category term="squill" label="CuttleNotes"/>
