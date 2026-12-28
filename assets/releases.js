@@ -2,7 +2,7 @@
 
    On any page:  <p data-release="angelfish"></p>
    becomes "Build 100 · 24 December 2026 · 225 MB · What's new", followed by a "Check your download"
-   box with the file's SHA-256. If anything goes wrong it stays empty and out of sight.
+   button that opens the file's SHA-256 over the page. If anything goes wrong it stays empty and out of sight.
    On news.html it also draws the list of changes, in place of the plain links in the page.
 
    Release notes are someone else's text: they only ever go in through textContent. */
@@ -41,34 +41,143 @@
   const main = app => app.latest.phone && ours(app.latest.phone.url) ? app.latest.phone : app.latest;
 
   /* One line about the newest build */
-  function checksum(files) {
-    const sums = files.map(sum).filter(Boolean);
-    return sums.length ? make('details', { className: 'release-check' },
-      make('summary', { textContent: 'Check your download' }), ...sums.flat()) : null;
+  const icons = {
+    print: 'M17.81 4.47c-.08 0-.16-.02-.23-.06C15.66 3.42 14 3 12.01 3c-1.98 0-3.86.47-5.57 1.41-.24.13-.54.04-.68-.2a.506.506 0 0 1 .2-.68C7.82 2.52 9.86 2 12.01 2c2.13 0 3.99.47 6.03 1.52.25.13.34.43.21.67a.49.49 0 0 1-.44.28zM3.5 9.72a.499.499 0 0 1-.41-.79c.99-1.4 2.25-2.5 3.75-3.27C9.98 4.04 14 4.03 17.15 5.65c1.5.77 2.76 1.86 3.75 3.25a.5.5 0 0 1-.12.7c-.23.16-.54.11-.7-.12a9.388 9.388 0 0 0-3.39-2.94c-2.87-1.47-6.54-1.47-9.4.01-1.36.7-2.5 1.7-3.4 2.96-.08.14-.23.21-.39.21zm6.25 12.07a.47.47 0 0 1-.35-.15c-.87-.87-1.34-1.43-2.01-2.64-.69-1.23-1.05-2.73-1.05-4.34 0-2.97 2.54-5.39 5.66-5.39s5.66 2.42 5.66 5.39c0 .28-.22.5-.5.5s-.5-.22-.5-.5c0-2.42-2.09-4.39-4.66-4.39s-4.66 1.97-4.66 4.39c0 1.44.32 2.77.93 3.85.64 1.15 1.08 1.64 1.85 2.42.19.2.19.51 0 .71-.11.1-.24.15-.37.15zm7.17-1.85c-1.19 0-2.24-.3-3.1-.89-1.49-1.01-2.38-2.65-2.38-4.39 0-.28.22-.5.5-.5s.5.22.5.5c0 1.41.72 2.74 1.94 3.56.71.48 1.54.71 2.54.71.24 0 .64-.03 1.04-.1.27-.05.53.13.58.41.05.27-.13.53-.41.58-.57.11-1.07.12-1.21.12zM14.91 22c-.04 0-.09-.01-.13-.02-1.59-.44-2.63-1.03-3.72-2.1a7.297 7.297 0 0 1-2.17-5.22c0-1.62 1.38-2.94 3.08-2.94s3.08 1.32 3.08 2.94c0 1.07.93 1.94 2.08 1.94s2.08-.87 2.08-1.94c0-3.77-3.25-6.83-7.25-6.83-2.84 0-5.44 1.58-6.61 4.03-.39.81-.59 1.76-.59 2.8 0 .78.07 2.01.67 3.61.1.26-.03.55-.29.64-.26.1-.55-.04-.64-.29a11.14 11.14 0 0 1-.73-3.96c0-1.2.23-2.29.68-3.24 1.33-2.79 4.28-4.6 7.51-4.6 4.55 0 8.25 3.51 8.25 7.83 0 1.62-1.38 2.94-3.08 2.94s-3.08-1.32-3.08-2.94c0-1.07-.93-1.94-2.08-1.94s-2.08.87-2.08 1.94c0 1.71.66 3.31 1.87 4.51.95.94 1.86 1.46 3.27 1.85.27.07.42.35.35.61-.05.23-.26.38-.47.38z',
+    copy: 'M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z',
+    done: 'M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z',
+    close: 'M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z',
+  };
+  function svg(viewBox, className, ...paths) {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    el.setAttribute('viewBox', viewBox);
+    el.setAttribute('class', className);
+    el.setAttribute('aria-hidden', 'true');
+    for (const d of paths) {
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', d);
+      el.append(path);
+    }
+    return el;
   }
-  function sum({ sha256, url }) {
-    if (!/^[0-9a-f]{64}$/.test(sha256)) return null;
+  const icon = name => svg('0 0 24 24', `check-icon check-icon-${name}`, icons[name]);
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.motion === 'off';
+
+  /* "Check your download": a button that flows open into a sheet over the page, so nothing below it moves. */
+  function checksum(files, app) {
+    const good = files.filter(({ sha256 }) => /^[0-9a-f]{64}$/.test(sha256));
+    if (!good.length) return null;
+    const button = make('button', { type: 'button', className: 'release-check' }, icon('print'), 'Check your download');
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.addEventListener('click', () => openCheck(button, good, app));
+    return button;
+  }
+
+  /* Two waves, each drawn twice as wide as the sheet and repeating, so they can drift sideways without a seam. */
+  function waves() {
+    const wave = (y, h) => `M0 ${y}` + `q50 ${-h} 100 0t100 0`.repeat(8) + 'V60H0Z';
+    return make('div', { className: 'check-waves' },
+      svg('0 0 1600 60', 'check-wave', wave(26, 26)), svg('0 0 1600 60', 'check-wave', wave(38, 20)));
+  }
+  function drift(dialog) {
+    if (still()) return;
+    // They slow down and stop within five seconds, so nothing keeps moving beside the codes.
+    dialog.querySelectorAll('.check-wave').forEach((el, i) => el.animate(
+      { transform: i ? ['translateX(0)', 'translateX(-50%)'] : ['translateX(-50%)', 'translateX(0)'] },
+      { duration: 4800, easing: 'cubic-bezier(.15, .6, .3, 1)' }));
+  }
+
+  function openCheck(button, files, app) {
+    const title = make('h2', { id: 'check-title', textContent: 'Check your download' });
+    const shut = make('button', { type: 'button', className: 'check-close' }, icon('close'));
+    shut.setAttribute('aria-label', 'Close');
+    const dialog = make('dialog', { className: 'check' }, make('div', { className: 'check-inside' },
+      make('header', {}, make('div', {}, title, make('p', { textContent: `${app.name}, build ${app.latest.build}` })), shut, waves()),
+      make('div', { className: 'check-body' },
+        make('p', {}, 'Every file has its own code, called a SHA-256. If the code of your file is the same as the one here, it’s exactly the file we published. ',
+          make('a', { href: new URL('help.html#checksum', root).href, textContent: 'How to find your file’s code' })),
+        ...files.map(file => sum(file, files.length > 1 && (file === files[0] ? 'For most phones' : 'For every device'), dialogDrift)))));
+    function dialogDrift() { drift(dialog); }
+    dialog.setAttribute('aria-labelledby', title.id);
+    document.body.append(dialog);
+    dialog.showModal();
+
+    /* The sheet starts as the button, in its place and at its size, and grows from there. */
+    const frames = () => {
+      const from = button.getBoundingClientRect();
+      const to = dialog.getBoundingClientRect();
+      const x = from.x + from.width / 2 - to.x - to.width / 2;
+      const y = from.y + from.height / 2 - to.y - to.height / 2;
+      const inset = `inset(${Math.max(0, (to.height - from.height) / 2)}px ${Math.max(0, (to.width - from.width) / 2)}px round ${from.height / 2}px)`;
+      return [
+        { transform: `translate(${x}px, ${y}px)`, clipPath: inset },
+        { transform: 'none', clipPath: `inset(0px 0px round ${getComputedStyle(dialog).borderRadius})` },
+      ];
+    };
+    const easing = 'cubic-bezier(.2, 0, 0, 1)';
+    if (!still()) {
+      dialog.animate(frames(), { duration: 550, easing });
+      dialog.animate({ opacity: [0, 1] }, { duration: 550, easing, pseudoElement: '::backdrop' });
+      dialog.firstChild.animate({ opacity: [0, 1] }, { duration: 250, delay: 80, fill: 'backwards' });
+      drift(dialog);
+    }
+
+    let closing = false;
+    const close = async () => {
+      if (closing) return;
+      closing = true;
+      if (!still() && button.isConnected) {
+        const how = { duration: 300, easing, fill: 'forwards' };
+        dialog.firstChild.animate({ opacity: [1, 0] }, { duration: 220, fill: 'forwards' });
+        dialog.animate({ opacity: [1, 0] }, { ...how, pseudoElement: '::backdrop' });
+        await dialog.animate(frames().reverse(), how).finished.catch(() => {});
+      }
+      dialog.close();
+    };
+    shut.addEventListener('click', close);
+    dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
+    dialog.addEventListener('click', event => { if (event.target === dialog) close(); });
+    dialog.addEventListener('close', () => dialog.remove());
+  }
+
+  function sum({ sha256, url }, label, onCopy) {
     const file = url.split('/').pop();
-    const code = make('code', { textContent: sha256 });
-    const said = make('span', { className: 'release-said' });
+    // In groups of four, which are much easier to compare by eye.
+    const code = make('code', {}, ...sha256.match(/.{4}/g).map((four, i) => {
+      const group = make('span', { textContent: four });
+      group.style.setProperty('--i', i);
+      return group;
+    }));
+    // Selected by hand, it still copies as one unbroken code.
+    code.addEventListener('copy', event => {
+      if (getSelection().toString().replace(/\s/g, '') !== sha256) return;
+      event.clipboardData.setData('text/plain', sha256);
+      event.preventDefault();
+    });
+    const word = make('span', { textContent: 'Copy' });
+    const said = make('span', { className: 'check-hidden' });
     said.setAttribute('role', 'status');
-    const copy = make('button', { type: 'button', textContent: 'Copy' });
-    copy.setAttribute('aria-label', `Copy the SHA-256 of ${file}`);
+    const copy = make('button', { type: 'button', className: 'check-copy' }, icon('copy'), icon('done'), word,
+      make('span', { className: 'check-hidden', textContent: ` the code for ${file}` }));
+    const box = make('section', { className: 'check-file' },
+      make('div', { className: 'check-name' }, make('div', {}, label && make('h3', { textContent: label }), make('p', { textContent: file })), copy, said), code);
+    let timer;
     copy.addEventListener('click', async () => {
+      let done = true;
       try {
         await navigator.clipboard.writeText(sha256);
-        said.textContent = 'Copied';
       } catch {
         // No clipboard here: select it, ready to copy by hand.
         getSelection().selectAllChildren(code);
-        said.textContent = 'Selected, ready to copy';
+        done = false;
       }
-      setTimeout(() => { said.textContent = ''; }, 4000);
+      clearTimeout(timer);
+      box.classList.toggle('copied', done);
+      word.textContent = done ? 'Copied' : 'Selected';
+      said.textContent = done ? 'Copied' : 'Selected, ready to copy';
+      if (done) onCopy();
+      timer = setTimeout(() => { box.classList.remove('copied'); word.textContent = 'Copy'; said.textContent = ''; }, 3000);
     });
-    return [
-      make('p', { textContent: `The SHA-256 of ${file} should be exactly this:` }),
-      code,
-      make('div', { className: 'release-copy' }, copy, said)];
+    return box;
   }
   function fill(el, app, slug) {
     const { build, date: iso, url } = app.latest;
@@ -87,7 +196,7 @@
     const every = file !== app.latest && make('p', { className: 'release-every' },
       'This one is for most phones. If it won’t install, ',
       link(url, `get the one for every device (${size(app.latest.size)})`), '.');
-    const extra = [every, checksum(every ? [file, app.latest] : [file])].filter(Boolean);
+    const extra = [every, checksum(every ? [file, app.latest] : [file], app)].filter(Boolean);
     // A paragraph can't hold these, so they go straight after it.
     el.localName === 'p' ? el.after(...extra) : el.append(...extra);
   }
