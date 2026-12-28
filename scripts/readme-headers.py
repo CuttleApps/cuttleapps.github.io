@@ -49,7 +49,7 @@ def discover(org,local=None):
         apps.append({'slug':slug,'name':name,'description':meta.get('description',f'{name}: a Cuttle app for Android.'),'paths':''.join(paths),
             'back':plain(colours.get('icon_bg')),'seed':plain(colours.get('icon_shape'))})
     if not apps:raise ValueError('No Android apps found; refusing to replace the catalogue')
-    return sorted(apps,key=lambda a:(a['slug']!='shoal',a['name'].casefold()))
+    return sorted(apps,key=lambda a:(a['slug'] not in('cuttleapps','shoal'),a['name'].casefold()))
 
 def tone(seed,light,chroma):
     """A light or dark tone of a colour, like a Material You palette. A grey stays grey."""
@@ -86,7 +86,7 @@ def render(app,dark=False):
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--org',default=os.environ.get('GITHUB_REPOSITORY_OWNER','ShoalApps'));parser.add_argument('--local-root',type=Path);args=parser.parse_args()
     apps=discover(args.org,args.local_root);out=ROOT/'assets/readme';out.mkdir(parents=True,exist_ok=True)
-    shoal=next(a for a in apps if a['slug']=='shoal')
+    shoal=next(a for a in apps if a['slug'] in('cuttleapps','shoal'))
     family=dict(shoal,slug='shoalapps.github.io',description='Free, open-source Android apps for YouTube, Bluesky and notes')
     # READMEs show the first of these, or the second to people who use GitHub's dark theme.
     for app in [*apps,family]:

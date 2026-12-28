@@ -75,7 +75,7 @@ def switch(x, y, on):
 
 
 def status():
-    return t(24, 32, "10:00", 14, "s", 500) + i("wifi", 326, 18, "s", 18) + i("signal", 346, 18, "s", 18) + i("battery", 366, 18, "s", 18)
+    return t(24, 32, "10:00", 14, "s now", 500) + i("wifi", 326, 18, "s", 18) + i("signal", 346, 18, "s", 18) + i("battery", 366, 18, "s", 18)
 
 
 def bar():
@@ -255,7 +255,7 @@ def feed_article():
     out = status() + i("back", 18, 72, "s") + t(58, 90, "The Garden Letter", 17, "s", 500) + i("text", 280, 72, "s") + i("share", 326, 72, "s") + i("open", 372, 72, "s")
     for n, line in enumerate(("What to plant in January,", "even if the ground", "is frozen")):
         out += t(20, 152 + n * 36, line, 28, "s", 700)
-    out += t(20, 254, "2 January 2027", 14, "v") + shrink(art_plant(), 20, 274, 372, 190, 18)
+    out += t(20, 254, "2 January 2027", 14, "v today") + shrink(art_plant(), 20, 274, 372, 190, 18)
     for n, line in enumerate(words):
         out += t(20, 500 + n * 29, line, 17.5, "s")
     for n, line in enumerate(more):

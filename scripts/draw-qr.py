@@ -31,8 +31,9 @@ for y, row in enumerate(grid):
 host = re.sub(r'^https?://|/$', '', address)
 svg = (f'<svg viewBox="-4 -4 {size + 8} {size + 8}" role="img" aria-label="QR code for {host}">'
        f'<path fill="currentColor" shape-rendering="crispEdges" d="{path}"/>'
-       f'<use href="#cookie" fill="#006b5e" transform="translate({middle} {middle}) scale(4.2)"/>'
-       f'<svg x="{middle - 3.9}" y="{middle - 3.9}" width="7.8" height="7.8" viewBox="26 26 56 56" fill="#fff"><use href="#cuttle-apps"/></svg></svg>')
+       f'<g transform="translate({middle} {middle})"><g class="qr-breath"><g class="qr-cookie"><use href="#cookie" transform="scale(4.2)"/></g></g></g>'
+       f'<svg class="qr-fish" x="{middle - 3.9}" y="{middle - 3.9}" width="7.8" height="7.8" viewBox="26 26 56 56">'
+       + ''.join(f'<use href="#{app}"/>' for app in ('cuttle-apps', 'cuttletube', 'cuttlefeed', 'cuttlenotes')) + '</svg></svg>')
 page = Path(__file__).parent.parent / 'index.html'
 text, found = re.subn(r'(<div class="phone-code">)<svg.*?</svg>(?=<p>)', lambda m: m[1] + svg, page.read_text(), flags=re.S)
 if found != 1:

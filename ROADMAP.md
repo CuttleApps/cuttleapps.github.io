@@ -15,15 +15,15 @@ What's done and what's planned across the apps, most important first.
 
 | Project | Work | Status |
 | --- | --- | --- |
-| [CuttleTube](https://github.com/ShoalApps/angelfish) | Verify playback, queue transitions and offline audio on real devices across network conditions. | Planned |
-| [CuttleFeed](https://github.com/ShoalApps/butterflyfish) | Verify reply drafts and moderation against live Bluesky accounts. | Planned |
-| [CuttleFeed](https://github.com/ShoalApps/butterflyfish) | Make X faster and as native as Bluesky, and keep following upstream changes to both services. | In development |
-| [CuttleNotes](https://github.com/ShoalApps/squill) | Test stylus pressure, palm rejection and graph linking on real hardware. Cover zoomed graphs and nearby drop targets. | Planned |
-| [CuttleNotes](https://github.com/ShoalApps/squill) | Test device sync, encrypted note recovery and reminder delivery across real devices and reboots. | Planned |
+| [CuttleTube](https://github.com/ShoalApps/cuttletube) | Verify playback, queue transitions and offline audio on real devices across network conditions. | Planned |
+| [CuttleFeed](https://github.com/ShoalApps/cuttlefeed) | Verify reply drafts and moderation against live Bluesky accounts. | Planned |
+| [CuttleFeed](https://github.com/ShoalApps/cuttlefeed) | Make X faster and as native as Bluesky, and keep following upstream changes to both services. | In development |
+| [CuttleNotes](https://github.com/ShoalApps/cuttlenotes) | Test stylus pressure, palm rejection and graph linking on real hardware. Cover zoomed graphs and nearby drop targets. | Planned |
+| [CuttleNotes](https://github.com/ShoalApps/cuttlenotes) | Test device sync, encrypted note recovery and reminder delivery across real devices and reboots. | Planned |
 
 ## CuttleFeed parity
 
-Follow the [feature parity tracker](https://github.com/ShoalApps/butterflyfish/blob/main/compat/FEATURES.md) for Bluesky and X coverage.
+Follow the [feature parity tracker](https://github.com/ShoalApps/cuttlefeed/blob/main/compat/FEATURES.md) for Bluesky and X coverage.
 
 - Search: Independent Posts and People loading, Top and Latest sorting, automatic paging, and retry. NSFW-only paging scans through pages without matches. People search also loads more automatically and keeps its scroll position when switching tabs.
 - Notifications: Filter the inbox by activity type and mark notifications as read from All.
