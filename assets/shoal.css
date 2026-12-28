@@ -2,6 +2,9 @@
      <link rel="stylesheet" href="https://shoalapps.github.io/assets/shoal.css">
    Change a colour or a size here and it changes everywhere. Pages only add layout of their own. */
 
+/* Google Sans Flex (SIL Open Font License, see fonts/OFL.txt), cut down to the letters used here. */
+@font-face { font-family: "Google Sans Flex"; src: url("fonts/google-sans-flex.woff2") format("woff2"); font-weight: 1 1000; font-display: swap; }
+
 :root {
   color-scheme: light dark;
 
@@ -25,37 +28,33 @@
   --emphasized: cubic-bezier(.2, 0, 0, 1);
 
   /* Palette: sea green. palette.js swaps these for a full Material You scheme. */
-  --primary: #006b5e; --on-primary: #ffffff;
-  --primary-container: #9ff2e2; --on-primary-container: #005047;
-  --secondary-container: #cae6de; --on-secondary-container: #334b46;
-  --tertiary-container: #5b7890; --on-tertiary-container: #ffffff;
-  --surface: #f4fbf8; --on-surface: #171d1b; --on-surface-variant: #3f4946;
-  --surface-container-low: #eff5f2; --surface-container: #e9efec;
-  --surface-container-high: #e3eae7; --surface-container-highest: #dde4e1;
-  --outline: #6d7774; --outline-variant: #bec9c5;
-  --abyss: #112b29; --deep-start: #234540; --foam: #e6faf5;
+  --primary: #105c52; --on-primary: #f3fffc; --primary-container: #98f2e1; --on-primary-container: #061714;
+  --secondary-container: #c2ece3; --on-secondary-container: #081a17; --tertiary-container: #184d6b;
+  --on-tertiary-container: #f3fffc; --tertiary-soft: #c0e4fd; --on-tertiary-soft: #0c1d27; --hero: #105c52;
+  --on-hero: #ecfffb; --surface: #f3fcfa; --on-surface: #0b1412; --on-surface-variant: #182522;
+  --surface-container-low: #e9f7f4; --surface-container: #e0f1ed; --surface-container-high: #d8ebe7;
+  --surface-container-highest: #d0e5e0; --outline: #53615e; --outline-variant: #a2b2ae; --abyss: #051814;
+  --deep-start: #18342f; --foam: #edf8f5;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --primary: #83d5c6; --on-primary: #003730;
-    --primary-container: #005047; --on-primary-container: #9ff2e2;
-    --secondary-container: #354e49; --on-secondary-container: #cde8e1;
-    --tertiary-container: #7794ad; --on-tertiary-container: #000000;
-    --surface: #0e1513; --on-surface: #dde4e1; --on-surface-variant: #bec9c5;
-    --surface-container-low: #171d1b; --surface-container: #1b211f;
-    --surface-container-high: #252b2a; --surface-container-highest: #303634;
-    --outline: #899390; --outline-variant: #3f4946;
+    --primary: #58ddc9; --on-primary: #0d1916; --primary-container: #073c34; --on-primary-container: #daf1ec;
+    --secondary-container: #194039; --on-secondary-container: #d7eee9; --tertiary-container: #8abfe2;
+    --on-tertiary-container: #081210; --tertiary-soft: #073750; --on-tertiary-soft: #daeffd; --hero: #0f473f;
+    --on-hero: #ecfffb; --surface: #0b1110; --on-surface: #e5f2ef; --on-surface-variant: #cfdfdb;
+    --surface-container-low: #0e1816; --surface-container: #121f1c; --surface-container-high: #172623;
+    --surface-container-highest: #1d2e2b; --outline: #849390; --outline-variant: #3d4b48; --abyss: #000806;
+    --deep-start: #04201b; --foam: #edf8f5;
   }
 }
 :root[data-theme="dark"] {
-  --primary: #83d5c6; --on-primary: #003730;
-  --primary-container: #005047; --on-primary-container: #9ff2e2;
-  --secondary-container: #354e49; --on-secondary-container: #cde8e1;
-  --tertiary-container: #7794ad; --on-tertiary-container: #000000;
-  --surface: #0e1513; --on-surface: #dde4e1; --on-surface-variant: #bec9c5;
-  --surface-container-low: #171d1b; --surface-container: #1b211f;
-  --surface-container-high: #252b2a; --surface-container-highest: #303634;
-  --outline: #899390; --outline-variant: #3f4946;
+  --primary: #58ddc9; --on-primary: #0d1916; --primary-container: #073c34; --on-primary-container: #daf1ec;
+  --secondary-container: #194039; --on-secondary-container: #d7eee9; --tertiary-container: #8abfe2;
+  --on-tertiary-container: #081210; --tertiary-soft: #073750; --on-tertiary-soft: #daeffd; --hero: #0f473f;
+  --on-hero: #ecfffb; --surface: #0b1110; --on-surface: #e5f2ef; --on-surface-variant: #cfdfdb;
+  --surface-container-low: #0e1816; --surface-container: #121f1c; --surface-container-high: #172623;
+  --surface-container-highest: #1d2e2b; --outline: #849390; --outline-variant: #3d4b48; --abyss: #000806;
+  --deep-start: #04201b; --foam: #edf8f5;
 }
 
 /* Base */
@@ -63,16 +62,16 @@
 html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body {
   margin: 0; overflow-x: clip;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "Google Sans Flex", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-size: var(--text); line-height: 1.6;
   background: var(--surface); color: var(--on-surface);
 }
 p { margin: 0 0 1.1em; max-width: var(--measure); overflow-wrap: break-word; }
 p:last-child { margin-bottom: 0; }
-h1, h2, h3 { margin: 0; font-weight: 750; text-wrap: balance; }
-h1 { font-size: var(--heading-1); line-height: 1.04; letter-spacing: -.03em; }
-h2 { font-size: var(--heading-2); line-height: 1.1; letter-spacing: -.025em; }
-h3 { font-size: var(--heading-3); line-height: 1.2; letter-spacing: -.012em; }
+h1, h2, h3 { margin: 0; font-weight: 560; font-variation-settings: "ROND" 100; text-wrap: balance; }
+h1 { font-size: var(--heading-1); line-height: 1.04; letter-spacing: -.02em; }
+h2 { font-size: var(--heading-2); line-height: 1.1; letter-spacing: -.015em; }
+h3 { font-size: var(--heading-3); line-height: 1.2; letter-spacing: -.005em; }
 em { font-style: normal; color: var(--primary); }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
@@ -91,7 +90,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .btn:hover { text-decoration: underline; text-underline-offset: 4px; }
 .btn.filled { background: var(--primary); color: var(--on-primary); }
 .btn.tonal { background: var(--secondary-container); color: var(--on-secondary-container); }
-.brand { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 22px; font-weight: 750; letter-spacing: -.02em; text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 22px; font-weight: 600; font-variation-settings: "ROND" 100; letter-spacing: -.01em; text-decoration: none; }
 .brand svg { width: 32px; height: 32px; pointer-events: none; }
 .skip-link { position: fixed; top: 10px; left: 10px; z-index: 100; padding: 12px; background: var(--surface); transform: translateY(-160%); }
 .skip-link:focus { transform: none; }

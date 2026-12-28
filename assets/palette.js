@@ -29,13 +29,15 @@ export function palette(seed, dark) {
   const t=(light,night,C=.035,h=hue)=>tone(dark?night:light,C,h);
   return {
     'primary':t(.43,.82,.12), 'on-primary':t(.99,.20,.018),
-    'primary-container':t(.90,.30,.065), 'on-primary-container':t(.19,.94,.025),
-    'secondary-container':t(.90,.31,.035), 'on-secondary-container':t(.20,.93,.025),
+    'primary-container':t(.90,.32,.09), 'on-primary-container':t(.19,.94,.025),
+    'secondary-container':t(.91,.34,.045), 'on-secondary-container':t(.20,.93,.025),
     'tertiary-container':t(.40,.78,.075,hue+1), 'on-tertiary-container':t(.99,.17,.015),
-    'surface':t(.985,.16,.009), 'on-surface':t(.18,.95,.014),
+    'tertiary-soft':t(.90,.32,.075,hue+1), 'on-tertiary-soft':t(.22,.94,.03,hue+1),
+    'hero':dark?tone(.36,.11):tone(.43,.12), 'on-hero':tone(.985,.02),
+    'surface':t(.985,.17,.010), 'on-surface':t(.18,.95,.014),
     'on-surface-variant':t(.25,.89,.018),
-    'surface-container-low':t(.96,.19,.012), 'surface-container':t(.94,.21,.014),
-    'surface-container-high':t(.92,.24,.015), 'surface-container-highest':t(.90,.27,.016),
+    'surface-container-low':t(.965,.20,.016), 'surface-container':t(.945,.225,.019),
+    'surface-container-high':t(.925,.255,.021), 'surface-container-highest':t(.905,.285,.023),
     'outline':t(.48,.65,.018), 'outline-variant':t(.75,.40,.018),
     'abyss':tone(dark?.12:.19,.027), 'deep-start':tone(dark?.22:.30,.035),
     'foam':tone(.97,.012)
