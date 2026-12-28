@@ -77,6 +77,9 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em;
 a:hover { text-decoration-thickness: 2px; }
 button { font: inherit; cursor: pointer; }
 a, button { -webkit-tap-highlight-color: transparent; }
+/* A slightly long press on a button would otherwise select its words, or the nearest ones, and bring up a phone's Copy bar. */
+button, summary, .btn, .bar, .rail, .check-pick { -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+button, summary { -webkit-touch-callout: none; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 /* Parts */
