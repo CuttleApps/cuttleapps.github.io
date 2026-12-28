@@ -6,8 +6,35 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-28T13:33:34Z</updated>
+  <updated>2026-12-28T17:42:19Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleNotes build 57</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-57</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57"/>
+    <published>2026-12-28T17:42:19Z</published>
+    <updated>2026-12-28T17:42:19Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Much simpler to use:&lt;/strong&gt; Press New note and write, on your phone or computer. The first words become the note's name, and everything else has moved into the ⋮ menu, the graph included.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Real tick boxes while you write:&lt;/strong&gt; Checklists show boxes you can tap or click, and headings, bold and lists look finished as you type them. Your files stay the same underneath.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Undo when you delete:&lt;/strong&gt; Deleted a note or a whole folder by mistake? Undo puts it back.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 96</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-96</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-96"/>
+    <published>2026-12-28T17:34:01Z</published>
+    <updated>2026-12-28T17:34:01Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A new look:&lt;/strong&gt; Cuttle Apps now looks like its website, with bigger words, rounder panels and more colour.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;App pictures that match your phone:&lt;/strong&gt; The screens on each app's page are drawn in your own colours, with your phone's time, battery and signal.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Every download is checked:&lt;/strong&gt; Before installing, Cuttle Apps compares the file with the checksum on GitHub. One that doesn't match is deleted, and the app's page shows the result.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 95</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-95</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-95"/>
+    <published>2026-12-28T15:23:58Z</published>
+    <updated>2026-12-28T15:23:58Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Moving to Cuttle:&lt;/strong&gt; Angelfish, Butterflyfish and Squill become CuttleTube, CuttleFeed and CuttleNotes with everything in them kept. A new screen moves them over in one go and shows how far each has got. It's in Settings too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cuttle file names:&lt;/strong&gt; Updates are downloaded under their Cuttle names now, because the old ones won't be published any more.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One channel for now:&lt;/strong&gt; Stable, Beta and Nightly all get every build as soon as it's published. Your choice is kept for when they differ again.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer words when an install fails:&lt;/strong&gt; Instead of a code, Cuttle Apps says why Android refused it, such as too little space or a security setting, with a button to the right page.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleNotes build 56</title>
     <id>tag:shoalapps.github.io,2026:squill/build-56</id>
@@ -288,15 +315,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer words left in English:&lt;/strong&gt; Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Cuttle Apps build 82</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-82</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-82"/>
-    <published>2026-12-27T00:12:06Z</published>
-    <updated>2026-12-27T00:12:06Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your apps swim along:&lt;/strong&gt; Each app you have gets its own cuttlefish in the sea on the home screen, in its own colour. It leaps while an update is waiting, and a tap opens the app's page.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleTube build 138</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-138</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-138"/>
@@ -304,15 +322,6 @@
     <updated>2026-12-26T23:25:23Z</updated>
     <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Playlists, your way round:&lt;/strong&gt; Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 81</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-81</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-81"/>
-    <published>2026-12-26T22:50:57Z</published>
-    <updated>2026-12-26T22:50:57Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Updates while you sleep:&lt;/strong&gt; Turn on Only while charging in Settings, and updates that go in by themselves wait until your phone is plugged in. The ones you start don't wait.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleTube build 137</title>
@@ -430,14 +439,5 @@
     <updated>2026-12-25T00:02:00Z</updated>
     <category term="squill" label="CuttleNotes"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Squill is now CuttleNotes:&lt;/strong&gt; A new name and icon, and part of Cuttle Apps, which was called Shoal. Your notes, settings, folders and paired devices all stay as they were, and this installs as a normal update.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tick things off from the list:&lt;/strong&gt; Checklists show their first few items on the card, and you can tick them without opening the note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One New button:&lt;/strong&gt; Notes, checklists, drawings, paintings and presentations all start from the same place.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Search up top:&lt;/strong&gt; The search bar is always there above your notes.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleNotes build 40</title>
-    <id>tag:shoalapps.github.io,2026:squill/build-40</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-40"/>
-    <published>2026-12-24T23:37:37Z</published>
-    <updated>2026-12-24T23:37:37Z</updated>
-    <category term="squill" label="CuttleNotes"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Type a time in a reminder:&lt;/strong&gt; Write "call mum tomorrow 5pm" or "bins every other tuesday" and tap once to set it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Repeats that fit:&lt;/strong&gt; Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find reminders, and undo:&lt;/strong&gt; Search them, and take back a tick or a delete, on the phone and the computer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better note search:&lt;/strong&gt; Narrow it down with tag:, folder:, title:, is:todo or "exact words", and see the part that matched. Sort notes by date or name.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find and replace, and an outline:&lt;/strong&gt; Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidy shapes:&lt;/strong&gt; Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slide layouts and themes:&lt;/strong&gt; Six layouts, six colour themes, and lines that help things line up as you drag.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A quicker computer app:&lt;/strong&gt; Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safer notes:&lt;/strong&gt; Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

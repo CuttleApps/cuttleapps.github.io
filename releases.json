@@ -2,36 +2,36 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 56,
-      "date": "2026-12-28T13:33:34Z",
-      "size": 5650913,
-      "sha256": "a2bad1a2b4dcabcdc2ca6c1a3b9fab771b611870f84f8f23eb2b500383f13137",
-      "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/build-56/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-56"
+      "build": 57,
+      "date": "2026-12-28T17:42:19Z",
+      "size": 5663389,
+      "sha256": "7d59d3dda0bef84d0022865aeb7050363e065032f52bffbb9779f4280eb01452",
+      "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/build-57/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
-        "size": 57481810,
-        "sha256": "85e00ff775c09f8b62ab1243756964dd4a2285d9c3232f8e35a3a5bfe1d2ce07",
+        "size": 57554184,
+        "sha256": "94af96f77002e72b826e08cc84753061691480414c674c1568d7366243258b41",
         "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
-        "size": 66980541,
-        "sha256": "9ba496880c2990a183c40a3862cf08398e7914baef92484f6f70513337314bb6",
+        "size": 67047824,
+        "sha256": "63016ec452b43aa94b214dac32f394bb53e6e1370fb42309143ef31a086d0e9b",
         "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
         "name": "CuttleNotes-mac.dmg",
-        "size": 63837632,
-        "sha256": "603bf3e8548f46639a5f1328017585af9969ffaa9b8aec39b887d9e89576ac4b",
+        "size": 63938551,
+        "sha256": "e7337cf60b8f50a77d1e4e820ff1cfc9be5c2b2b758e60194a041ebc3c798b88",
         "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-mac.dmg"
       },
       {
         "name": "CuttleNotes-windows.msi",
-        "size": 63799091,
-        "sha256": "9103527aa4480a9c57adff064975b118a87d291b3c7beece23a022835a548c55",
+        "size": 63872818,
+        "sha256": "eaf458157b63e38caa64ca9d6c2ab6dba804813fc77d381531de202ede35813e",
         "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
@@ -60,6 +60,25 @@
       }
     ],
     "notes": [
+      {
+        "build": 57,
+        "date": "2026-12-28T17:42:19Z",
+        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57",
+        "items": [
+          {
+            "title": "Much simpler to use",
+            "body": "Press New note and write, on your phone or computer. The first words become the note's name, and everything else has moved into the ⋮ menu, the graph included."
+          },
+          {
+            "title": "Real tick boxes while you write",
+            "body": "Checklists show boxes you can tap or click, and headings, bold and lists look finished as you type them. Your files stay the same underneath."
+          },
+          {
+            "title": "Undo when you delete",
+            "body": "Deleted a note or a whole folder by mistake? Undo puts it back."
+          }
+        ]
+      },
       {
         "build": 56,
         "date": "2026-12-28T13:33:34Z",
@@ -222,49 +241,6 @@
           {
             "title": "Search up top",
             "body": "The search bar is always there above your notes."
-          }
-        ]
-      },
-      {
-        "build": 40,
-        "date": "2026-12-24T23:37:37Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-40",
-        "items": [
-          {
-            "title": "Type a time in a reminder",
-            "body": "Write \"call mum tomorrow 5pm\" or \"bins every other tuesday\" and tap once to set it."
-          },
-          {
-            "title": "Repeats that fit",
-            "body": "Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat."
-          },
-          {
-            "title": "Find reminders, and undo",
-            "body": "Search them, and take back a tick or a delete, on the phone and the computer."
-          },
-          {
-            "title": "Better note search",
-            "body": "Narrow it down with tag:, folder:, title:, is:todo or \"exact words\", and see the part that matched. Sort notes by date or name."
-          },
-          {
-            "title": "Find and replace, and an outline",
-            "body": "Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view."
-          },
-          {
-            "title": "Tidy shapes",
-            "body": "Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own."
-          },
-          {
-            "title": "Slide layouts and themes",
-            "body": "Six layouts, six colour themes, and lines that help things line up as you drag."
-          },
-          {
-            "title": "A quicker computer app",
-            "body": "Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note."
-          },
-          {
-            "title": "Safer notes",
-            "body": "Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link."
           }
         ]
       }
@@ -596,14 +572,56 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 94,
-      "date": "2026-12-28T09:50:06Z",
-      "size": 7779534,
-      "sha256": "8d068f895db772e49869155d0622652c77b7cefedb38695d00b6944104ef2bbc",
-      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-94/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-94"
+      "build": 96,
+      "date": "2026-12-28T17:34:01Z",
+      "size": 7257247,
+      "sha256": "f84a2f53bf3dfc840e71469efc195bb7e6b4d64c52e6ff8d63a82e75a4574b75",
+      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-96/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-96"
     },
     "notes": [
+      {
+        "build": 96,
+        "date": "2026-12-28T17:34:01Z",
+        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-96",
+        "items": [
+          {
+            "title": "A new look",
+            "body": "Cuttle Apps now looks like its website, with bigger words, rounder panels and more colour."
+          },
+          {
+            "title": "App pictures that match your phone",
+            "body": "The screens on each app's page are drawn in your own colours, with your phone's time, battery and signal."
+          },
+          {
+            "title": "Every download is checked",
+            "body": "Before installing, Cuttle Apps compares the file with the checksum on GitHub. One that doesn't match is deleted, and the app's page shows the result."
+          }
+        ]
+      },
+      {
+        "build": 95,
+        "date": "2026-12-28T15:23:58Z",
+        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-95",
+        "items": [
+          {
+            "title": "Moving to Cuttle",
+            "body": "Angelfish, Butterflyfish and Squill become CuttleTube, CuttleFeed and CuttleNotes with everything in them kept. A new screen moves them over in one go and shows how far each has got. It's in Settings too."
+          },
+          {
+            "title": "Cuttle file names",
+            "body": "Updates are downloaded under their Cuttle names now, because the old ones won't be published any more."
+          },
+          {
+            "title": "One channel for now",
+            "body": "Stable, Beta and Nightly all get every build as soon as it's published. Your choice is kept for when they differ again."
+          },
+          {
+            "title": "Clearer words when an install fails",
+            "body": "Instead of a code, Cuttle Apps says why Android refused it, such as too little space or a security setting, with a button to the right page."
+          }
+        ]
+      },
       {
         "build": 94,
         "date": "2026-12-28T09:50:06Z",
@@ -735,28 +753,6 @@
           {
             "title": "Take your setup to a new phone",
             "body": "Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file."
-          }
-        ]
-      },
-      {
-        "build": 82,
-        "date": "2026-12-27T00:12:06Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-82",
-        "items": [
-          {
-            "title": "Your apps swim along",
-            "body": "Each app you have gets its own cuttlefish in the sea on the home screen, in its own colour. It leaps while an update is waiting, and a tap opens the app's page."
-          }
-        ]
-      },
-      {
-        "build": 81,
-        "date": "2026-12-26T22:50:57Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-81",
-        "items": [
-          {
-            "title": "Updates while you sleep",
-            "body": "Turn on Only while charging in Settings, and updates that go in by themselves wait until your phone is plugged in. The ones you start don't wait."
           }
         ]
       }
