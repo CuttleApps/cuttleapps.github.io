@@ -4,24 +4,16 @@
 .release-line { font-size: var(--text-small); color: var(--on-surface-variant); }
 .release-line a { display: inline-block; padding-block: 10px; margin-block: -10px; }
 .release-every { max-width: var(--measure); margin-block: 8px 0; }
-.release-check { max-width: var(--measure); min-width: 0; font-size: var(--text-small); }
-.release-check summary { width: fit-content; min-height: 44px; padding-block: 9px; cursor: pointer; }
-.release-check p { margin-bottom: 8px; }
-.release-check code {
-  display: block; padding: 12px 14px; border-radius: 12px; overflow-wrap: anywhere;
-  background: var(--surface-container-high); color: var(--on-surface); font-size: var(--label); line-height: 1.5;
-}
-.release-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-block: 8px 16px; }
 
-.release-copy button, .news-filter button {
+.news-filter button {
   min-height: 44px; padding: 8px 18px; border: 1px solid var(--outline); border-radius: 999px;
   background: transparent; color: var(--on-surface); font-size: var(--text-small); font-weight: 600;
 }
-.release-copy button:hover, .news-filter button:hover { background: var(--surface-container-high); }
+.news-filter button:hover { background: var(--surface-container-high); }
 .news-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 28px 0; }
 .news-filter[hidden] { display: none; }
 .news-filter button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
-.news-filter button:focus-visible, .release-copy button:focus-visible { outline-color: var(--primary); }
+.news-filter button:focus-visible { outline-color: var(--primary); }
 
 .news-entry { margin-block: 24px 32px; }
 .news-build { color: var(--on-surface-variant); font-weight: 500; }
@@ -31,3 +23,60 @@
 .news-apps h3 { margin-top: 28px; }
 .news-apps p { margin: 6px 0 0; }
 #news-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* "Check your download" opens over the page, growing out of its button (releases.js). */
+.release-check {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 48px; margin-top: 12px; padding: 8px 20px 8px 14px;
+  border: 0; border-radius: 24px; background: var(--surface-container-high); color: var(--on-surface);
+  font-weight: 560; transition: border-radius .35s var(--emphasized);
+}
+.release-check:hover, .release-check:active { border-radius: 14px; }
+.check-icon { flex: none; width: 24px; height: 24px; fill: currentColor; }
+.check-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.check {
+  width: min(600px, 100% - 32px); max-width: none; max-height: min(760px, 100dvh - 32px); margin: auto; padding: 0; overflow: hidden;
+  border: 0; border-radius: 32px; background: var(--surface); color: var(--on-surface); box-shadow: 0 0 0 1px color-mix(in srgb, var(--on-surface) 14%, transparent);
+}
+.check::backdrop { background: rgb(0 0 0 / .5); }
+.check-inside { max-height: inherit; overflow-y: auto; overscroll-behavior: contain; }
+.check header { position: relative; display: flex; justify-content: space-between; gap: 16px; padding: 28px 20px 84px 28px; overflow: hidden; background: var(--primary-container); color: var(--on-primary-container); }
+.check h2 { margin: 0; font-size: clamp(28px, 6vw, 36px); line-height: 1.15; }
+.check header p { margin: 6px 0 0; }
+.check-close { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--surface); color: var(--on-surface); transition: border-radius .35s var(--emphasized); }
+.check-close:hover, .check-close:active { border-radius: 16px; }
+.check-waves { position: absolute; inset: auto 0 -1px; height: 60px; }
+.check-wave { position: absolute; bottom: 0; left: 0; width: 1600px; height: 60px; fill: var(--surface); }
+.check-wave:first-child { fill: var(--primary); }
+.check-body { padding: 12px 20px 24px; }
+.check-body > p { margin: 0 8px 20px; }
+.check-file { padding: 16px; border-radius: 24px; background: var(--surface-container); }
+.check-file + .check-file { margin-top: 8px; }
+.check-name { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.check-name > div { min-width: 0; padding-left: 4px; }
+.check-name h3 { margin: 0; font-size: 18px; }
+.check-name p { margin: 0; font-size: var(--text-small); color: var(--on-surface-variant); overflow-wrap: anywhere; }
+.check-copy { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 124px; min-height: 48px; padding: 8px 18px 8px 14px; border: 0; border-radius: 24px; background: var(--secondary-container); color: var(--on-secondary-container); font-weight: 560; transition: border-radius .4s var(--emphasized), background-color .3s, color .3s; }
+.check-copy:hover { border-radius: 14px; }
+.copied .check-copy { border-radius: 14px; background: var(--primary); color: var(--on-primary); }
+.check-icon-done, .copied .check-icon-copy { display: none; }
+.copied .check-icon-done { display: block; animation: check-pop .45s var(--emphasized); }
+.check code { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; padding: 0; background: none; font-size: 16px; }
+.check code span {
+  padding: 9px 0; border-radius: 10px; background: var(--surface); color: var(--on-surface); text-align: center;
+  transition: background-color .35s, color .35s, border-radius .5s var(--emphasized); transition-delay: calc(var(--i) * 28ms);
+  animation: check-in .6s var(--emphasized) calc(.16s + var(--i) * 32ms) backwards;
+}
+.copied code span { border-radius: 20px; background: var(--primary-container); color: var(--on-primary-container); animation: check-ripple .5s var(--emphasized) calc(var(--i) * 28ms); }
+@keyframes check-in { from { opacity: 0; transform: translateY(22px) scale(.7); border-radius: 20px; background: var(--primary-container); } }
+@keyframes check-ripple { 40% { transform: translateY(-5px); } }
+@keyframes check-pop { from { transform: scale(0) rotate(-45deg); } }
+/* On a phone it's a sheet from the bottom edge. */
+@media (max-width: 599px) {
+  .check { width: 100%; max-height: calc(100dvh - 40px); margin: auto 0 0; border-radius: 32px 32px 0 0; }
+  .check header { padding: 24px 16px 76px 24px; }
+  .check-body { padding-inline: 12px; padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+  .check-body > p { margin-inline: 12px; }
+  .check code { grid-template-columns: repeat(4, 1fr); }
+  .check code span { padding-block: 7px; }
+}
+@media (forced-colors: active) { .check { border: 2px solid; } }
