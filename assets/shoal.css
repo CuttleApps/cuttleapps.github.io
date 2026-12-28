@@ -108,6 +108,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .doc table { width: 100%; margin-block: 16px 24px; border-collapse: collapse; font-size: var(--text-small); }
 .doc th, .doc td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--outline-variant); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 
+.links { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: var(--text-small); }
+.links a { display: inline-block; padding-block: 8px; }
+
 /* Motion is optional, everywhere. */
 :root[data-motion="off"] *, :root[data-motion="off"] *::before, :root[data-motion="off"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 @media (prefers-reduced-motion: reduce) {
