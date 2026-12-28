@@ -44,9 +44,6 @@
 .scn .dash { fill: none; stroke: var(--primary-container); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
 .scn .slash { fill: none; stroke: var(--tertiary-soft); stroke-width: 9; stroke-linecap: round; }
 .scn .stem { fill: none; stroke: var(--primary); stroke-width: 7; stroke-linecap: round; }
-.scn .sea { fill: var(--hero); }
-.scn .osea { fill: var(--on-hero); }
-.scn .wave1 { fill: var(--on-hero); opacity: .22; }
-.scn .wave2 { fill: var(--on-hero); opacity: .32; }
+.scn .swell { fill: var(--on-primary-container); opacity: .14; }
 .scn .gone { text-decoration: line-through; }
 .scn .link { text-decoration: underline; }
