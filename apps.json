@@ -2,21 +2,21 @@
   {
     "slug": "shoal",
     "name": "Cuttle Apps",
-    "description": "Installs CuttleTube, CuttleFeed and CuttleNotes, and keeps them up to date."
+    "description": "Install, update and manage the Cuttle Android apps."
   },
   {
     "slug": "butterflyfish",
     "name": "CuttleFeed",
-    "description": "Bluesky, RSS, podcasts and Lemmy in one Android app, plus a tab for X."
+    "description": "Bluesky and Twitter in a Material You Android app."
   },
   {
     "slug": "squill",
     "name": "CuttleNotes",
-    "description": "Notes, drawings, slides and reminders, saved as ordinary files."
+    "description": "Notes, drawing, painting, documents, slides and reminders, as files on your own devices, for Android and your computer."
   },
   {
     "slug": "angelfish",
     "name": "CuttleTube",
-    "description": "A YouTube app for Android with no ads, and no account needed."
+    "description": "A YouTube client for Android with Material You, offline playback and SponsorBlock."
   }
 ]
