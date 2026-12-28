@@ -10,6 +10,7 @@
 }
 section, #installer { scroll-margin-top: 76px; }
 #installer .release { margin-top: 12px; }
+#installer .release-check:not(.over, [data-state]), #installer .release-check[data-state="busy"] { background: var(--surface); }
 
 
 /* Panels: the page is made of rounded blocks with thin gaps, as on a Material 3 site. */
@@ -67,7 +68,15 @@ main > *, .hero > *, .app > *, .pair > * { min-width: 0; }
 
 /* A code to carry the page over to a phone. Only useful on a computer. */
 .phone-code { display: none; align-items: center; gap: 16px; }
-.phone-code > svg { flex: none; width: 132px; height: 132px; border-radius: 20px; background: #fff; color: #10201d; }
+.qr-open { flex: none; padding: 0; border: 0; border-radius: 20px; background: none; transition: transform .5s var(--spring); }
+.qr-open:hover { transform: scale(1.06); }
+.qr-open[aria-expanded="true"] { visibility: hidden; }
+.qr { display: block; width: 132px; height: 132px; border-radius: 15%; background: #fff; color: #10201d; }
+/* Clicked, it grows to the middle of the window. */
+.qr-big { max-width: none; max-height: none; margin: auto; padding: 0; border: 0; border-radius: 0; background: none; overflow: visible; }
+.qr-big::backdrop { background: rgb(0 0 0 / .6); }
+.qr-big button { display: block; padding: 0; border: 0; background: none; border-radius: 15%; }
+.qr-big .qr { width: min(78vmin, 640px); height: min(78vmin, 640px); }
 /* The logo in the code takes the page's colour. Its shape turns and breathes, and its cuttlefish changes
    between the apps, always inside the round gap left for it, so the code scans at any moment. */
 .qr-cookie { fill: var(--primary); transition: fill .5s; animation: qr-turn 24s linear infinite; }

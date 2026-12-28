@@ -175,6 +175,53 @@
   clams.forEach(clam => opening.observe(clam));
 })();
 
+// The QR code grows out of its place to the middle of the window, and goes back with a click or Escape.
+(() => {
+  const small = document.querySelector('.qr-open');
+  small?.addEventListener('click', () => {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'qr-big';
+    dialog.setAttribute('aria-label', 'QR code');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', 'Close the QR code');
+    const code = small.querySelector('svg').cloneNode(true);
+    button.append(code);
+    dialog.append(button);
+    const logo = svg => svg.getAnimations({ subtree: true }).filter(a => /^qr-/.test(a.animationName));
+    const times = logo(small.querySelector('svg')).map(a => a.currentTime);
+    document.body.append(dialog);
+    dialog.showModal();
+    logo(code).forEach((a, i) => { a.currentTime = times[i] ?? 0; }); // so the logo carries on where it was
+    small.setAttribute('aria-expanded', 'true');
+    const still = window.shoalTheme.still();
+    const place = () => {
+      const from = small.getBoundingClientRect(), to = dialog.getBoundingClientRect();
+      const x = from.x + from.width / 2 - to.x - to.width / 2, y = from.y + from.height / 2 - to.y - to.height / 2;
+      return `translate(${x}px, ${y}px) scale(${from.width / to.width})`;
+    };
+    if (!still) {
+      dialog.animate({ transform: [place(), 'none'] }, { duration: 650, easing: 'cubic-bezier(.3, 1.25, .5, 1)' });
+      dialog.animate({ opacity: [0, 1] }, { duration: 400, pseudoElement: '::backdrop' });
+    }
+    let closing = false;
+    async function close() {
+      if (closing) return;
+      closing = true;
+      if (!still) {
+        const how = { duration: 380, easing: 'cubic-bezier(.2, 0, 0, 1)', fill: 'forwards' };
+        dialog.animate({ opacity: [1, 0] }, { ...how, pseudoElement: '::backdrop' });
+        await dialog.animate({ transform: ['none', place()] }, how).finished.catch(() => {});
+      }
+      small.removeAttribute('aria-expanded');
+      dialog.close();
+    }
+    dialog.addEventListener('click', close);
+    dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
+    dialog.addEventListener('close', () => { small.removeAttribute('aria-expanded'); dialog.remove(); small.focus({ preventScroll: true }); });
+  });
+})();
+
 // The drawn phones show this device's own time, date, battery and connection. It all stays in this page.
 (() => {
   const all = selector => document.querySelectorAll(selector);
