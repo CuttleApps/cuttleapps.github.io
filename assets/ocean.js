@@ -87,16 +87,14 @@
     && /^https:\/\/github\.com\/[\w.-]+$/.test(p.url) && /^https:\/\/avatars\.githubusercontent\.com\//.test(p.avatar));
   if (!people.length) return;
 
-  const NS = 'http://www.w3.org/2000/svg';
+  // One shell, in two halves with the pearl between them. The colours come from ocean.css.
+  const SHELLS = `<svg class="clam-sprite" aria-hidden="true" focusable="false">
+    <symbol id="clam-lid" viewBox="0 0 160 150"><path class="clam-outside" d="M18.3 93.5A14.4 14.4 0 0 1 26.3 69.0A14.4 14.4 0 0 1 43.6 49.8A14.4 14.4 0 0 1 67.1 39.4A14.4 14.4 0 0 1 92.9 39.4A14.4 14.4 0 0 1 116.4 49.8A14.4 14.4 0 0 1 133.7 69.0A14.4 14.4 0 0 1 141.7 93.5Q122 112 80 112Q38 112 18.3 93.5z"/><path class="clam-inside" d="M27.3 94.5A12.3 12.3 0 0 1 34.1 73.5A12.3 12.3 0 0 1 48.8 57.1A12.3 12.3 0 0 1 69.0 48.2A12.3 12.3 0 0 1 91.0 48.2A12.3 12.3 0 0 1 111.2 57.1A12.3 12.3 0 0 1 125.9 73.5A12.3 12.3 0 0 1 132.7 94.5Q116 108 80 108Q44 108 27.3 94.5z"/><path class="clam-rib" d="M59.2 88.0L38.4 76.0M65.9 80.6L51.8 61.2M75.0 76.5L70.0 53.0M85.0 76.5L90.0 53.0M94.1 80.6L108.2 61.2M100.8 88.0L121.6 76.0"/></symbol>
+    <symbol id="clam-bowl" viewBox="0 0 160 150"><path class="clam-outside" d="M14 97Q23.4 87 32.9 97Q42.3 87 51.7 97Q61.1 87 70.6 97Q80.0 87 89.4 97Q98.9 87 108.3 97Q117.7 87 127.1 97Q136.6 87 146.0 97C144 126 116 143 80 143C44 143 16 126 14 97z"/><path class="clam-rib" d="M64.0 133.6Q42.3 121.1 36.2 103M70.4 134.2Q57.4 121.4 53.7 103M76.8 134.7Q72.5 121.8 71.2 103M83.2 134.7Q87.5 121.8 88.8 103M89.6 134.2Q102.6 121.4 106.3 103M96.0 133.6Q117.7 121.1 123.8 103"/></symbol></svg>`;
   function seeded(text) {
     let h = 2166136261;
     for (const c of text) h = Math.imul(h ^ c.codePointAt(0), 16777619);
     return () => { h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; };
-  }
-  function svgElement(tag, attributes = {}) {
-    const node = document.createElementNS(NS, tag);
-    for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
-    return node;
   }
   function alignName(link) {
     const name = link.querySelector('.clam-name');
@@ -105,40 +103,47 @@
     const shift = Math.max(8 - bounds.left, Math.min(0, document.documentElement.clientWidth - 8 - bounds.right));
     name.style.setProperty('--name-shift', `${shift}px`);
   }
-  // Build working pearl links before requesting the optional illustration.
-  const clams = people.slice(0, MOST).map((person, index) => {
+  bed.insertAdjacentHTML('beforebegin', SHELLS);
+  function half(name) {
+    const holder = document.createElement('span');
+    holder.className = `clam-${name}`;
+    holder.innerHTML = `<svg viewBox="0 0 160 150" aria-hidden="true" focusable="false"><use href="#clam-${name}"/></svg>`;
+    return holder;
+  }
+  // Each person's clam always has the same size, tilt and colour, and breathes in its own time.
+  const clams = people.slice(0, MOST).map(person => {
     const random = seeded(person.login);
     const link = document.createElement('a');
-    link.className = 'clam';
+    link.className = `clam ${['leaf', 'coral', 'sun'][Math.floor(random() * 3)]}`;
     link.href = person.url;
     link.setAttribute('aria-label', `${person.login} on GitHub`);
-    link.style.setProperty('--clam', `${152 + Math.round(random() * 24)}px`);
-    link.style.setProperty('--clam-wash', ['var(--clam-wash-leaf)', 'var(--clam-wash-coral)', 'var(--clam-wash-sand)'][Math.floor(random() * 3)]);
-    const window = document.createElement('span');
-    window.className = 'clam-pearl-window';
-    window.setAttribute('aria-hidden', 'true');
+    link.style.setProperty('--size', (.86 + random() * .28).toFixed(2));
+    link.style.setProperty('--tilt', `${(random() * 12 - 6).toFixed(1)}deg`);
+    link.style.setProperty('--sink', `${Math.round(random() * 14)}px`);
+    link.style.setProperty('--wait', `${(-random() * 6).toFixed(2)}s`);
     const pearl = document.createElement('span');
     pearl.className = 'clam-pearl';
+    pearl.setAttribute('aria-hidden', 'true');
     const face = new Image();
-    face.src = `${person.avatar}${person.avatar.includes('?') ? '&' : '?'}s=96`;
+    face.src = `${person.avatar}${person.avatar.includes('?') ? '&' : '?'}s=160`;
     face.alt = '';
-    face.width = face.height = 48;
+    face.width = face.height = 80;
     face.loading = 'lazy';
     face.decoding = 'async';
     face.referrerPolicy = 'no-referrer';
     face.addEventListener('error', () => { face.hidden = true; });
     pearl.append(face);
-    window.append(pearl);
     const name = document.createElement('span');
     name.className = 'clam-name';
     name.textContent = person.login;
-    link.append(window, name);
+    const shell = document.createElement('span');
+    shell.className = 'clam-shell';
+    shell.append(half('lid'), pearl, half('bowl'));
+    link.append(shell, name);
     link.addEventListener('pointerenter', () => alignName(link));
     link.addEventListener('focus', () => alignName(link));
     bed.append(link);
-    return { link, window, pearl, random, index, visible: false, arrived: false,
-      hover: false, focus: false, engaged: false, sequence: [], hold: 0, boil: 0,
-      nextBoil: 1, nextBreath: 0, bubble: -1, sand: -1 };
+    return link;
   });
   if (people.length > MOST) {
     const more = document.createElement('a');
@@ -158,180 +163,61 @@
     bed.querySelectorAll('.clam:hover, .clam:focus').forEach(alignName);
   });
 
-  let art;
-  try {
-    const [spriteResponse, sheetResponse] = await Promise.all([
-      fetch('assets/art/clams.svg?v=20261105j'), fetch('assets/art/clams.json?v=20261105j')
-    ]);
-    if (!spriteResponse.ok || !sheetResponse.ok) return;
-    const [source, sheet] = await Promise.all([spriteResponse.text(), sheetResponse.json()]);
-    const parsed = new DOMParser().parseFromString(source, 'image/svg+xml');
-    if (parsed.querySelector('parsererror') || parsed.documentElement.localName !== 'svg') return;
-    // Our own same-origin, committed sprite; parse XML rather than inserting HTML.
-    const ids = new Set([...parsed.querySelectorAll('symbol')].map(node => node.id));
-    if (!sheet.frames || !sheet.poses || !sheet.poses.rest?.length) return;
-    const references = Object.values(sheet.frames).flatMap(frame => [frame.back, frame.front])
-      .concat(sheet.rings, sheet.bubbles, sheet.sand);
-    if (references.some(id => !ids.has(id))) return;
-    const sprite = document.importNode(parsed.documentElement, true);
-    sprite.setAttribute('aria-hidden', 'true');
-    sprite.setAttribute('focusable', 'false');
-    sprite.setAttribute('width', '0');
-    sprite.setAttribute('height', '0');
-    sprite.classList.add('clam-sprite');
-    document.body.append(sprite);
-    art = sheet;
-  } catch { return; } // Avatars remain ordinary round links if either art file fails.
-
-  const root = document.documentElement;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const canAnimate = () => root.dataset.motion !== 'off' && !reduced.matches;
-  const visible = new Set();
-  let timer = null;
-  function plate(className) {
-    const svg = svgElement('svg', { class: className, viewBox: art.viewBox, 'aria-hidden': 'true', focusable: 'false' });
-    const use = svgElement('use');
-    svg.append(use);
-    return { svg, use };
-  }
-  function show(state, frameName) {
-    const frame = art.frames[frameName];
-    state.back.setAttribute('href', `#${frame.back}`);
-    state.front.setAttribute('href', `#${frame.front}`);
-    const [x, y, size] = frame.pearl;
-    // The fixed sphere and camera give every exposure the same pearl position.
-    state.pearl.style.left = `${(x - size / 2) / 120 * 100}%`;
-    state.pearl.style.top = `${(y - size / 2) / 110 * 100}%`;
-    state.pearl.style.width = `${size / 120 * 100}%`;
-    state.pearl.style.height = `${size / 110 * 100}%`;
-    state.pearl.style.visibility = frame.visible ? 'visible' : 'hidden';
-    state.ring.setAttribute('href', `#${art.rings[state.boil % art.rings.length]}`);
-  }
-  function effect(state, kind) {
-    const tick = state[kind];
-    state[`${kind}Use`].setAttribute('visibility', tick < 0 ? 'hidden' : 'visible');
-    if (tick >= 0) state[`${kind}Use`].setAttribute('href', `#${art[kind === 'bubble' ? 'bubbles' : 'sand'][Math.floor(tick / 2)]}`);
-  }
-  function nextBreath(state) { state.nextBreath = 48 + Math.floor(state.random() * 81); }
-  function advance(state) {
-    const exposure = state.sequence.shift();
-    if (!exposure) return;
-    const [frame, hold] = exposure;
-    state.hold = hold;
-    show(state, frame);
-    if (state.entering && frame === 'wide-0') { state.sand = 0; effect(state, 'sand'); }
-  }
-  function sequence(state, exposures) {
-    state.sequence = exposures;
-    advance(state);
-  }
-  function enter(state) {
-    state.arrived = true;
-    state.entering = true;
-    sequence(state, [['shut-0', 3 + state.index % 8 * 2 + Math.floor(state.random() * 3)],
-      ['shut-1', 2], ['barely-0', 1], ['half-0', 1], ['wide-0', 2], ['settle-0', 2], ['rest-0', 2]]);
-  }
-  function interaction(state) {
-    if (!canAnimate() || !state.visible) return;
-    const engaged = state.hover || state.focus;
-    if (engaged === state.engaged) return;
-    state.engaged = engaged;
-    state.arrived = true;
-    state.entering = false;
-    sequence(state, engaged
-      ? [['half-0', 1], ['wide-0', 2]]
-      : [['settle-0', 2], ['settle-1', 1], ['rest-0', 2]]);
-  }
-  for (const state of clams) {
-    const back = plate('clam-back'), front = plate('clam-front');
-    const ring = plate('clam-ring'), bubble = plate('clam-effect'), sand = plate('clam-effect');
-    state.link.prepend(back.svg);
-    state.window.after(front.svg, bubble.svg, sand.svg);
-    ring.svg.setAttribute('preserveAspectRatio', 'none');
-    state.pearl.append(ring.svg);
-    Object.assign(state, { back: back.use, front: front.use, ring: ring.use, bubbleUse: bubble.use, sandUse: sand.use });
-    state.link.classList.add('clam-drawn');
-    state.boil = Math.floor(state.random() * 3);
-    nextBreath(state);
-    show(state, 'rest-0');
-    effect(state, 'bubble'); effect(state, 'sand');
-    state.link.addEventListener('pointerenter', event => {
-      if (event.pointerType === 'mouse' || event.pointerType === 'pen') { state.hover = true; interaction(state); }
+  // They open one after another when they're first scrolled to.
+  if (!('IntersectionObserver' in window)) return;
+  clams.forEach(clam => clam.classList.add('shut'));
+  const opening = new IntersectionObserver(entries => {
+    entries.filter(entry => entry.isIntersecting).forEach(({ target }, i) => {
+      opening.unobserve(target);
+      setTimeout(() => target.classList.remove('shut'), 150 + Math.min(i, 12) * 110);
     });
-    state.link.addEventListener('pointerleave', () => { state.hover = false; interaction(state); });
-    state.link.addEventListener('focus', () => { state.focus = true; interaction(state); });
-    state.link.addEventListener('blur', () => { state.focus = false; interaction(state); });
+  }, { threshold: .4 });
+  clams.forEach(clam => opening.observe(clam));
+})();
+
+// The drawn phones show this device's own time, date, battery and connection. It all stays in this page.
+(() => {
+  const all = selector => document.querySelectorAll(selector);
+  const put = (selector, text) => all(selector).forEach(el => { if (el.textContent !== text) el.textContent = text; });
+  const clock = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' });
+  const day = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long' });
+  let timer;
+  function tell() {
+    const now = new Date();
+    // Like Android's status bar, without "am" or "pm".
+    put('.scn .now', clock.formatToParts(now).filter(part => part.type !== 'dayPeriod').map(part => part.value).join('').trim());
+    put('.scn .today', day.format(now));
+    clearTimeout(timer);
+    if (!document.hidden) timer = setTimeout(tell, 60000 - now % 60000 + 50);
   }
-  // One shared 8 fps clock. Held exposures produce the traditional "on twos" cadence;
-  // no interpolation, CSS shell transforms, or per-clam timers are involved.
-  function tick() {
-    for (const state of visible) {
-      for (const kind of ['bubble', 'sand']) {
-        if (state[kind] >= 0) {
-          state[kind] = state[kind] === 5 ? -1 : state[kind] + 1;
-          effect(state, kind);
-        }
-      }
-      const engaged = state.hover || state.focus;
-      if (!engaged) state.nextBreath--;
-      if (state.hold > 0 && --state.hold > 0) continue;
-      if (state.sequence.length) { advance(state); continue; }
-      state.entering = false;
-      if (!engaged && state.nextBreath <= 0) {
-        nextBreath(state);
-        sequence(state, [['rest-0', 2], ['half-0', 2], ['barely-0', 2],
-          ['half-1', 2], ['rest-1', 2], ['settle-0', 2], ['rest-2', 2]]);
-        if (state.random() < .4) { state.bubble = 0; effect(state, 'bubble'); }
-        continue;
-      }
-      if (--state.nextBoil <= 0) {
-        state.boil++;
-        const drawings = art.poses[engaged ? 'wide' : 'rest'];
-        show(state, drawings[state.boil % drawings.length]);
-        state.nextBoil = engaged ? 2 + Math.floor(state.random() * 3) : 4 + Math.floor(state.random() * 6);
-      }
+  document.addEventListener('visibilitychange', tell);
+  tell();
+
+  const faint = (id, off) => document.getElementById(id).setAttribute('opacity', off ? .3 : 1);
+  const link = navigator.connection;
+  function signal() {
+    let bars = 3;
+    if (link?.effectiveType) bars = { 'slow-2g': 1, '2g': 1, '3g': 2 }[link.effectiveType] ?? (link.downlink < 3 ? 2 : 3);
+    if (!navigator.onLine) bars = 0;
+    const mobile = link?.type === 'cellular';
+    [1, 2, 3].forEach(bar => { faint(`wifi-${bar}`, mobile || bars < bar); faint(`signal-${bar}`, (mobile || !bars) && bars < bar); });
+  }
+  signal();
+  link?.addEventListener?.('change', signal);
+  addEventListener('online', signal);
+  addEventListener('offline', signal);
+
+  // Only Chromium browsers share the battery level. Elsewhere it stays full.
+  navigator.getBattery?.().then(battery => {
+    function charge() {
+      const height = 20 * battery.level;
+      const fill = document.getElementById('battery-fill');
+      fill.setAttribute('y', 22 - height);
+      fill.setAttribute('height', height);
+      document.getElementById('battery-bolt').setAttribute('visibility', battery.charging && battery.level < 1 ? 'visible' : 'hidden');
     }
-  }
-  function syncClock() {
-    const running = canAnimate() && !document.hidden && visible.size > 0;
-    if (!running && timer !== null) { clearInterval(timer); timer = null; }
-    if (running && timer === null) timer = setInterval(tick, 125);
-  }
-  function motionChanged() {
-    if (!canAnimate()) {
-      for (const state of clams) {
-        state.sequence = []; state.hold = 0; state.entering = false; state.engaged = false;
-        state.bubble = state.sand = -1; state.boil = 0;
-        show(state, 'rest-0'); effect(state, 'bubble'); effect(state, 'sand');
-        if (state.visible) state.arrived = true;
-      }
-    } else {
-      for (const state of visible) {
-        if (state.hover || state.focus) interaction(state);
-      }
-    }
-    syncClock();
-  }
-  function visibility(state, onScreen) {
-    state.visible = onScreen;
-    if (onScreen) {
-      visible.add(state);
-      if (!state.arrived) {
-        if (canAnimate()) enter(state);
-        else state.arrived = true;
-      }
-    } else visible.delete(state);
-    syncClock();
-  }
-  if ('IntersectionObserver' in window) {
-    const byLink = new Map(clams.map(state => [state.link, state]));
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) visibility(byLink.get(entry.target), entry.isIntersecting);
-    }, { threshold: .1 });
-    clams.forEach(state => observer.observe(state.link));
-  } // Without viewport observation, keep the static open drawings.
-  new MutationObserver(motionChanged).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
-  reduced.addEventListener('change', motionChanged);
-  document.addEventListener('visibilitychange', syncClock);
-  motionChanged();
+    charge();
+    battery.addEventListener('levelchange', charge);
+    battery.addEventListener('chargingchange', charge);
+  }).catch(() => {});
 })();

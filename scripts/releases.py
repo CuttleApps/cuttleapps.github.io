@@ -21,6 +21,8 @@ SITE = f"https://{ORG.lower()}.github.io/"
 # The order the website shows them in, by repository. Each release's download is <file>.apk, with copies
 # under the app's older names for phones that still look for those.
 APPS = {"squill": "CuttleNotes", "angelfish": "CuttleTube", "butterflyfish": "CuttleFeed", "shoal": "Cuttle Apps"}
+# The keys above are also in the site's addresses (news.html#squill), so they stay. These are the repositories now.
+REPOS = {"squill": "cuttlenotes", "angelfish": "cuttletube", "butterflyfish": "cuttlefeed", "shoal": "cuttleapps"}
 OLD_FILES = {"squill": "Squill.apk", "angelfish": "Angelfish.apk", "butterflyfish": "Butterflyfish.apk", "shoal": "Shoal.apk"}
 MAX_NOTES = 12
 MAX_TEXT = 600
@@ -102,7 +104,7 @@ def asset(found):
 
 
 def collect(slug, name):
-    api = f"https://api.github.com/repos/{ORG}/{slug}/releases"
+    api = f"https://api.github.com/repos/{ORG}/{REPOS[slug]}/releases"
     builds = []
     for release in get(f"{api}?per_page=100"):
         tag = re.fullmatch(r"build-(\d+)", release["tag_name"])

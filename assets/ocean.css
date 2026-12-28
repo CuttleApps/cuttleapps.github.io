@@ -68,6 +68,18 @@ main > *, .hero > *, .app > *, .pair > * { min-width: 0; }
 /* A code to carry the page over to a phone. Only useful on a computer. */
 .phone-code { display: none; align-items: center; gap: 16px; }
 .phone-code > svg { flex: none; width: 132px; height: 132px; border-radius: 20px; background: #fff; color: #10201d; }
+/* The logo in the code takes the page's colour. Its shape turns and breathes, and its cuttlefish changes
+   between the apps, always inside the round gap left for it, so the code scans at any moment. */
+.qr-cookie { fill: var(--primary); transition: fill .5s; animation: qr-turn 24s linear infinite; }
+.qr-breath { animation: qr-breathe 5s ease-in-out infinite; }
+.qr-fish use { fill: var(--on-primary); transform-origin: 54px 54px; opacity: 0; animation: qr-fish 16s var(--emphasized) infinite; }
+.qr-fish use:first-child { opacity: 1; }
+.qr-fish use:nth-child(2) { animation-delay: 4s; }
+.qr-fish use:nth-child(3) { animation-delay: 8s; }
+.qr-fish use:nth-child(4) { animation-delay: 12s; }
+@keyframes qr-turn { to { transform: rotate(1turn); } }
+@keyframes qr-breathe { 50% { transform: scale(.92); } }
+@keyframes qr-fish { 0% { opacity: 0; transform: scale(.4) rotate(-40deg); } 3%, 25% { opacity: 1; transform: none; } 28%, 100% { opacity: 0; transform: scale(.4) rotate(40deg); } }
 .phone-code p { margin: 0; max-width: 20ch; font-size: var(--text-small); line-height: 1.45; }
 @media (min-width: 1000px) and (min-height: 700px) and (hover: hover) and (pointer: fine) { .phone-code { display: flex; } }
 
@@ -203,50 +215,31 @@ footer { background: var(--abyss); color: var(--foam); }
 .footer-word { margin: 0; font-size: var(--heading-2); font-weight: 600; line-height: 1.05; letter-spacing: -.025em; }
 .footer-content > div { font-size: var(--text-small); }
 .footer-content a { display: inline-block; padding-block: 8px; }
-/* Clams: discrete ink-and-wash exposure plates, with the avatar between shells. */
-.clams {
-  --clam-ink: color-mix(in srgb, var(--abyss) 86%, #100f18);
-  --clam-wash-leaf: color-mix(in srgb, var(--reef-leaf) 65%, var(--foam));
-  --clam-wash-coral: color-mix(in srgb, var(--reef-coral) 70%, var(--foam));
-  --clam-wash-sand: color-mix(in srgb, var(--secondary-container) 55%, var(--foam));
-  --clam-wash: var(--clam-wash-sand);
-  --clam-shade: color-mix(in srgb, var(--clam-wash) 58%, var(--abyss));
-  --clam-nacre: #e6e7cf;
-  --clam-edge: #e6eee0;
-  --clam-shadow: #102520;
-  margin: 40px auto 0; width: min(100% - 2 * var(--gutter), var(--page-width)); padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--foam) 25%, transparent); scroll-margin-top: 88px;
-}
+/* Clams: one for each follower, resting in the sand with their picture as the pearl. */
+.clams { margin: 40px auto 0; width: min(100% - 2 * var(--gutter), var(--page-width)); padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--foam) 25%, transparent); scroll-margin-top: 88px; }
 .clams[hidden] { display: none; }
-.clams-note { margin: 0 0 12px; font-size: var(--text-small); }
-.clam-bed { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 28px 12px; padding-top: 28px; }
-.clam { position: relative; display: block; width: min(var(--clam, 108px), 100%); min-width: 44px; min-height: 44px; aspect-ratio: 120 / 110; flex: none; border-radius: 16px; }
-/* Derive shade here so it inherits this follower's seeded wash, including palette changes. */
-.clam-drawn {
-  --clam-shade: color-mix(in srgb, var(--clam-wash) 58%, var(--abyss));
-  --clam-tone-1: color-mix(in srgb, var(--clam-wash) 35%, #244b40);
-  --clam-tone-2: color-mix(in srgb, var(--clam-wash) 65%, #476e59);
-  --clam-tone-3: var(--clam-wash);
-  --clam-tone-4: color-mix(in srgb, var(--clam-wash) 58%, #fff0cb);
-  --clam-nacre-1: color-mix(in srgb, var(--clam-nacre) 35%, #3c7066);
-  --clam-nacre-2: color-mix(in srgb, var(--clam-nacre) 60%, #7fae9c);
-  --clam-nacre-3: color-mix(in srgb, var(--clam-nacre) 85%, #a9c4b0);
-  --clam-nacre-4: var(--clam-nacre);
-  --clam-sand: var(--sand);
-}
-:root[data-theme="dark"] .clams { --clam-edge: #ecf5de; --clam-nacre: #dce5ca; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .clams { --clam-edge: #ecf5de; --clam-nacre: #dce5ca; }
-}
-.clam-sprite { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
-.clam svg { position: absolute; inset: 0; pointer-events: none; display: block; width: 100%; height: 100%; overflow: visible; }
-.clam-pearl-window { position: absolute; inset: 0; pointer-events: none; }
-.clam-pearl { position: absolute; left: 29%; top: 29%; width: 42%; aspect-ratio: 1; border-radius: 50%; background: var(--foam); }
-.clam-pearl img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.clams-note { margin: 0; font-size: var(--text-small); }
+.clam-bed { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 28px clamp(8px, 2vw, 28px); padding-top: 32px; }
+.clam-sprite { position: absolute; width: 0; height: 0; }
+.clam { --shell: var(--reef-leaf); position: relative; flex: none; width: calc(clamp(136px, 15vw, 190px) * var(--size)); aspect-ratio: 160 / 150; margin-bottom: var(--sink); border-radius: 24px; }
+.clam.coral { --shell: var(--reef-coral); }
+.clam.sun { --shell: color-mix(in srgb, var(--primary-container) 45%, var(--tertiary-container)); }
+.clam::before { content: ""; position: absolute; inset: 82% 2% -3%; border-radius: 50%; background: color-mix(in srgb, var(--abyss) 45%, transparent); }
+.clam-shell { position: absolute; inset: 0; transform: rotate(var(--tilt)); transform-origin: 50% 95%; }
+.clam-lid, .clam-bowl, .clam-lid svg, .clam-bowl svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.clam-outside { fill: var(--shell); }
+.clam-inside { fill: color-mix(in srgb, var(--shell) 50%, var(--abyss)); }
+.clam-rib { fill: none; stroke: color-mix(in srgb, var(--shell) 72%, var(--abyss)); stroke-width: 3.5; stroke-linecap: round; }
+.clam-lid { transform: scaleY(1.2); transform-origin: 50% 68%; transition: transform .9s var(--spring); }
+.clam-lid svg { transform-origin: 50% 68%; animation: clam-breathe 6s ease-in-out var(--wait, 0s) infinite; }
+.clam-pearl { position: absolute; left: 31%; top: 27%; width: 38%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--foam); box-shadow: 0 0 0 3px var(--foam); transition: transform .8s var(--spring) .08s; }
+.clam-pearl img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .clam-pearl img[hidden] { display: none; }
-.clam-drawn .clam-pearl { overflow: hidden; background: var(--clam-nacre); }
-.clam-drawn .clam-pearl img { position: absolute; inset: 0; width: 100%; height: 100%; }
-@media (max-width: 639px) { .clam { width: min(128px, 100%); } }
-@media (max-width: 359px) { .clam { width: 118px; } .clam-bed { column-gap: 6px; } }
+.clam.shut .clam-lid { transform: scaleY(.35); }
+.clam.shut .clam-pearl { transform: translateY(62%) scale(.5); }
+.clam:hover .clam-lid, .clam:focus-visible .clam-lid { transform: scaleY(1.34); }
+.clam:hover .clam-pearl, .clam:focus-visible .clam-pearl { transform: translateY(-9%) scale(1.1); }
+@keyframes clam-breathe { 50% { transform: scaleY(.86); } }
 .clam:hover, .clam:focus-visible { z-index: 3; }
 .clam:focus-visible { outline-color: var(--foam); outline-offset: 2px; }
 .clam-name { position: absolute; bottom: calc(100% + 2px); left: 50%; z-index: 2; transform: translateX(calc(-50% + var(--name-shift, 0px))); max-width: calc(100vw - 16px); overflow-wrap: anywhere; padding: 4px 10px; border-radius: 10px; background: var(--foam); color: var(--abyss); font-size: var(--label); font-weight: 600; width: max-content; display: none; pointer-events: none; }
