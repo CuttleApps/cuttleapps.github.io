@@ -39,47 +39,34 @@
   });
   reduced.addEventListener('change', apply);
   apply();
-  document.querySelectorAll('.fish-card:not(.archived)').forEach(card => {
-    const source = card.querySelector('.icon-source');
-    if (!source) return;
-    let last = -Infinity;
-    function shimmer() {
-      if (performance.now() - last < 1900) return;
-      last = performance.now();
-      source.classList.add('glowing');
-      const nodes = [];
-      let timer;
-      function cleanup() {
-        nodes.forEach(el => el.remove());
-        source.classList.remove('glowing');
-        clearTimeout(timer);
-        cleanups.delete(cleanup);
+  // Screens and icons spring into place the first time they're scrolled to. They only wait out of place
+  // while they're below the window, and never if animations are off.
+  const spring = CSS.supports('animation-timing-function', 'linear(0, 1)')
+    ? 'linear(0, .009, .035, .141, .281, .723, .938, 1.017, 1.041, 1.036, 1.014, 1.004, .999, 1)' : 'cubic-bezier(.2, 0, 0, 1)';
+  if (canAnimate() && 'IntersectionObserver' in window) {
+    const arriving = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        arriving.unobserve(target);
+        waiting.get(target).forEach(move => move.play());
       }
-      cleanups.add(cleanup);
-      if (canAnimate()) {
-        const shine = document.createElement('span');
-        shine.className = 'icon-light';
-        shine.setAttribute('aria-hidden', 'true');
-        source.append(shine); nodes.push(shine);
-        for (let i = 0; i < 5; i++) {
-          const bubble = document.createElement('span');
-          bubble.className = 'icon-bubble';
-          bubble.setAttribute('aria-hidden', 'true');
-          bubble.style.setProperty('--x', `${12 + Math.random()*70}%`);
-          bubble.style.setProperty('--size', `${3 + Math.random()*6}px`);
-          bubble.style.setProperty('--delay', `${Math.random()*.35}s`);
-          bubble.style.setProperty('--drift', `${Math.random()*24-12}px`);
-          source.append(bubble); nodes.push(bubble);
-        }
-      }
-      timer = setTimeout(cleanup, 1900);
+    }, { rootMargin: '0px 0px -18%' });
+    const waiting = new Map();
+    for (const panel of document.querySelectorAll('.phones, .crop, .app-copy')) {
+      if (panel.getBoundingClientRect().top < innerHeight) continue;
+      const icon = panel.matches('.app-copy');
+      const moves = [...panel.querySelectorAll(icon ? '.icon-source' : '.phone .scr')].map((el, i) => {
+        const move = el.animate(
+          { transform: [icon ? 'scale(.3) rotate(-90deg)' : `translateY(${45 + i * 20}%)`, 'none'] },
+          { duration: icon ? 900 : 1000 + i * 150, easing: spring, fill: 'backwards' });
+        move.pause();
+        cleanups.add(() => move.finish());
+        return move;
+      });
+      waiting.set(panel, moves);
+      arriving.observe(panel);
     }
-    source.addEventListener('pointerenter', e => { if(e.pointerType === 'mouse') shimmer(); });
-    card.addEventListener('focusin', shimmer);
-    card.addEventListener('pointerdown', e => { if(e.pointerType !== 'mouse') shimmer(); });
-  });
-  new MutationObserver(() => { if (!canAnimate()) clearEffects(); }).observe(root, {attributes:true,attributeFilter:['data-motion']});
-  document.addEventListener('visibilitychange', () => { if(document.hidden) clearEffects(); });
+  }
 })();
 
 // Clams on the sea floor: one for each person following us on GitHub.
