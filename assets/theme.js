@@ -40,5 +40,8 @@
   system.addEventListener('change', apply);
   // Another tab changed the theme or the colour.
   addEventListener('storage', event => { if (event.key?.startsWith('shoal-')) apply(); });
-  window.shoalTheme = { apply, choice, isDark, set };
+  // Whether things should keep still: the device asks for less motion, or animations were paused here.
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches || root.dataset.motion === 'off';
+  addEventListener('pagereveal', event => { if (still()) event.viewTransition?.skipTransition(); });
+  window.shoalTheme = { apply, choice, isDark, set, still };
 })();

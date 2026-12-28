@@ -111,9 +111,26 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: var(--text-small); }
 .links a { display: inline-block; padding-block: 8px; }
 
+/* Going to another page of the site: the old one fades back and the new one comes forward. */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+::view-transition-old(root) { animation: page-out .15s ease-in both; }
+::view-transition-new(root) { animation: page-in .4s var(--emphasized) .06s both; }
+@keyframes page-out { to { opacity: 0; } }
+@keyframes page-in { from { opacity: 0; transform: scale(.97); } }
+/* A new colour or theme spreads from the button instead (see the home page's script). */
+.spreading::view-transition-old(root), .spreading::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* Answers slide open and closed, where the browser can measure them. */
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  .doc details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .4s var(--emphasized), opacity .25s, content-visibility .4s allow-discrete; }
+  .doc details[open]::details-content { block-size: auto; opacity: 1; }
+}
+
 /* Motion is optional, everywhere. */
-:root[data-motion="off"] *, :root[data-motion="off"] *::before, :root[data-motion="off"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+:root[data-motion="off"] *, :root[data-motion="off"] *::before, :root[data-motion="off"] *::after, :root[data-motion="off"] ::details-content { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  ::details-content { transition: none !important; }
 }
