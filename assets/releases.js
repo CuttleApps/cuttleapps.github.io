@@ -1,7 +1,7 @@
 /* The newest build of each app, from releases.json (scripts/releases.py keeps it up to date).
 
    On any page:  <p data-release="angelfish"></p>
-   becomes "Build 100 · 24 December 2026 · 225 MB · What's new", followed by a "Check your download"
+   becomes "Build 100, published 24 December 2026 (225 MB). What's new", followed by a "Check your download"
    button that opens the file's SHA-256 over the page. If anything goes wrong it stays empty and out of sight.
    On news.html it also draws the list of changes, in place of the plain links in the page.
 
@@ -184,13 +184,13 @@
     if (!ours(url)) return;
     const file = main(app);
     const bytes = file.size;
-    const parts = [make('span', { textContent: `Build ${build}` }), when(iso), make('span', { textContent: size(bytes) })];
+    const parts = [`Build ${build}, published `, when(iso), ` (${size(bytes)}).`];
     if (!list) {
       const more = make('a', { href: new URL(`news.html#${slug}`, root).href, textContent: 'What’s new' });
       more.setAttribute('aria-label', `What’s new in ${app.name}`);
-      parts.push(more);
+      parts.push(' ', more);
     }
-    el.replaceChildren(...parts.flatMap((part, i) => i ? [' · ', part] : [part]));
+    el.replaceChildren(...parts);
     el.classList.add('release-line');
     el.hidden = false;
     const every = file !== app.latest && make('p', { className: 'release-every' },
