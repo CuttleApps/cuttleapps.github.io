@@ -31,6 +31,32 @@
   font-weight: 560; transition: border-radius .35s var(--emphasized);
 }
 .release-check:hover, .release-check:active { border-radius: 14px; }
+.release-check { position: relative; isolation: isolate; overflow: hidden; }
+.release-check .check-label { transition: opacity .2s; }
+/* A file is being carried over the page, and then over the button itself. */
+.carrying .release-check { outline: 3px dashed var(--primary); outline-offset: 4px; }
+.release-check.over { border-radius: 14px; outline-style: solid; background: var(--primary); color: var(--on-primary); transform: scale(1.08); }
+.release-check.over > * { pointer-events: none; }
+.release-check { transition: border-radius .35s var(--emphasized), transform .4s var(--spring), background-color .3s, color .3s; }
+.release-check::before, .check-pick::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--primary); opacity: 0; transform: scaleX(var(--done, 0)); transform-origin: 0 50%; transition: transform .25s linear, opacity .3s; }
+.release-check[data-state="busy"]::before, .check-pick[data-state="busy"]::before { opacity: .3; }
+.release-check[data-state="match"] .check-icon-print { display: none; }
+.release-check[data-state="match"] .check-icon-done { display: block; animation: check-pop .6s var(--spring); }
+.check-wrap { position: relative; width: fit-content; }
+.check-answer {
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 10; display: flex; align-items: flex-start; gap: 8px; width: min(400px, 100vw - 64px); padding: 16px 8px 18px 20px;
+  border-radius: 24px; background: var(--surface-container-high); color: var(--on-surface); box-shadow: 0 8px 28px #0005; transform-origin: 60px 0; transition: background-color .3s, color .3s; animation: answer-in .5s var(--spring);
+}
+.check-answer .pick-words { flex: 1; padding-top: 4px; }
+.answer-close { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: inherit; }
+.answer-close:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+@keyframes answer-in { from { opacity: 0; transform: scale(.5); } }
+/* Three answers that can't be mixed up: the newest build, an older one, and a file that isn't ours. */
+#installer .release-check[data-state="match"], .release-check[data-state="match"], .check-answer[data-state="match"], .check-pick[data-state="match"] { background: var(--primary); color: var(--on-primary); }
+#installer .release-check[data-state="older"], .release-check[data-state="older"], .check-answer[data-state="older"], .check-pick[data-state="older"] { background: var(--tertiary-container); color: var(--on-tertiary-container); }
+#installer .release-check[data-state="unknown"], .release-check[data-state="unknown"], .check-answer[data-state="unknown"], .check-pick[data-state="unknown"] { background: #ffdad6; color: #410002; }
+:root[data-theme="dark"] :is(#installer .release-check, .release-check, .check-answer, .check-pick)[data-state="unknown"] { background: #93000a; color: #ffdad6; }
+.check-answer a { color: inherit; }
 .check-icon { flex: none; width: 24px; height: 24px; fill: currentColor; }
 .check-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .check {
@@ -49,6 +75,30 @@
 .check-wave:first-child { fill: var(--primary); }
 .check-body { padding: 12px 20px 24px; }
 .check-body > p { margin: 0 8px 20px; }
+.check-pick {
+  position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 16px; min-height: 104px; margin-bottom: 8px; padding: 18px 20px;
+  border-radius: 24px; background: var(--primary-container); color: var(--on-primary-container); cursor: pointer; transition: border-radius .4s var(--emphasized), background-color .4s, color .4s;
+}
+.check-pick:hover, .check-pick.over { border-radius: 40px; }
+.check-pick:focus-within { outline: 3px solid var(--on-surface); outline-offset: 2px; }
+/* The colour fills the area from the left as the file is read. */
+.pick-badge { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--primary); color: var(--on-primary); transition: border-radius .5s var(--spring); }
+.check-pick:hover .pick-badge { border-radius: 18px; }
+.pick-badge .check-icon { width: 28px; height: 28px; }
+.pick-words { display: grid; gap: 2px; min-width: 0; overflow-wrap: anywhere; font-size: var(--text-small); line-height: 1.45; }
+.pick-words strong { font-size: 19px; font-weight: 560; }
+.check-pick[data-state="busy"] .pick-badge { animation: pick-busy 1.4s var(--emphasized) infinite; }
+.check-pick[data-state="match"] { animation: pick-match .6s var(--spring); }
+.check-pick[data-state="match"] .pick-badge { background: var(--on-primary); color: var(--primary); }
+.check-pick[data-state="match"] .check-icon-file { display: none; }
+.check-pick[data-state="match"] .check-icon-done { display: block; animation: check-pop .6s var(--spring); }
+.check-pick[data-state="older"] .pick-badge { background: var(--on-tertiary-container); color: var(--tertiary-container); }
+.check-pick[data-state="unknown"] .pick-badge { background: #410002; color: #ffdad6; }
+:root[data-theme="dark"] .check-pick[data-state="unknown"] .pick-badge { background: #ffdad6; color: #93000a; }
+.check-pick a { color: inherit; }
+@keyframes pick-busy { 50% { border-radius: 16px; transform: rotate(90deg); } to { transform: rotate(180deg); } }
+@keyframes pick-match { 40% { transform: scale(1.03); } }
+.same { box-shadow: inset 0 0 0 3px var(--primary); }
 .check-file { padding: 16px; border-radius: 24px; background: var(--surface-container); }
 .check-file + .check-file { margin-top: 8px; }
 .check-name { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }

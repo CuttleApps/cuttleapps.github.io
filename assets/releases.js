@@ -46,6 +46,7 @@
     copy: 'M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z',
     done: 'M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z',
     close: 'M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z',
+    file: 'M14.59 2.59c-.38-.38-.89-.59-1.42-.59H6c-1.1 0-2 .9-2 2v16c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8.83c0-.53-.21-1.04-.59-1.41l-4.82-4.83zM13 8V3.500L18.500 9H14c-.55 0-1-.45-1-1z',
   };
   function svg(viewBox, className, ...paths) {
     const el = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -66,10 +67,10 @@
   function checksum(files, app) {
     const good = files.filter(({ sha256 }) => /^[0-9a-f]{64}$/.test(sha256));
     if (!good.length) return null;
-    const button = make('button', { type: 'button', className: 'release-check' }, icon('print'), 'Check your download');
+    const button = make('button', { type: 'button', className: 'release-check' }, icon('print'), icon('done'), make('span', { className: 'check-label', textContent: 'Check your download' }));
     button.setAttribute('aria-haspopup', 'dialog');
     button.addEventListener('click', () => openCheck(button, good, app));
-    return button;
+    return dropOn(button, app);
   }
 
   /* Two waves, each drawn twice as wide as the sheet and repeating, so they can drift sideways without a seam. */
@@ -90,11 +91,13 @@
     const title = make('h2', { id: 'check-title', textContent: 'Check your download' });
     const shut = make('button', { type: 'button', className: 'check-close' }, icon('close'));
     shut.setAttribute('aria-label', 'Close');
-    const dialog = make('dialog', { className: 'check' }, make('div', { className: 'check-inside' },
+    const dialog = make('dialog', { className: 'check' });
+    dialog.append(make('div', { className: 'check-inside' },
       make('header', {}, make('div', {}, title, make('p', { textContent: `${app.name}, build ${app.latest.build}` })), shut, waves()),
       make('div', { className: 'check-body' },
         make('p', {}, 'Every file has its own code, called a SHA-256. If the code of your file is the same as the one here, it’s exactly the file we published. ',
           make('a', { href: new URL('help.html#checksum', root).href, textContent: 'How to find your file’s code' })),
+        pick(dialog, app),
         ...files.map(file => sum(file, files.length > 1 && (file === files[0] ? 'For most phones' : 'For every device'), dialogDrift)))));
     function dialogDrift() { drift(dialog); }
     dialog.setAttribute('aria-labelledby', title.id);
@@ -139,6 +142,157 @@
     dialog.addEventListener('close', () => dialog.remove());
   }
 
+  /* An area to tap: choose the downloaded file, and it's compared with every app's newest files. The file is
+     read on this device (sha256.js) and goes nowhere. */
+  const known = {};
+  function describe(sha256) {
+    for (const app of Object.values(known)) {
+      for (const file of [main(app), app.latest]) {
+        if (file.sha256 !== sha256) continue;
+        const which = main(app) === app.latest ? '' : file === app.latest ? ', the file for every device' : ', the file for most phones';
+        return { app, text: `This is ${app.name}, build ${app.latest.build}${which}.` };
+      }
+    }
+    return null;
+  }
+  /* Which older build a file is from: checksums.json lists every APK of every build, and GitHub knows any
+     that came out since. Gives null for a file we never published, and throws if that can't be known. */
+  async function older(app, sha256) {
+    const response = await fetch(new URL('checksums.json', root), { cache: 'no-cache' });
+    if (!response.ok) throw new Error('No list of older builds');
+    for (const [slug, builds] of Object.entries(await response.json())) {
+      const build = Object.keys(builds).find(number => builds[number].includes(sha256));
+      if (build && known[slug]) return { app: known[slug], build: Number(build) };
+    }
+    const [, repo] = app.latest.url.match(/^https:\/\/github\.com\/([\w-]+\/[\w-]+)\//);
+    const recent = await fetch(`https://api.github.com/repos/${repo}/releases?per_page=10`).then(r => r.ok ? r.json() : []).catch(() => []);
+    const release = recent.find(r => /^build-\d+$/.test(r.tag_name) && r.assets.some(a => a.digest === `sha256:${sha256}`));
+    return release ? { app, build: Number(release.tag_name.slice(6)) } : null;
+  }
+
+  /* Reads a file and calls say(state, heading, body) as it goes. The states: 'busy', 'match' for a newest
+     build, 'older' for a real but older one, 'unknown' for a file we never published, 'unsure' if it
+     couldn't be told. Only the checksum decides, never the file's name. Returns a way to stop. */
+  function inspect(file, app, say, progress) {
+    let stopped = false;
+    const tell = (...what) => { if (!stopped) say(...what); };
+    const failed = () => tell('unsure', 'That file couldn’t be read', ['Check that the download has finished, then try again.']);
+    const link = (text, href) => make('a', { href, textContent: text });
+    tell('busy', 'Checking…', [file.name]);
+    const worker = new Worker(new URL('sha256.js' + new URL(here).search, here));
+    worker.onerror = failed;
+    worker.onmessage = async ({ data }) => {
+      if (data.failed) return failed();
+      if (data.done) return progress(data.done);
+      worker.terminate();
+      const found = describe(data.sha256);
+      if (found) return tell('match', 'It matches', [`${found.text} It’s the newest, and exactly the file we published.`], data.sha256);
+      try {
+        const old = await older(app, data.sha256);
+        if (old) tell('older', 'It’s an older build', [`This is ${old.app.name}, build ${old.build}. It’s a file we published, but there’s a newer one. `,
+          link(`Download build ${old.app.latest.build}`, ours(main(old.app).url))]);
+        else tell('unknown', 'It doesn’t match', ['This isn’t a file we published. Usually that means the download didn’t finish. Download it again from here and check the new one. If that doesn’t match either, don’t install it, and ',
+          link('tell us', new URL('help.html#report', root).href), '.']);
+      } catch {
+        tell('unsure', 'It isn’t the newest build', ['The list of older builds couldn’t be loaded, so we can’t say whether it’s one of those. Try again when you’re online.']);
+      }
+    };
+    worker.postMessage(file);
+    return () => { stopped = true; worker.terminate(); };
+  }
+
+  function pick(dialog, app) {
+    const title = make('strong', { textContent: 'Choose your downloaded file' });
+    const text = make('span', { textContent: 'It’s checked on this device and isn’t sent anywhere.' });
+    // No "accept" here: some phones save an APK as an unknown kind of file and would grey it out.
+    const input = make('input', { type: 'file', className: 'check-hidden' });
+    const words = make('span', { className: 'pick-words' }, title, text);
+    words.setAttribute('role', 'status');
+    const area = make('label', { className: 'check-pick' }, input, make('span', { className: 'pick-badge' }, icon('file'), icon('done')), words);
+    let stop;
+    function read(file) {
+      stop?.();
+      area.style.setProperty('--done', 0);
+      dialog.querySelectorAll('.check-file.same').forEach(box => box.classList.remove('same'));
+      stop = inspect(file, app, (state, heading, body, sha256) => {
+        area.dataset.state = state;
+        title.textContent = heading;
+        text.replaceChildren(...body);
+        if (state !== 'match') return;
+        dialog.querySelector(`.check-file[data-sha256="${sha256}"]`)?.classList.add('same');
+        drift(dialog);
+      }, done => area.style.setProperty('--done', done.toFixed(3)));
+    }
+    input.addEventListener('change', () => { if (input.files[0]) read(input.files[0]); input.value = ''; });
+    droppable(area, read);
+    dialog.addEventListener('close', () => stop?.());
+    return area;
+  }
+
+  /* Files can be dropped on the area above, or straight on a "Check your download" button. */
+  const hasFile = event => event.dataTransfer?.types.includes('Files');
+  function droppable(target, read) {
+    // Moving between the target's own parts also counts as leaving one of them, so keep count.
+    let inside = 0;
+    const over = on => { inside = on ? inside + 1 : Math.max(0, inside - 1); target.classList.toggle('over', inside > 0); };
+    target.addEventListener('dragenter', event => { if (hasFile(event)) over(true); });
+    target.addEventListener('dragleave', event => { if (hasFile(event)) over(false); });
+    target.addEventListener('drop', event => {
+      if (!hasFile(event)) return;
+      inside = 0;
+      target.classList.remove('over');
+      if (event.dataTransfer.files[0]) read(event.dataTransfer.files[0]);
+    });
+  }
+  // A near miss would otherwise make the browser open or download the file.
+  let leaving;
+  const carrying = on => document.documentElement.classList.toggle('carrying', on);
+  addEventListener('dragover', event => {
+    if (!hasFile(event)) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = event.target.closest?.('.release-check, .check-pick') ? 'copy' : 'none';
+    carrying(true);
+    clearTimeout(leaving);
+    leaving = setTimeout(carrying, 400, false);
+  });
+  addEventListener('drop', event => { if (hasFile(event)) { event.preventDefault(); carrying(false); } });
+
+  /* The answer to a file dropped on a button floats beside it, so the page stays where it is. */
+  function dropOn(button, app) {
+    const label = button.querySelector('.check-label');
+    const wrap = make('div', { className: 'check-wrap' }, button);
+    let stop, card;
+    function clear() {
+      stop?.();
+      card?.remove();
+      card = stop = null;
+      delete button.dataset.state;
+      label.textContent = 'Check your download';
+    }
+    droppable(button, file => {
+      clear();
+      button.style.setProperty('--done', 0);
+      const title = make('strong'), text = make('span');
+      const words = make('div', { className: 'pick-words' }, title, text);
+      words.setAttribute('role', 'status');
+      const shut = make('button', { type: 'button', className: 'answer-close' }, icon('close'));
+      shut.setAttribute('aria-label', 'Close');
+      shut.addEventListener('click', () => { clear(); button.focus({ preventScroll: true }); });
+      card = make('div', { className: 'check-answer' }, words, shut);
+      wrap.append(card);
+      stop = inspect(file, app, (state, heading, body) => {
+        button.dataset.state = card.dataset.state = state;
+        label.textContent = heading;
+        title.textContent = heading;
+        text.replaceChildren(...body);
+      }, done => button.style.setProperty('--done', done.toFixed(3)));
+    });
+    button.addEventListener('click', clear);
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && card) clear(); });
+    document.addEventListener('pointerdown', event => { if (card && !wrap.contains(event.target)) clear(); });
+    return wrap;
+  }
+
   function sum({ sha256, url }, label, onCopy) {
     const file = url.split('/').pop();
     // In groups of four, which are much easier to compare by eye.
@@ -160,6 +314,7 @@
       make('span', { className: 'check-hidden', textContent: ` the code for ${file}` }));
     const box = make('section', { className: 'check-file' },
       make('div', { className: 'check-name' }, make('div', {}, label && make('h3', { textContent: label }), make('p', { textContent: file })), copy, said), code);
+    box.dataset.sha256 = sha256;
     let timer;
     copy.addEventListener('click', async () => {
       let done = true;
@@ -202,6 +357,7 @@
   }
 
   function show(slug, app) {
+    known[slug] = app;
     for (const el of lines) if (el.dataset.release === slug) fill(el, app, slug);
     // The links in the page use a file name that always exists; swap in the newest build itself.
     for (const el of document.querySelectorAll('a[data-apk]')) {

@@ -40,7 +40,7 @@ GitHub Actions keeps `releases.json` and `feed.xml` (hourly, `scripts/releases.p
 dark version. An hourly workflow runs it. To preview, use `--local-root` with a folder holding the app
 repositories. An app's `.shoal-app.json` sets its name and description.
 
-The app screens on the home page are drawn by `scripts/draw-screens.py` as SVG in Material colour roles, so they follow the theme. Change a screen there, run it, and commit `index.html` too. `scripts/draw-qr.py` draws the QR code; run it again if the address changes. The "Take screenshots" workflow takes real pictures of the apps for `shots/`, which the app READMEs use.
+The app screens on the home page are drawn by `scripts/draw-screens.py` as SVG in Material colour roles, so they follow the theme. Change a screen there, run it, and commit `index.html` too. `scripts/draw-qr.py` draws the QR code; run it again if the address changes. `checksums.json` lists the SHA-256 of every APK ever released, so "Check your download" can name an older build; `scripts/releases.py` keeps it up to date. The "Take screenshots" workflow takes real pictures of the apps for `shots/`, which the app READMEs use.
 
 ## AI disclosure
 

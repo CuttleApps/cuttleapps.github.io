@@ -27,7 +27,7 @@ jobs:
         run: python3 scripts/releases.py
       - name: Save if changed
         run: |
-          git add releases.json feed.xml
+          git add releases.json feed.xml checksums.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

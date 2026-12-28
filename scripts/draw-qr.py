@@ -29,13 +29,13 @@ for y, row in enumerate(grid):
             x += 1
         path += f'M{start} {y}h{x - start}v1h{start - x}z'
 host = re.sub(r'^https?://|/$', '', address)
-svg = (f'<svg viewBox="-4 -4 {size + 8} {size + 8}" role="img" aria-label="QR code for {host}">'
+svg = (f'<svg class="qr" viewBox="-4 -4 {size + 8} {size + 8}" role="img" aria-label="QR code for {host}">'
        f'<path fill="currentColor" shape-rendering="crispEdges" d="{path}"/>'
        f'<g transform="translate({middle} {middle})"><g class="qr-breath"><g class="qr-cookie"><use href="#cookie" transform="scale(4.2)"/></g></g></g>'
        f'<svg class="qr-fish" x="{middle - 3.9}" y="{middle - 3.9}" width="7.8" height="7.8" viewBox="26 26 56 56">'
        + ''.join(f'<use href="#{app}"/>' for app in ('cuttle-apps', 'cuttletube', 'cuttlefeed', 'cuttlenotes')) + '</svg></svg>')
 page = Path(__file__).parent.parent / 'index.html'
-text, found = re.subn(r'(<div class="phone-code">)<svg.*?</svg>(?=<p>)', lambda m: m[1] + svg, page.read_text(), flags=re.S)
+text, found = re.subn(r'(<button class="qr-open"[^>]*>)<svg.*?</svg>(?=</button>)', lambda m: m[1] + svg, page.read_text(), flags=re.S)
 if found != 1:
     sys.exit('Could not find the QR code in index.html')
 page.write_text(text)

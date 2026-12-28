@@ -103,10 +103,32 @@ def asset(found):
     }
 
 
+def published(releases):
+    """Each build's checksums, so the site can recognise a file from any of them."""
+    found = {}
+    for release in releases:
+        tag = re.fullmatch(r"build-(\d+)", release["tag_name"])
+        if tag and not release["draft"]:
+            # The same file is often there under two names.
+            sums = {(a.get("digest") or "")[7:] for a in release["assets"] if a["name"].endswith(".apk")}
+            found[int(tag[1])] = sorted(s for s in sums if re.fullmatch(r"[0-9a-f]{64}", s))
+    return found
+
+
+checksums = {}
+
+
 def collect(slug, name):
     api = f"https://api.github.com/repos/{ORG}/{REPOS[slug]}/releases"
     builds = []
-    for release in get(f"{api}?per_page=100"):
+    releases = page = get(f"{api}?per_page=100")
+    checksums[slug] = published(page)
+    number = 1
+    while len(page) == 100:
+        number += 1
+        page = get(f"{api}?per_page=100&page={number}")
+        checksums[slug].update(published(page))
+    for release in releases:
         tag = re.fullmatch(r"build-(\d+)", release["tag_name"])
         if tag and not release["draft"] and not release["prerelease"]:
             builds.append((int(tag[1]), release))
@@ -193,4 +215,9 @@ with open("releases.json", "w", encoding="utf-8") as out:
     out.write("\n")
 with open("feed.xml", "w", encoding="utf-8") as out:
     out.write(atom)
+with open("checksums.json", "w", encoding="utf-8") as out:
+    # One build to a line, so a new build is a small change.
+    out.write("{\n" + ",\n".join(
+        f'"{slug}": {{\n' + ",\n".join(f'"{build}": {json.dumps(sums)}' for build, sums in sorted(found.items()) if sums) + "\n}"
+        for slug, found in checksums.items()) + "\n}\n")
 print(", ".join(f"{app['name']} {app['latest']['build']} ({len(app['notes'])} with notes)" for app in apps.values()))
