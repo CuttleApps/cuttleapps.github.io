@@ -23,7 +23,7 @@
   const longDate = new Intl.DateTimeFormat(undefined, { dateStyle: 'long' });
   const date = iso => longDate.format(new Date(iso));
   const size = bytes => new Intl.NumberFormat(undefined, { style: 'unit', unit: 'megabyte', maximumFractionDigits: 0 }).format(bytes / 1e6);
-  const ours = url => /^https:\/\/github\.com\/[\w-]+\/(squill|angelfish|butterflyfish|shoal)\/releases\//.test(url) ? url : null;
+  const ours = url => /^https:\/\/github\.com\/[\w-]+\/(squill|angelfish|butterflyfish|shoal|cuttlenotes|cuttletube|cuttlefeed|cuttle-apps)\/releases\//.test(url) ? url : null;
 
   function make(tag, props = {}, ...children) {
     const el = Object.assign(document.createElement(tag), props);
@@ -104,9 +104,10 @@
      GitHub itself, which already serves this page, and shows anything newer. If that fails, nothing changes. */
   function newest(apps) {
     for (const [slug, app] of Object.entries(apps)) {
-      const [, owner] = app.latest.url.match(/^https:\/\/github\.com\/([\w-]+)\//) || [];
-      if (!owner) continue;
-      fetch(`https://api.github.com/repos/${owner}/${slug}/releases/latest`)
+      // The repository's address comes from the last known build, so it follows a rename.
+      const [, repo] = app.latest.url.match(/^https:\/\/github\.com\/([\w-]+\/[\w-]+)\//) || [];
+      if (!repo) continue;
+      fetch(`https://api.github.com/repos/${repo}/releases/latest`)
         .then(response => response.ok ? response.json() : null)
         .then(release => {
           const build = Number(/^build-(\d+)$/.exec(release?.tag_name)?.[1]);

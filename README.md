@@ -1,20 +1,24 @@
-<p align="center"><img src="assets/readme/shoalapps.github.io.svg" alt="Cuttle Apps - by the community, for the community" width="100%"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/shoalapps.github.io-dark.svg">
+  <img src="assets/readme/shoalapps.github.io.svg" alt="Cuttle Apps" width="100%">
+</picture>
 
-The website for [Cuttle Apps](https://github.com/ShoalApps): open-source Android apps, formerly Shoal, that take on your
-wallpaper's colours with Material You.
+This is the website for [Cuttle Apps](https://github.com/ShoalApps). It's at <https://shoalapps.github.io>.
 
-Plain HTML, CSS and JavaScript with nothing to build. Pushing to `main` publishes it with GitHub Pages.
+It's plain HTML, CSS and JavaScript, so there's nothing to build. Pushing to `main` publishes it with GitHub Pages.
 
 | Page | What it's for |
 | --- | --- |
-| `index.html` | The apps, the people and the ideas behind them |
-| `news.html` | What's new in each app, also as an Atom feed in `feed.xml` |
+| `index.html` | The apps, how AI is used, credits |
+| `news.html` | What changed in each app, also as an Atom feed in `feed.xml` |
 | `help.html` | Installing, updating, checking a download and fixing problems |
 | `privacy.html`, `legal.html` | The policies the apps link to |
-| `404.html` | Lost at sea |
+| `404.html` | The page for a wrong address |
 
 `assets/shoal.css` holds the shared colours, sizes and parts. `assets/palette.js` works out a Material You
 palette from a wallpaper colour, and `assets/theme.js` applies the saved one to every page before it's drawn.
+
+What's planned for the apps is in the [roadmap](ROADMAP.md).
 
 ## Working on it
 
@@ -24,25 +28,27 @@ you push: it finds broken links, missing files, repeated ids and invalid data. P
 When you change a stylesheet or script, change the `?v=` after its name wherever it's used, so browsers
 fetch the new one.
 
+Animations are in `assets/ocean.css` and `assets/ocean.js`. They stop for people who ask for reduced motion,
+when the pause button is pressed, and while the page is hidden.
+
 ## Data that updates itself
 
 GitHub Actions keeps `releases.json` and `feed.xml` (hourly, `scripts/releases.py`), `contributors.json`
-(daily) and `followers.json` (hourly) up to date, so the site never calls GitHub's API from a visitor's browser.
+(daily) and `followers.json` (hourly) up to date. The home page also asks GitHub whether there are newer builds.
 
-Free software under the GPL-3.0.
+`scripts/readme-headers.py` draws the picture at the top of each app's README from its icon, in a light and a
+dark version. An hourly workflow runs it. To preview, use `--local-root` with a folder holding the app
+repositories. An app's `.shoal-app.json` sets its name and description.
 
-## Roadmap
+The "Take screenshots" workflow takes pictures of the apps for `shots/`.
 
-See the [Cuttle Apps roadmap](ROADMAP.md) for shipped features and planned work across the apps.
+## AI disclosure
 
-## Support
+This site was mostly made by AI. Claude, from Anthropic, wrote most of the pages, styles and scripts, and drew
+the pictures. By 28 December 2026 it was credited on 42 of the 50 changes here, not counting automatic updates.
+[calamityCocoa](https://github.com/calamityCocoa) decides what goes on it. The site has more on
+[how AI is used in the apps](https://shoalapps.github.io/#ai).
 
-Cuttle Apps is free, open source and has no ads. If you'd like to help it keep going, you can [support Cuttle Apps on Liberapay](https://liberapay.com/ShoalApps).
+## Licence and support
 
-## Fish motion
-
-Fish motion is in `assets/ocean.css` and `assets/ocean.js`. It honours reduced motion, includes a persistent pause control, and pauses decorative motion when the page is hidden.
-
-## README headers
-
-The app README headers use self-contained SVGs in `assets/readme/`. An hourly workflow discovers Android repositories in ShoalApps and regenerates every app's header, including the icons of its siblings. New Android apps with the standard launcher vector and colour files are included automatically. `.shoal-app.json` can supply a display name, description or alternative icon paths. Run `python scripts/readme-headers.py --local-root /path/to/checkouts` for a local preview. GitHub may cache README images briefly.
+Free software under the GPL-3.0. If you'd like to give something, there's a [Liberapay page](https://liberapay.com/ShoalApps).
