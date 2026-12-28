@@ -6,6 +6,17 @@
   menu?.addEventListener('keydown', event => {
     if (event.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
   });
+  // Mark the part of the page being read in the rail.
+  const rail = new Map([...document.querySelectorAll('.rail nav a[href^="#"]')].map(link => [link.hash.slice(1), link]));
+  if (rail.size && 'IntersectionObserver' in window) {
+    const reading = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (isIntersecting) rail.get(target.id).setAttribute('aria-current', 'true');
+        else rail.get(target.id).removeAttribute('aria-current');
+      }
+    }, { rootMargin: '-45% 0px -55%' });
+    for (const id of rail.keys()) reading.observe(document.getElementById(id));
+  }
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const button = document.getElementById('motion-toggle');
   let choice = null;

@@ -1,0 +1,52 @@
+/* The drawn app screens (scripts/draw-screens.py). Each class is a Material colour role, so the
+   screens follow the page's theme and wallpaper colour. */
+.scr { display: block; width: 100%; height: auto; font-family: Roboto, "Google Sans Flex", system-ui, sans-serif; letter-spacing: 0; text-rendering: geometricPrecision; pointer-events: none; user-select: none; }
+/* .scn is on the drawing itself, so that copies made with <use> are coloured too. */
+.scn .f { fill: var(--surface); }
+.scn .c { fill: var(--surface-container); }
+.scn .h { fill: var(--surface-container-highest); }
+.scn .s, .scn text:not([class]) { fill: var(--on-surface); }
+.scn .v { fill: var(--on-surface-variant); }
+.scn .o { fill: var(--outline); }
+.scn .ov { fill: var(--outline-variant); }
+.scn .p, .scn .pt { fill: var(--primary); }
+.scn .op { fill: var(--on-primary); }
+.scn .pc { fill: var(--primary-container); }
+.scn .opc { fill: var(--on-primary-container); }
+.scn .sc { fill: var(--secondary-container); }
+.scn .osc { fill: var(--on-secondary-container); }
+.scn .tc { fill: var(--tertiary-container); }
+.scn .otc { fill: var(--on-tertiary-container); }
+.scn .ts { fill: var(--tertiary-soft); }
+.scn .line { fill: none; stroke: var(--outline); }
+.scn .box { fill: none; stroke: var(--on-surface-variant); stroke-width: 2; }
+.scn .tick { fill: none; stroke: var(--on-primary); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.scn .track { fill: var(--surface-container-highest); stroke: var(--outline); stroke-width: 2; }
+.scn .fab { filter: drop-shadow(0 3px 4px #0003); }
+/* Over a video, which looks the same in both themes */
+.scn .white { fill: #fff; }
+.scn .veil { fill: #0008; }
+.scn .scrim { fill: #000c; }
+.scn .wdim { fill: #fff6; }
+.scn .p2 { fill: color-mix(in srgb, var(--primary) 45%, #fff); }
+.scn .like { fill: #e5486b; }
+.scn .sun { fill: #ffc24b; }
+/* SponsorBlock's own colours, which mean something, so they stay */
+.scn .seg1 { fill: #00d400; } .scn .seg2 { fill: #008fd6; } .scn .seg3 { fill: #cc00ff; } .scn .seg4 { fill: #ffe500; }
+.scn .seg5 { fill: #00e5e5; } .scn .seg6 { fill: #1a1af0; } .scn .seg7 { fill: #ff9900; } .scn .seg8 { fill: #7300ff; }
+/* Pictures: in-between tones */
+.scn .ab { fill: var(--abyss); }
+.scn .f2 { fill: color-mix(in srgb, var(--primary-container) 25%, #fff); }
+.scn .a1 { fill: color-mix(in srgb, var(--primary) 22%, var(--primary-container)); }
+.scn .a2 { fill: color-mix(in srgb, var(--primary) 45%, var(--abyss)); }
+.scn .a3 { fill: color-mix(in srgb, var(--tertiary-container) 35%, var(--tertiary-soft)); }
+.scn .a4 { fill: color-mix(in srgb, var(--tertiary-container) 45%, var(--tertiary-soft)); }
+.scn .dash { fill: none; stroke: var(--primary-container); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
+.scn .slash { fill: none; stroke: var(--tertiary-soft); stroke-width: 9; stroke-linecap: round; }
+.scn .stem { fill: none; stroke: var(--primary); stroke-width: 7; stroke-linecap: round; }
+.scn .sea { fill: var(--hero); }
+.scn .osea { fill: var(--on-hero); }
+.scn .wave1 { fill: var(--on-hero); opacity: .22; }
+.scn .wave2 { fill: var(--on-hero); opacity: .32; }
+.scn .gone { text-decoration: line-through; }
+.scn .link { text-decoration: underline; }
