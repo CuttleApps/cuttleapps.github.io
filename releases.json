@@ -398,14 +398,25 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 128,
-      "date": "2026-12-27T14:12:35Z",
-      "size": 9492825,
-      "sha256": "dadb54f41ca6b2fe2ebf8dca40cab380d02706557aec37c85c02682997d982b8",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-128/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-128"
+      "build": 129,
+      "date": "2026-12-28T07:37:33Z",
+      "size": 9493573,
+      "sha256": "092163bc2cda1225ac8a573e2c0d42afe6d938be9928c1bb94e5d1d23e143b41",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-129/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-129"
     },
     "notes": [
+      {
+        "build": 129,
+        "date": "2026-12-28T07:37:33Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-129",
+        "items": [
+          {
+            "title": "New episodes, ready to play",
+            "body": "Let a podcast download its newest episodes by itself. Open Feeds, RSS, then the podcast's menu, and tap Download new episodes. It waits for Wi-Fi and keeps the newest 3."
+          }
+        ]
+      },
       {
         "build": 128,
         "date": "2026-12-27T14:12:35Z",
@@ -528,17 +539,6 @@
           {
             "title": "Listen to podcasts",
             "body": "Episodes from your RSS feeds now play in CuttleFeed, with the screen off and while you do something else. Skip, change the speed or pause from the app or Android's own controls. Each episode carries on where you stopped."
-          }
-        ]
-      },
-      {
-        "build": 117,
-        "date": "2026-12-26T09:36:27Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-117",
-        "items": [
-          {
-            "title": "Better translations",
-            "body": "The words on buttons, tabs and notifications are rewritten in Spanish, French, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Swedish, and translations that made no sense are gone from every language."
           }
         ]
       }

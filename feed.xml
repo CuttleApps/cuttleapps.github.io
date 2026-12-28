@@ -6,8 +6,17 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-27T18:30:23Z</updated>
+  <updated>2026-12-28T07:37:33Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 129</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-129</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-129"/>
+    <published>2026-12-28T07:37:33Z</published>
+    <updated>2026-12-28T07:37:33Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New episodes, ready to play:&lt;/strong&gt; Let a podcast download its newest episodes by itself. Open Feeds, RSS, then the podcast's menu, and tap Download new episodes. It waits for Wi-Fi and keeps the newest 3.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 147</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-147</id>
@@ -349,15 +358,6 @@
     <updated>2026-12-26T10:45:01Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Listen to podcasts:&lt;/strong&gt; Episodes from your RSS feeds now play in CuttleFeed, with the screen off and while you do something else. Skip, change the speed or pause from the app or Android's own controls. Each episode carries on where you stopped.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 117</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-117</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-117"/>
-    <published>2026-12-26T09:36:27Z</published>
-    <updated>2026-12-26T09:36:27Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Better translations:&lt;/strong&gt; The words on buttons, tabs and notifications are rewritten in Spanish, French, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Swedish, and translations that made no sense are gone from every language.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleNotes build 47</title>
