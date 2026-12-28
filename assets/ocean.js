@@ -148,14 +148,14 @@
   if (people.length > MOST) {
     const more = document.createElement('a');
     more.className = 'clam-more';
-    more.href = 'https://github.com/orgs/ShoalApps/followers';
+    more.href = 'https://github.com/orgs/CuttleApps/followers';
     more.textContent = `and ${people.length - MOST} more`;
     bed.append(more);
   }
   const note = document.getElementById('clams-title');
   note.textContent = people.length === 1 ? 'One pearl on our sea floor. ' : `${people.length} pearls on our sea floor. `;
   const join = document.createElement('a');
-  join.href = 'https://github.com/ShoalApps';
+  join.href = 'https://github.com/CuttleApps';
   join.textContent = 'Follow us on GitHub to add yours';
   note.append(join);
   section.hidden = false;

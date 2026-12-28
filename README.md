@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/shoalapps.github.io-dark.svg">
-  <img src="assets/readme/shoalapps.github.io.svg" alt="Cuttle Apps" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cuttleapps.github.io-dark.svg">
+  <img src="assets/readme/cuttleapps.github.io.svg" alt="Cuttle Apps" width="100%">
 </picture>
 
-This is the website for [Cuttle Apps](https://github.com/ShoalApps). It's at <https://shoalapps.github.io>.
+This is the website for [Cuttle Apps](https://github.com/CuttleApps). It's at <https://cuttleapps.github.io>.
 
 It's plain HTML, CSS and JavaScript, so there's nothing to build. Pushing to `main` publishes it with GitHub Pages.
 
@@ -47,7 +47,7 @@ The app screens on the home page are drawn by `scripts/draw-screens.py` as SVG i
 This site was mostly made by AI. Claude, from Anthropic, wrote most of the pages, styles and scripts, and drew
 the pictures. By 28 December 2026 it was credited on 42 of the 50 changes here, not counting automatic updates.
 [calamityCocoa](https://github.com/calamityCocoa) decides what goes on it. The site has more on
-[how AI is used in the apps](https://shoalapps.github.io/#ai).
+[how AI is used in the apps](https://cuttleapps.github.io/#ai).
 
 ## Licence and support
 

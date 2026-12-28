@@ -15,15 +15,15 @@ What's done and what's planned across the apps, most important first.
 
 | Project | Work | Status |
 | --- | --- | --- |
-| [CuttleTube](https://github.com/ShoalApps/cuttletube) | Verify playback, queue transitions and offline audio on real devices across network conditions. | Planned |
-| [CuttleFeed](https://github.com/ShoalApps/cuttlefeed) | Verify reply drafts and moderation against live Bluesky accounts. | Planned |
-| [CuttleFeed](https://github.com/ShoalApps/cuttlefeed) | Make X faster and as native as Bluesky, and keep following upstream changes to both services. | In development |
-| [CuttleNotes](https://github.com/ShoalApps/cuttlenotes) | Test stylus pressure, palm rejection and graph linking on real hardware. Cover zoomed graphs and nearby drop targets. | Planned |
-| [CuttleNotes](https://github.com/ShoalApps/cuttlenotes) | Test device sync, encrypted note recovery and reminder delivery across real devices and reboots. | Planned |
+| [CuttleTube](https://github.com/CuttleApps/cuttletube) | Verify playback, queue transitions and offline audio on real devices across network conditions. | Planned |
+| [CuttleFeed](https://github.com/CuttleApps/cuttlefeed) | Verify reply drafts and moderation against live Bluesky accounts. | Planned |
+| [CuttleFeed](https://github.com/CuttleApps/cuttlefeed) | Make X faster and as native as Bluesky, and keep following upstream changes to both services. | In development |
+| [CuttleNotes](https://github.com/CuttleApps/cuttlenotes) | Test stylus pressure, palm rejection and graph linking on real hardware. Cover zoomed graphs and nearby drop targets. | Planned |
+| [CuttleNotes](https://github.com/CuttleApps/cuttlenotes) | Test device sync, encrypted note recovery and reminder delivery across real devices and reboots. | Planned |
 
 ## CuttleFeed parity
 
-Follow the [feature parity tracker](https://github.com/ShoalApps/cuttlefeed/blob/main/compat/FEATURES.md) for Bluesky and X coverage.
+Follow the [feature parity tracker](https://github.com/CuttleApps/cuttlefeed/blob/main/compat/FEATURES.md) for Bluesky and X coverage.
 
 - Search: Independent Posts and People loading, Top and Latest sorting, automatic paging, and retry. NSFW-only paging scans through pages without matches. People search also loads more automatically and keeps its scroll position when switching tabs.
 - Notifications: Filter the inbox by activity type and mark notifications as read from All.
@@ -39,6 +39,6 @@ Follow the [feature parity tracker](https://github.com/ShoalApps/cuttlefeed/blob
 - CuttleNotes imports: Check real Google Keep, Evernote and Notion exports, including attachments and links.
 - CuttleFeed networks: Add the Fediverse and other Twitter-like networks.
 
-Clownfish, Pufferfish and Anglerfish are on hold. The [Cuttle Apps website](https://shoalapps.github.io/) lists them in its archive section. If they return, Clownfish would bring Shorts, Reels and TikTok into one feed with reliable sign-in, and Pufferfish would become a full music app with recommendations on its home page and colours from your wallpaper.
+Clownfish, Pufferfish and Anglerfish are on hold. The [Cuttle Apps website](https://cuttleapps.github.io/) lists them in its archive section. If they return, Clownfish would bring Shorts, Reels and TikTok into one feed with reliable sign-in, and Pufferfish would become a full music app with recommendations on its home page and colours from your wallpaper.
 
 For bugs or feature requests, use the relevant app’s GitHub issue tracker.

@@ -1,5 +1,5 @@
 /* The shared design library. Every page loads this, and so can anything else:
-     <link rel="stylesheet" href="https://shoalapps.github.io/assets/shoal.css">
+     <link rel="stylesheet" href="https://cuttleapps.github.io/assets/shoal.css">
    Change a colour or a size here and it changes everywhere. Pages only add layout of their own. */
 
 /* Google Sans Flex (SIL Open Font License, see fonts/OFL.txt), cut down to the letters used here. */
