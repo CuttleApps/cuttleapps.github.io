@@ -6,64 +6,64 @@
       "date": "2026-12-29T18:17:47Z",
       "size": 5663325,
       "sha256": "b7bd777bdc239b00b6ba019defe6358b7a29d89380e2a850a5503ed1b9766031",
-      "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/build-58/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-58"
+      "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/build-58/CuttleNotes.apk",
+      "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-58"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
         "size": 57554184,
         "sha256": "94af96f77002e72b826e08cc84753061691480414c674c1568d7366243258b41",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.deb"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
         "size": 67047824,
         "sha256": "63016ec452b43aa94b214dac32f394bb53e6e1370fb42309143ef31a086d0e9b",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
         "name": "CuttleNotes-mac.dmg",
         "size": 63938551,
         "sha256": "e7337cf60b8f50a77d1e4e820ff1cfc9be5c2b2b758e60194a041ebc3c798b88",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-mac.dmg"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-mac.dmg"
       },
       {
         "name": "CuttleNotes-windows.msi",
         "size": 63872818,
         "sha256": "eaf458157b63e38caa64ca9d6c2ab6dba804813fc77d381531de202ede35813e",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-windows.msi"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
         "name": "Squill-linux.deb",
         "size": 57481810,
         "sha256": "85e00ff775c09f8b62ab1243756964dd4a2285d9c3232f8e35a3a5bfe1d2ce07",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/Squill-linux.deb"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
         "size": 66980541,
         "sha256": "9ba496880c2990a183c40a3862cf08398e7914baef92484f6f70513337314bb6",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/Squill-linux.tar.gz"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
         "name": "Squill-mac.dmg",
         "size": 63837632,
         "sha256": "603bf3e8548f46639a5f1328017585af9969ffaa9b8aec39b887d9e89576ac4b",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/Squill-mac.dmg"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/Squill-mac.dmg"
       },
       {
         "name": "Squill-windows.msi",
         "size": 63799091,
         "sha256": "9103527aa4480a9c57adff064975b118a87d291b3c7beece23a022835a548c55",
-        "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/desktop-latest/Squill-windows.msi"
+        "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
     "notes": [
       {
         "build": 57,
         "date": "2026-12-28T17:42:19Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-57",
         "items": [
           {
             "title": "Much simpler to use",
@@ -82,7 +82,7 @@
       {
         "build": 56,
         "date": "2026-12-28T13:33:34Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-56",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-56",
         "items": [
           {
             "title": "Undo for deleted folders",
@@ -93,7 +93,7 @@
       {
         "build": 55,
         "date": "2026-12-28T12:17:27Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-55",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-55",
         "items": [
           {
             "title": "Room for titles on computers",
@@ -104,7 +104,7 @@
       {
         "build": 53,
         "date": "2026-12-28T10:06:34Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-53",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-53",
         "items": [
           {
             "title": "Links finish themselves on computers",
@@ -123,7 +123,7 @@
       {
         "build": 52,
         "date": "2026-12-27T13:13:32Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-52",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-52",
         "items": [
           {
             "title": "Templates",
@@ -134,7 +134,7 @@
       {
         "build": 51,
         "date": "2026-12-27T12:27:48Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-51",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-51",
         "items": [
           {
             "title": "Tidier Settings",
@@ -145,7 +145,7 @@
       {
         "build": 50,
         "date": "2026-12-27T11:11:12Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-50",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-50",
         "items": [
           {
             "title": "Select several on your computer",
@@ -156,7 +156,7 @@
       {
         "build": 47,
         "date": "2026-12-25T08:51:09Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-47",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-47",
         "items": [
           {
             "title": "Select several at once",
@@ -175,7 +175,7 @@
       {
         "build": 46,
         "date": "2026-12-25T07:34:22Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-46",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-46",
         "items": [
           {
             "title": "Meet Coulter",
@@ -186,7 +186,7 @@
       {
         "build": 45,
         "date": "2026-12-25T04:50:10Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-45",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-45",
         "items": [
           {
             "title": "Reminders keep the time you typed",
@@ -213,7 +213,7 @@
       {
         "build": 44,
         "date": "2026-12-25T04:35:20Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-44",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-44",
         "items": [
           {
             "title": "A much smaller download",
@@ -224,7 +224,7 @@
       {
         "build": 42,
         "date": "2026-12-25T00:02:00Z",
-        "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-42",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-42",
         "items": [
           {
             "title": "Squill is now CuttleNotes",
@@ -253,19 +253,19 @@
       "date": "2026-12-29T18:56:58Z",
       "size": 209530306,
       "sha256": "3e7ccffdf3bb3956ac414c3c9eaed2123d2b6ba6c94050ee9a7c4b9fc54f8841",
-      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-153/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-153",
+      "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-153/CuttleTube.apk",
+      "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-153",
       "phone": {
         "size": 63161771,
         "sha256": "15b8fd77f7f4959b7719a51e041bba892025a780dac1edd71f738441dba333ec",
-        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-153/CuttleTube-arm64-v8a.apk"
+        "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-153/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
       {
         "build": 153,
         "date": "2026-12-29T18:56:58Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-153",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-153",
         "items": [
           {
             "title": "Play on your TV",
@@ -280,7 +280,7 @@
       {
         "build": 152,
         "date": "2026-12-29T09:41:34Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-152",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-152",
         "items": [
           {
             "title": "Videos start sooner",
@@ -295,7 +295,7 @@
       {
         "build": 151,
         "date": "2026-12-29T02:36:10Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-151",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-151",
         "items": [
           {
             "title": "Pause while it's buffering",
@@ -314,7 +314,7 @@
       {
         "build": 150,
         "date": "2026-12-28T21:52:02Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-150",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-150",
         "items": [
           {
             "title": "Vimeo in CuttleTube's own player",
@@ -329,7 +329,7 @@
       {
         "build": 149,
         "date": "2026-12-28T19:10:19Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-149",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-149",
         "items": [
           {
             "title": "Swipes on the player",
@@ -368,7 +368,7 @@
       {
         "build": 148,
         "date": "2026-12-28T08:30:27Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-148",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-148",
         "items": [
           {
             "title": "Up next, if you like",
@@ -387,7 +387,7 @@
       {
         "build": 147,
         "date": "2026-12-27T18:30:23Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-147",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-147",
         "items": [
           {
             "title": "A page for your downloads",
@@ -402,7 +402,7 @@
       {
         "build": 146,
         "date": "2026-12-27T08:40:10Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-146",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-146",
         "items": [
           {
             "title": "Several videos at once",
@@ -421,7 +421,7 @@
       {
         "build": 145,
         "date": "2026-12-27T06:37:49Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-145",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-145",
         "items": [
           {
             "title": "History, day by day",
@@ -432,7 +432,7 @@
       {
         "build": 144,
         "date": "2026-12-27T05:36:21Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-144",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-144",
         "items": [
           {
             "title": "Views and dates, said properly",
@@ -443,7 +443,7 @@
       {
         "build": 143,
         "date": "2026-12-27T04:36:52Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-143",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-143",
         "items": [
           {
             "title": "Catch up in order",
@@ -454,7 +454,7 @@
       {
         "build": 142,
         "date": "2026-12-27T03:34:59Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-142",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-142",
         "items": [
           {
             "title": "Easier on the eyes",
@@ -471,14 +471,14 @@
       "date": "2026-12-29T18:57:35Z",
       "size": 10843862,
       "sha256": "2e175af28cc936ab742ac7605011d5c57041dd99869c9257d0b4544a2d4e83ad",
-      "url": "https://github.com/ShoalApps/cuttlefeed/releases/download/build-132/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132"
+      "url": "https://github.com/CuttleApps/cuttlefeed/releases/download/build-132/CuttleFeed.apk",
+      "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-132"
     },
     "notes": [
       {
         "build": 132,
         "date": "2026-12-29T18:57:35Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-132",
         "items": [
           {
             "title": "Play videos on your TV",
@@ -493,7 +493,7 @@
       {
         "build": 131,
         "date": "2026-12-29T07:42:22Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-131",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-131",
         "items": [
           {
             "title": "Twitter is a tab like the rest",
@@ -516,7 +516,7 @@
       {
         "build": 130,
         "date": "2026-12-28T08:49:25Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-130",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-130",
         "items": [
           {
             "title": "Say which language you post in",
@@ -527,7 +527,7 @@
       {
         "build": 129,
         "date": "2026-12-28T07:37:33Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-129",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-129",
         "items": [
           {
             "title": "New episodes, ready to play",
@@ -538,7 +538,7 @@
       {
         "build": 128,
         "date": "2026-12-27T14:12:35Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-128",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-128",
         "items": [
           {
             "title": "Sharper, smoother videos",
@@ -549,7 +549,7 @@
       {
         "build": 127,
         "date": "2026-12-27T13:07:56Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-127",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-127",
         "items": [
           {
             "title": "Look after your things on Lemmy",
@@ -560,7 +560,7 @@
       {
         "build": 126,
         "date": "2026-12-27T11:48:20Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-126",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-126",
         "items": [
           {
             "title": "Line up podcasts",
@@ -575,7 +575,7 @@
       {
         "build": 125,
         "date": "2026-12-26T19:41:54Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-125",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-125",
         "items": [
           {
             "title": "Long episodes download fully",
@@ -586,7 +586,7 @@
       {
         "build": 124,
         "date": "2026-12-26T17:57:19Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-124",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-124",
         "items": [
           {
             "title": "Your own lists",
@@ -597,7 +597,7 @@
       {
         "build": 123,
         "date": "2026-12-26T16:49:36Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-123",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-123",
         "items": [
           {
             "title": "Pin your posts",
@@ -608,7 +608,7 @@
       {
         "build": 122,
         "date": "2026-12-26T14:42:21Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-122",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-122",
         "items": [
           {
             "title": "Find podcasts by name",
@@ -619,7 +619,7 @@
       {
         "build": 121,
         "date": "2026-12-26T13:40:26Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-121",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-121",
         "items": [
           {
             "title": "Download episodes",
@@ -636,14 +636,14 @@
       "date": "2026-12-29T22:04:10Z",
       "size": 7259763,
       "sha256": "c4145b17f42675753e636f6322fec0228c8fd034f8df8476831387798fd32e73",
-      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-98/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-98"
+      "url": "https://github.com/CuttleApps/cuttleapps/releases/download/build-98/CuttleApps.apk",
+      "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-98"
     },
     "notes": [
       {
         "build": 97,
         "date": "2026-12-29T00:59:34Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-97",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-97",
         "items": [
           {
             "title": "Testing support for testers",
@@ -654,7 +654,7 @@
       {
         "build": 96,
         "date": "2026-12-28T17:34:01Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-96",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-96",
         "items": [
           {
             "title": "A new look",
@@ -673,7 +673,7 @@
       {
         "build": 95,
         "date": "2026-12-28T15:23:58Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-95",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-95",
         "items": [
           {
             "title": "Moving to Cuttle",
@@ -696,7 +696,7 @@
       {
         "build": 94,
         "date": "2026-12-28T09:50:06Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-94",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-94",
         "items": [
           {
             "title": "Take a break from updates",
@@ -715,7 +715,7 @@
       {
         "build": 93,
         "date": "2026-12-27T16:25:54Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-93",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-93",
         "items": [
           {
             "title": "Your week in updates",
@@ -730,7 +730,7 @@
       {
         "build": 92,
         "date": "2026-12-27T09:44:07Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-92",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-92",
         "items": [
           {
             "title": "While you were away",
@@ -741,7 +741,7 @@
       {
         "build": 91,
         "date": "2026-12-27T08:49:32Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-91",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-91",
         "items": [
           {
             "title": "See when an app updates itself",
@@ -756,7 +756,7 @@
       {
         "build": 88,
         "date": "2026-12-27T07:20:59Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-88",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-88",
         "items": [
           {
             "title": "Choose how often apps update",
@@ -767,7 +767,7 @@
       {
         "build": 87,
         "date": "2026-12-27T06:29:03Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-87",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-87",
         "items": [
           {
             "title": "Clearer with a screen reader",
@@ -778,7 +778,7 @@
       {
         "build": 86,
         "date": "2026-12-27T05:19:29Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-86",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-86",
         "items": [
           {
             "title": "A sky over the sea",
@@ -789,7 +789,7 @@
       {
         "build": 85,
         "date": "2026-12-27T03:51:44Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-85",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-85",
         "items": [
           {
             "title": "Easier to read",
@@ -804,7 +804,7 @@
       {
         "build": 84,
         "date": "2026-12-27T02:36:21Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-84",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-84",
         "items": [
           {
             "title": "Fewer notifications",
