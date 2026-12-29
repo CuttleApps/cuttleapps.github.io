@@ -6,8 +6,107 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-28T13:33:34Z</updated>
+  <updated>2026-12-29T18:57:35Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 132</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-132</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132"/>
+    <published>2026-12-29T18:57:35Z</published>
+    <updated>2026-12-29T18:57:35Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Play videos on your TV:&lt;/strong&gt; Open a video and tap the TV button at the top. It finds Google Cast and AirPlay TVs on your Wi-Fi, and your phone becomes the remote.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One player in every Cuttle app:&lt;/strong&gt; Videos now have the same buttons and gestures as in CuttleTube. Keep tapping a side to skip further, hold for double speed, and spread two fingers to fill the screen.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 153</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-153</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-153"/>
+    <published>2026-12-29T18:56:58Z</published>
+    <updated>2026-12-29T18:56:58Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Play on your TV:&lt;/strong&gt; Tap the TV button on a video to send it to a Google Cast or AirPlay TV on your Wi-Fi. Your phone becomes the remote, and up next carries on over there. Copy-protected Vimeo videos can't be sent.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting between pages:&lt;/strong&gt; Subscriptions opens with the videos it had last time while it checks for new ones. Going back to a channel or a search from the last ten minutes shows it at once.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 152</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-152</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-152"/>
+    <published>2026-12-29T09:41:34Z</published>
+    <updated>2026-12-29T09:41:34Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Videos start sooner:&lt;/strong&gt; A YouTube video now plays as soon as its picture and sound are found. Its description, likes and suggestions follow while you watch. Videos that stay on screen for a moment get ready before you tap them, and on Wi-Fi their first seconds load too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vimeo and YouTube together:&lt;/strong&gt; Tap the compass beside All on Home and turn on Vimeo videos. Films chosen by Vimeo's staff then appear among your YouTube videos, and Vimeo gets a button of its own beside All.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 131</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-131</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-131"/>
+    <published>2026-12-29T07:42:22Z</published>
+    <updated>2026-12-29T07:42:22Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Twitter is a tab like the rest:&lt;/strong&gt; Choose Twitter on Home and its posts show right there, with no separate screen. It's in Search, Notifications and You too, and who you follow there joins All.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One menu for all your accounts:&lt;/strong&gt; Bluesky, Twitter, Lemmy and RSS now sit together. Tap Add on Home, or the switch icon on You, to add, switch or remove any of them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More pictures in a post:&lt;/strong&gt; Put up to 10 pictures in one Bluesky post instead of 4.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See what was edited:&lt;/strong&gt; Bluesky posts that were changed now say Edited. Open one and tap Edited to read what it said before.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 151</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-151</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-151"/>
+    <published>2026-12-29T02:36:10Z</published>
+    <updated>2026-12-29T02:36:10Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pause while it's buffering:&lt;/strong&gt; Tap the buffering indicator to pause a video before it has loaded. Tap again to carry on.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More for Vimeo videos:&lt;/strong&gt; Vimeo videos now have their description, their creator's page and more of that person's videos, and you can follow people from Vimeo. Dragging the seek bar shows pictures, and Listen plays only the sound. Copy-protected ones get CuttleTube's own buttons over Vimeo's player.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;When the sound cuts out:&lt;/strong&gt; Bluetooth headphones now get more of the sound ahead of time. If it still cuts out, the player's settings have a new page under Sound that shows what interrupted it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 97</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-97</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-97"/>
+    <published>2026-12-29T00:59:34Z</published>
+    <updated>2026-12-29T00:59:34Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Testing support for testers:&lt;/strong&gt; Cuttle Cinema is here for testers to try. It plays films and shows from sources you add yourself, and it's at an early stage.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 150</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-150</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-150"/>
+    <published>2026-12-28T21:52:02Z</published>
+    <updated>2026-12-28T21:52:02Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vimeo in CuttleTube's own player:&lt;/strong&gt; Most Vimeo videos that anyone may watch now play in the same player as YouTube, with its swipes, speed, captions, queue and history. Copy-protected ones, and those kept to certain sites, still open in Vimeo's player.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Paste a link into search:&lt;/strong&gt; A YouTube or Vimeo link in the search bar opens the video, channel or playlist straight away.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 149</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-149</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-149"/>
+    <published>2026-12-28T19:10:19Z</published>
+    <updated>2026-12-28T19:10:19Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Swipes on the player:&lt;/strong&gt; A short swipe on the player now works even if your finger rests first. A small player stays small when you come back from Shorts, and the message about resuming a video no longer covers it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vimeo videos:&lt;/strong&gt; Share a Vimeo link to CuttleTube to watch it here. It plays in Vimeo's own player, so it can't be downloaded or added to the queue.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Listen without the picture:&lt;/strong&gt; Tap Listen under a video to play only its sound, which uses far less data. It stays that way for the next videos until you tap Watch or close the player.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Keep tapping to seek further:&lt;/strong&gt; After a double tap on the video, keep tapping the same side to go further, ten seconds or your own step at a time.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A Skip button for sponsors:&lt;/strong&gt; Each kind of SponsorBlock segment can now be skipped, left alone, or given a Skip button so you decide. Find them in Settings, under SponsorBlock.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Follow a YouTube playlist:&lt;/strong&gt; Tap the bookmark at the top of a playlist to keep it on the You page. It opens with whatever YouTube has in it now, so new videos are there. It works without an account, and backups include it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Video quality that matches your screen:&lt;/strong&gt; Video quality in Settings has a new choice: Best for this screen. It plays videos and Shorts as sharply as your phone or TV can show them. Videos still step down when the connection can't keep up.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The sleep timer fades out:&lt;/strong&gt; The sleep timer now fades the sound over its last half minute instead of stopping all at once.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 57</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-57</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57"/>
+    <published>2026-12-28T17:42:19Z</published>
+    <updated>2026-12-28T17:42:19Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Much simpler to use:&lt;/strong&gt; Press New note and write, on your phone or computer. The first words become the note's name, and everything else has moved into the ⋮ menu, the graph included.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Real tick boxes while you write:&lt;/strong&gt; Checklists show boxes you can tap or click, and headings, bold and lists look finished as you type them. Your files stay the same underneath.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Undo when you delete:&lt;/strong&gt; Deleted a note or a whole folder by mistake? Undo puts it back.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 96</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-96</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-96"/>
+    <published>2026-12-28T17:34:01Z</published>
+    <updated>2026-12-28T17:34:01Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A new look:&lt;/strong&gt; Cuttle Apps now looks like its website, with bigger words, rounder panels and more colour.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;App pictures that match your phone:&lt;/strong&gt; The screens on each app's page are drawn in your own colours, with your phone's time, battery and signal.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Every download is checked:&lt;/strong&gt; Before installing, Cuttle Apps compares the file with the checksum on GitHub. One that doesn't match is deleted, and the app's page shows the result.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 95</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-95</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-95"/>
+    <published>2026-12-28T15:23:58Z</published>
+    <updated>2026-12-28T15:23:58Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Moving to Cuttle:&lt;/strong&gt; Angelfish, Butterflyfish and Squill become CuttleTube, CuttleFeed and CuttleNotes with everything in them kept. A new screen moves them over in one go and shows how far each has got. It's in Settings too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cuttle file names:&lt;/strong&gt; Updates are downloaded under their Cuttle names now, because the old ones won't be published any more.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One channel for now:&lt;/strong&gt; Stable, Beta and Nightly all get every build as soon as it's published. Your choice is kept for when they differ again.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer words when an install fails:&lt;/strong&gt; Instead of a code, Cuttle Apps says why Android refused it, such as too little space or a security setting, with a button to the right page.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleNotes build 56</title>
     <id>tag:shoalapps.github.io,2026:squill/build-56</id>
@@ -252,78 +351,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer notifications:&lt;/strong&gt; Turn it on in Settings to hear about waiting updates at most once a day. Updates that go in by themselves then arrive without a sound.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads that don't get stuck:&lt;/strong&gt; When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 141</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-141</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-141"/>
-    <published>2026-12-27T02:35:33Z</published>
-    <updated>2026-12-27T02:35:33Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Join in on Shorts:&lt;/strong&gt; Comments on Shorts now go all the way down, open their replies, and let you write your own when you're signed in. Tap a time in one to jump there. Long lists of replies, here and under other videos, no longer stop at the first few.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 140</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-140</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-140"/>
-    <published>2026-12-27T01:33:34Z</published>
-    <updated>2026-12-27T01:33:34Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Say what you're looking for:&lt;/strong&gt; The search bar has a microphone. Your phone's own voice app does the listening, so CuttleTube never asks for the microphone. Your past searches also stay exactly as you typed them, whichever language the app is in.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 83</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-83</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-83"/>
-    <published>2026-12-27T01:01:02Z</published>
-    <updated>2026-12-27T01:01:02Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Take your setup to a new phone:&lt;/strong&gt; Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 139</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-139</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-139"/>
-    <published>2026-12-27T00:27:56Z</published>
-    <updated>2026-12-27T00:27:56Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer words left in English:&lt;/strong&gt; Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 82</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-82</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-82"/>
-    <published>2026-12-27T00:12:06Z</published>
-    <updated>2026-12-27T00:12:06Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your apps swim along:&lt;/strong&gt; Each app you have gets its own cuttlefish in the sea on the home screen, in its own colour. It leaps while an update is waiting, and a tap opens the app's page.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 138</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-138</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-138"/>
-    <published>2026-12-26T23:25:23Z</published>
-    <updated>2026-12-26T23:25:23Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Playlists, your way round:&lt;/strong&gt; Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 81</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-81</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-81"/>
-    <published>2026-12-26T22:50:57Z</published>
-    <updated>2026-12-26T22:50:57Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Updates while you sleep:&lt;/strong&gt; Turn on Only while charging in Settings, and updates that go in by themselves wait until your phone is plugged in. The ones you start don't wait.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 137</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-137</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-137"/>
-    <published>2026-12-26T22:29:27Z</published>
-    <updated>2026-12-26T22:29:27Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shorts without a connection:&lt;/strong&gt; Opening Shorts just as your connection drops could close the app. It now stays open and tells you what's wrong.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A queue you can shape:&lt;/strong&gt; The queue now shows each video's picture and how long it all takes. Drag a video by its handle to move it, shuffle the lot, or save the queue as a playlist. Removed something by mistake? Undo puts it back where it was.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 125</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-125"/>
@@ -369,24 +396,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Download episodes:&lt;/strong&gt; Keep podcast episodes on your phone and listen without a connection. The button is beside Listen to this episode, and downloaded episodes get their own list next to Starred.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleFeed build 120</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-120</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-120"/>
-    <published>2026-12-26T12:41:33Z</published>
-    <updated>2026-12-26T12:41:33Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Search your articles:&lt;/strong&gt; Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 119</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-119</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-119"/>
-    <published>2026-12-26T11:43:20Z</published>
-    <updated>2026-12-26T11:43:20Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sleep timer for podcasts:&lt;/strong&gt; Have an episode stop by itself after 15, 30, 45 or 60 minutes. The timer is under the episode's controls.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleNotes build 47</title>
     <id>tag:shoalapps.github.io,2026:squill/build-47</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-47"/>
@@ -430,14 +439,5 @@
     <updated>2026-12-25T00:02:00Z</updated>
     <category term="squill" label="CuttleNotes"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Squill is now CuttleNotes:&lt;/strong&gt; A new name and icon, and part of Cuttle Apps, which was called Shoal. Your notes, settings, folders and paired devices all stay as they were, and this installs as a normal update.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tick things off from the list:&lt;/strong&gt; Checklists show their first few items on the card, and you can tick them without opening the note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One New button:&lt;/strong&gt; Notes, checklists, drawings, paintings and presentations all start from the same place.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Search up top:&lt;/strong&gt; The search bar is always there above your notes.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleNotes build 40</title>
-    <id>tag:shoalapps.github.io,2026:squill/build-40</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlenotes/releases/tag/build-40"/>
-    <published>2026-12-24T23:37:37Z</published>
-    <updated>2026-12-24T23:37:37Z</updated>
-    <category term="squill" label="CuttleNotes"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Type a time in a reminder:&lt;/strong&gt; Write "call mum tomorrow 5pm" or "bins every other tuesday" and tap once to set it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Repeats that fit:&lt;/strong&gt; Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find reminders, and undo:&lt;/strong&gt; Search them, and take back a tick or a delete, on the phone and the computer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better note search:&lt;/strong&gt; Narrow it down with tag:, folder:, title:, is:todo or "exact words", and see the part that matched. Sort notes by date or name.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find and replace, and an outline:&lt;/strong&gt; Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidy shapes:&lt;/strong&gt; Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slide layouts and themes:&lt;/strong&gt; Six layouts, six colour themes, and lines that help things line up as you drag.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A quicker computer app:&lt;/strong&gt; Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safer notes:&lt;/strong&gt; Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
