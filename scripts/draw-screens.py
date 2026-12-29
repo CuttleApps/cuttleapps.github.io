@@ -336,7 +336,67 @@ def apps_home():
     return out + entry(809, "cuttlefeed", "CuttleFeed", (("Bluesky, RSS and Lemmy", "v"), ("9.5 MB", "v")), "Install") + bar()
 
 
+# CuttleCinema. The films, shows and source are made up. ---------------------------------------------
+CINEMA = (("home", "Home"), ("film", "Films"), ("tv", "Shows"), ("extension", "Sources"))
+
+
+def art_harbour():
+    return (r(0, 0, W, 232, 0, "ab") + "".join(o(x, y, 2, "pc") for x, y in ((40, 40), (104, 78), (330, 34), (384, 88), (286, 66)))
+            + p("M206 74 0 20V120Z", "a2") + p("M206 74 412 40V130Z", "a2") + p("M186 90H226L236 200H176Z", "pc") + r(182, 60, 48, 30, 5, "ts") + p("M178 62 206 38 234 62Z", "p")
+            + p("M182 132H230L233 160H179Z", "p") + p("M0 188C90 168 150 200 236 186S360 172 412 190V232H0Z", "p") + p("M0 210C100 196 220 222 412 202V232H0Z", "tc"))
+
+
+def poster(kind, x, y, w=124):
+    """A made-up film poster, two wide by three high, drawn at 124 x 186."""
+    art = {
+        "low": r(0, 0, 124, 186, 0, "ts") + o(84, 50, 22, "f2") + p("M0 104C30 90 60 116 124 98V186H0Z", "p") + p("M0 128C40 116 70 140 124 124V186H0Z", "tc") + p("M0 154C40 144 84 164 124 150V186H0Z", "pc"),
+        "arms": r(0, 0, 124, 186, 0, "p") + o(62, 88, 52, "a1") + fish("cuttlecinema", 14, 40, 96, "pc"),
+        "ink": r(0, 0, 124, 186, 0, "pc") + o(62, 62, 34, "tc") + p("M59 60H65V160H59Z", "p") + p("M62 118C40 116 26 100 24 80 48 80 62 96 62 118ZM62 142C84 140 98 124 100 104 76 104 62 120 62 142Z", "p") + p("M0 160C40 150 84 150 124 160V186H0Z", "p"),
+        "jelly": r(0, 0, 124, 186, 0, "tc") + p("M24 82C24 44 100 44 100 82 92 90 82 82 74 88 66 94 58 94 50 88 42 82 32 90 24 82Z", "p")
+                 + p("M40 92q-10 22 0 40t-2 34h6q8-18-2-36t4-38ZM60 96q-8 22 2 42t-2 36h6q6-20-2-38t2-40ZM80 92q-8 20 2 38t0 34h6q6-18-2-36t0-36Z", "p"),
+        "salt": r(0, 0, 124, 186, 0, "sc") + p("M0 186 50 96 82 146 100 118 124 160V186Z", "p") + o(88, 56, 16, "ts"),
+    }[kind]
+    shrink.n += 1
+    name = f"cut{shrink.n}"
+    return (f'<clipPath id="{name}"><rect x="{x}" y="{y}" width="{w}" height="{w * 1.5}" rx="16"/></clipPath>'
+            f'<g clip-path="url(#{name})"><g transform="translate({x} {y}) scale({round(w / 124, 3)})">{art}</g></g>')
+
+
+def shelf(y, name, says, films):
+    out = t(16, y, name, 17, "s", 700) + t(16, y + 19, says, 12.5, "v") + i("next", 372, y - 14, "v")
+    for n, (kind, film, year) in enumerate(films):
+        x = 16 + n * 136
+        out += poster(kind, x, y + 32) + (t(x + 4, y + 238, film, 14, "s", 500) + t(x + 4, y + 255, year, 12.5, "v") if y < 500 else "")
+    return out
+
+
+def cinema_home():
+    out = (status() + fish("cuttlecinema", 16, 70, 28, "p") + t(52, 91, "CuttleCinema", 21, "s", 700) + i("search", 324, 72, "s") + i("settings", 372, 72, "s")
+           + chip(12, 124, 44, "All", True) + chip(64, 124, 84, "Tide Pool") + chip(156, 124, 104, "Home server") + r(268, 124, 40, 32, 8, "h") + i("add", 278, 130, "s", 20))
+    out += t(16, 194, "Carry on watching", 17, "s", 700)
+    for x, art, name, label, done in ((16, art_harbour(), "Tidewater", "S1 E1 · The Lamp", 128), (248, art_railway(), "The Night Line", "S2 E4 · Snow", 60)):
+        out += shrink(art, x, 208, 220, 124, 16) + r(x + 8, 322, 204, 4, 2, "wdim") + r(x + 8, 322, done, 4, 2, "p2") + t(x + 4, 353, name, 14, "s", 500) + t(x + 4, 370, label, 12.5, "v")
+    out += shelf(412, "New films", "Tide Pool · Films", (("low", "Low Water", "2024"), ("ink", "The Ink Garden", "2023"), ("arms", "Eight Arms", "2025")))
+    return out + shelf(708, "Calm evenings", "Home server · Films", (("jelly", "", ""), ("salt", "", ""), ("low", "", ""))) + nav(CINEMA, 0)
+
+
+def cinema_episode():
+    out = status() + shrink(art_harbour(), 0, 48, W, 232, 0) + r(0, 276, W, 4, 0, "wdim") + r(0, 276, 150, 4, 0, "p2")
+    out += t(12, 312, "Tidewater", 22, "s", 500) + t(12, 335, "S1 E1 · The Lamp", 14, "pt", 500) + t(12, 356, "2024\u2002 24 min\u2002 IMDb 8.1", 12.5, "v")
+    out += t(16, 394, "Season 1 episodes", 16.5, "s", 700) + r(12, 406, 176, 146, 16, "sc")
+    for x, art, label, name, c in ((18, art_harbour(), "S1 E1", "The Lamp", "osc"), (202, art_bay(), "S1 E2", "No Ships", "s")):
+        out += shrink(art, x, 412, 164, 92, 12) + t(x + 4, 522, label, 12, c, 500) + t(x + 4, 541, name, 14, c, 500)
+    out += shrink(art_tides(), 386, 412, 164, 92, 12)
+    out += t(16, 590, "Streams for S1 E1", 16.5, "s", 700) + t(16, 618, "Tide Pool", 14, "pt", 500)
+    for n, (name, says, on) in enumerate((("Tide Pool 1080p", "x264, 1.2 GB", 1), ("Tide Pool 4K HDR", "HEVC, 4.8 GB", 0), ("Home server", "The original file, 2.1 GB", 0))):
+        y = 630 + n * 74
+        out += r(12, y, 388, 66, 16, "sc" if on else "h") + i("play", 26, y + 21, "osc" if on else "pt") + t(64, y + 28, name, 14.5, "osc" if on else "s", 500) + t(64, y + 48, says, 12.5, "osc" if on else "v")
+    return out + bar()
+
+
 SCREENS = {
+    "cinema-home": (cinema_home, "CuttleCinema’s home screen, with shows to carry on watching and rows of made-up film posters"),
+    "cinema-episode": (cinema_episode, "An episode in CuttleCinema, with the season’s other episodes and a choice of streams"),
     "tube-home": (tube_home, "CuttleTube’s home screen, with topics along the top and two videos"),
     "tube-player": (tube_player, "A video in CuttleTube, with sponsor segments marked on the bar, a dislike count and a download button"),
     "tube-sponsor": (tube_sponsor, "CuttleTube’s settings for which kinds of segment SponsorBlock skips"),

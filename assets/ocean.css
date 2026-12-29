@@ -133,7 +133,8 @@ main > *, .hero > *, .app > *, .pair > * { min-width: 0; }
 .tube-bg2 { background: var(--tertiary-soft); }
 .feed-bg { background: var(--tertiary-soft); }
 .feed-bg2 { background: var(--primary-container); }
-.notes-bg { background: var(--secondary-container); }
+.notes-bg, .cinema-bg2 { background: var(--secondary-container); }
+.cinema-bg { background: var(--primary-container); }
 .more { background: var(--surface-container); }
 /* The lists are swiped through on a phone too. */
 .more { padding-inline: 0; }
@@ -309,10 +310,10 @@ footer { background: var(--abyss); color: var(--foam); }
   .crop { grid-column: span 4; height: auto; min-height: 460px; position: relative; }
   .crop .phone { position: absolute; top: 40px; left: 50%; width: min(300px, 82%); transform: translateX(-50%); }
   .more { grid-column: span 8; }
-  /* CuttleFeed the other way round */
-  .feed .phones { order: -1; }
-  .feed .more { order: 1; }
-  .feed .crop { order: 2; }
+  /* CuttleFeed and CuttleCinema the other way round */
+  :is(.feed, .cinema) .phones { order: -1; }
+  :is(.feed, .cinema) .more { order: 1; }
+  :is(.feed, .cinema) .crop { order: 2; }
   .pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .deep { margin-inline: 0 calc(-1 * var(--gap)); }
   .archive-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }

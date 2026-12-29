@@ -104,7 +104,7 @@ for name, page in pages.items():
             problems.append(f"{name}:{line}: {link} doesn't exist")
         elif url.fragment and file in pages and unquote(url.fragment) not in pages[file].ids:
             # news.html takes an app's name after the #.
-            if not (file == "news.html" and url.fragment in {"squill", "angelfish", "butterflyfish", "shoal"}):
+            if not (file == "news.html" and url.fragment in {"squill", "angelfish", "butterflyfish", "cinema", "shoal"}):
                 problems.append(f"{name}:{line}: {link} points at a missing section")
 
 titles = [page.title for page in pages.values()]
