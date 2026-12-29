@@ -629,6 +629,55 @@
       }
     ]
   },
+  "cinema": {
+    "name": "CuttleCinema",
+    "latest": {
+      "build": 24,
+      "date": "2026-12-29T22:55:09Z",
+      "size": 79722244,
+      "sha256": "87d984d93e7dc027c288d4c1ceb6e0185ed5a09e41eb98ccf7c286ed7fbfca8c",
+      "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-24/CuttleCinema.apk",
+      "page": "https://github.com/CuttleApps/cuttlecinema/releases/tag/build-24",
+      "phone": {
+        "size": 23161412,
+        "sha256": "08b4b936887d82975a2f9788d1e51d6bb0d73c25b6fe41aca99560a3ca910887",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-24/CuttleCinema-arm64-v8a.apk"
+      }
+    },
+    "desktop": [
+      {
+        "name": "CuttleCinema-linux.AppImage",
+        "size": 215038456,
+        "sha256": "1b90780ef3cc58dd9081366571eb66c5e98a74cd1962c6c67035c1634e28a215",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.AppImage"
+      },
+      {
+        "name": "CuttleCinema-linux.deb",
+        "size": 195400704,
+        "sha256": "bd6b6b33dbc2601adfd2bed88013cf0f38ed68da0f849d36b4588fa4d837e5b4",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.deb"
+      },
+      {
+        "name": "CuttleCinema-linux.tar.gz",
+        "size": 224530227,
+        "sha256": "3deca86c8a8119b7bae28d41a106ed902e85cc86a207899558e4edda0dde34f8",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.tar.gz"
+      },
+      {
+        "name": "CuttleCinema-mac.dmg",
+        "size": 124498585,
+        "sha256": "cd6cecf52a26c8a03296132bcf911cf61d1bf3fca29811f0d2a4f03bf4f01200",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-mac.dmg"
+      },
+      {
+        "name": "CuttleCinema-windows.msi",
+        "size": 160001924,
+        "sha256": "977f6eb5056613c5509f4ed732e5cd2d20d2c45ff0f2a916b3932c0af9d9b3b5",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-windows.msi"
+      }
+    ],
+    "notes": []
+  },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
