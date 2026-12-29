@@ -20,9 +20,9 @@ ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "CuttleApps")
 SITE = f"https://{ORG.lower()}.github.io/"
 # The order the website shows them in, by repository. Each release's download is <file>.apk, with copies
 # under the app's older names for phones that still look for those.
-APPS = {"squill": "CuttleNotes", "angelfish": "CuttleTube", "butterflyfish": "CuttleFeed", "shoal": "Cuttle Apps"}
+APPS = {"squill": "CuttleNotes", "angelfish": "CuttleTube", "butterflyfish": "CuttleFeed", "cinema": "CuttleCinema", "shoal": "Cuttle Apps"}
 # The keys above are also in the site's addresses (news.html#squill), so they stay. These are the repositories now.
-REPOS = {"squill": "cuttlenotes", "angelfish": "cuttletube", "butterflyfish": "cuttlefeed", "shoal": "cuttleapps"}
+REPOS = {"squill": "cuttlenotes", "angelfish": "cuttletube", "butterflyfish": "cuttlefeed", "cinema": "cuttlecinema", "shoal": "cuttleapps"}
 OLD_FILES = {"squill": "Squill.apk", "angelfish": "Angelfish.apk", "butterflyfish": "Butterflyfish.apk", "shoal": "Shoal.apk"}
 MAX_NOTES = 12
 MAX_TEXT = 600
@@ -139,7 +139,7 @@ def collect(slug, name):
     for build, release in builds:
         # A release whose APK is still uploading isn't the newest anyone can install.
         ready = {a["name"]: a for a in release["assets"] if a["state"] == "uploaded"}
-        apk = ready.get(f"{name.replace(' ', '')}.apk") or ready.get(OLD_FILES[slug])
+        apk = ready.get(f"{name.replace(' ', '')}.apk") or ready.get(OLD_FILES.get(slug))
         if apk:
             latest = {"build": build, "date": release["published_at"], **asset(apk), "page": release["html_url"]}
             # A much smaller file for the processor nearly every phone has. The one above installs on anything.
@@ -162,7 +162,7 @@ def collect(slug, name):
             notes.append({"build": build, "date": release["published_at"], "page": release["html_url"], "items": fresh})
     notes.reverse()
     app = {"name": name, "latest": latest}
-    if slug == "squill":
+    if slug in ("squill", "cinema"):
         desktop = get(f"{api}/tags/desktop-latest")
         app["desktop"] = [{"name": a["name"], **asset(a)}
                           for a in sorted(desktop["assets"], key=lambda a: a["name"]) if a["state"] == "uploaded"]
@@ -179,7 +179,7 @@ def feed(apps):
         '<?xml version="1.0" encoding="utf-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">',
         "  <title>What's new in the Cuttle apps</title>",
-        "  <subtitle>Changes worth knowing about in CuttleNotes, CuttleTube, CuttleFeed and Cuttle Apps.</subtitle>",
+        "  <subtitle>Changes worth knowing about in CuttleTube, CuttleFeed, CuttleNotes, CuttleCinema and Cuttle Apps.</subtitle>",
         f"  <id>{SITE}feed.xml</id>",
         f'  <link rel="self" type="application/atom+xml" href="{SITE}feed.xml"/>',
         f'  <link rel="alternate" type="text/html" href="{SITE}news.html"/>',

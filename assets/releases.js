@@ -23,7 +23,7 @@
   const longDate = new Intl.DateTimeFormat(undefined, { dateStyle: 'long' });
   const date = iso => longDate.format(new Date(iso));
   const size = bytes => new Intl.NumberFormat(undefined, { style: 'unit', unit: 'megabyte', maximumFractionDigits: 0 }).format(bytes / 1e6);
-  const ours = url => /^https:\/\/github\.com\/[\w-]+\/(squill|angelfish|butterflyfish|shoal|cuttlenotes|cuttletube|cuttlefeed|cuttleapps)\/releases\//.test(url) ? url : null;
+  const ours = url => /^https:\/\/github\.com\/[\w-]+\/(squill|angelfish|butterflyfish|shoal|cuttlenotes|cuttletube|cuttlefeed|cuttlecinema|cuttleapps)\/releases\//.test(url) ? url : null;
 
   function make(tag, props = {}, ...children) {
     const el = Object.assign(document.createElement(tag), props);
