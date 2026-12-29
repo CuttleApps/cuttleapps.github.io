@@ -2,7 +2,12 @@
   {
     "slug": "cuttleapps",
     "name": "Cuttle Apps",
-    "description": "Installs CuttleTube, CuttleFeed and CuttleNotes, and keeps them up to date."
+    "description": "Installs CuttleTube, CuttleFeed, CuttleNotes and Cuttle Cinema, and keeps them up to date."
+  },
+  {
+    "slug": "cuttlecinema",
+    "name": "CuttleCinema",
+    "description": "Films and shows from sources you add yourself."
   },
   {
     "slug": "cuttlefeed",
