@@ -2,12 +2,12 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 57,
-      "date": "2026-12-28T17:42:19Z",
-      "size": 5663389,
-      "sha256": "7d59d3dda0bef84d0022865aeb7050363e065032f52bffbb9779f4280eb01452",
-      "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/build-57/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-57"
+      "build": 58,
+      "date": "2026-12-29T18:17:47Z",
+      "size": 5663325,
+      "sha256": "b7bd777bdc239b00b6ba019defe6358b7a29d89380e2a850a5503ed1b9766031",
+      "url": "https://github.com/ShoalApps/cuttlenotes/releases/download/build-58/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/cuttlenotes/releases/tag/build-58"
     },
     "desktop": [
       {
@@ -249,19 +249,34 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 152,
-      "date": "2026-12-29T09:41:34Z",
-      "size": 207903191,
-      "sha256": "46b3c48140e703516e907b5d5ea30b2e1ac669e2a785e1f22fa4c3783731562a",
-      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-152/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-152",
+      "build": 153,
+      "date": "2026-12-29T18:56:58Z",
+      "size": 209530306,
+      "sha256": "3e7ccffdf3bb3956ac414c3c9eaed2123d2b6ba6c94050ee9a7c4b9fc54f8841",
+      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-153/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-153",
       "phone": {
-        "size": 61534660,
-        "sha256": "eff76e6b63d71745bc9618b3a4746e68db1464f249d696cb62588d0ba482ce90",
-        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-152/CuttleTube-arm64-v8a.apk"
+        "size": 63161771,
+        "sha256": "15b8fd77f7f4959b7719a51e041bba892025a780dac1edd71f738441dba333ec",
+        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-153/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 153,
+        "date": "2026-12-29T18:56:58Z",
+        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-153",
+        "items": [
+          {
+            "title": "Play on your TV",
+            "body": "Tap the TV button on a video to send it to a Google Cast or AirPlay TV on your Wi-Fi. Your phone becomes the remote, and up next carries on over there. Copy-protected Vimeo videos can't be sent."
+          },
+          {
+            "title": "Less waiting between pages",
+            "body": "Subscriptions opens with the videos it had last time while it checks for new ones. Going back to a channel or a search from the last ten minutes shows it at once."
+          }
+        ]
+      },
       {
         "build": 152,
         "date": "2026-12-29T09:41:34Z",
@@ -446,31 +461,35 @@
             "body": "Titles and buttons on Shorts stay readable over pale videos. In search, the keyboard stays away once your results are up, even after you change the filters."
           }
         ]
-      },
-      {
-        "build": 141,
-        "date": "2026-12-27T02:35:33Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-141",
-        "items": [
-          {
-            "title": "Join in on Shorts",
-            "body": "Comments on Shorts now go all the way down, open their replies, and let you write your own when you're signed in. Tap a time in one to jump there. Long lists of replies, here and under other videos, no longer stop at the first few."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 131,
-      "date": "2026-12-29T07:42:22Z",
-      "size": 9504137,
-      "sha256": "a374d82b1a050c9fe7e8b5182ddfa0085c40f2da38161b4531d32d70da826534",
-      "url": "https://github.com/ShoalApps/cuttlefeed/releases/download/build-131/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-131"
+      "build": 132,
+      "date": "2026-12-29T18:57:35Z",
+      "size": 10843862,
+      "sha256": "2e175af28cc936ab742ac7605011d5c57041dd99869c9257d0b4544a2d4e83ad",
+      "url": "https://github.com/ShoalApps/cuttlefeed/releases/download/build-132/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132"
     },
     "notes": [
+      {
+        "build": 132,
+        "date": "2026-12-29T18:57:35Z",
+        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132",
+        "items": [
+          {
+            "title": "Play videos on your TV",
+            "body": "Open a video and tap the TV button at the top. It finds Google Cast and AirPlay TVs on your Wi-Fi, and your phone becomes the remote."
+          },
+          {
+            "title": "One player in every Cuttle app",
+            "body": "Videos now have the same buttons and gestures as in CuttleTube. Keep tapping a side to skip further, hold for double speed, and spread two fingers to fill the screen."
+          }
+        ]
+      },
       {
         "build": 131,
         "date": "2026-12-29T07:42:22Z",
@@ -607,29 +626,18 @@
             "body": "Keep podcast episodes on your phone and listen without a connection. The button is beside Listen to this episode, and downloaded episodes get their own list next to Starred."
           }
         ]
-      },
-      {
-        "build": 120,
-        "date": "2026-12-26T12:41:33Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-120",
-        "items": [
-          {
-            "title": "Search your articles",
-            "body": "Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 97,
-      "date": "2026-12-29T00:59:34Z",
-      "size": 7259843,
-      "sha256": "b3a2c00e3d11f39aee7f750a8fa077c99ecc8414515dae5063a68cab658add38",
-      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-97/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-97"
+      "build": 98,
+      "date": "2026-12-29T22:04:10Z",
+      "size": 7259763,
+      "sha256": "c4145b17f42675753e636f6322fec0228c8fd034f8df8476831387798fd32e73",
+      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-98/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-98"
     },
     "notes": [
       {

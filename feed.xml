@@ -6,8 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-29T09:41:34Z</updated>
+  <updated>2026-12-29T18:57:35Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 132</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-132</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-132"/>
+    <published>2026-12-29T18:57:35Z</published>
+    <updated>2026-12-29T18:57:35Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Play videos on your TV:&lt;/strong&gt; Open a video and tap the TV button at the top. It finds Google Cast and AirPlay TVs on your Wi-Fi, and your phone becomes the remote.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One player in every Cuttle app:&lt;/strong&gt; Videos now have the same buttons and gestures as in CuttleTube. Keep tapping a side to skip further, hold for double speed, and spread two fingers to fill the screen.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 153</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-153</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-153"/>
+    <published>2026-12-29T18:56:58Z</published>
+    <updated>2026-12-29T18:56:58Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Play on your TV:&lt;/strong&gt; Tap the TV button on a video to send it to a Google Cast or AirPlay TV on your Wi-Fi. Your phone becomes the remote, and up next carries on over there. Copy-protected Vimeo videos can't be sent.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting between pages:&lt;/strong&gt; Subscriptions opens with the videos it had last time while it checks for new ones. Going back to a channel or a search from the last ten minutes shows it at once.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 152</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-152</id>
@@ -333,15 +351,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer notifications:&lt;/strong&gt; Turn it on in Settings to hear about waiting updates at most once a day. Updates that go in by themselves then arrive without a sound.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads that don't get stuck:&lt;/strong&gt; When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 141</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-141</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-141"/>
-    <published>2026-12-27T02:35:33Z</published>
-    <updated>2026-12-27T02:35:33Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Join in on Shorts:&lt;/strong&gt; Comments on Shorts now go all the way down, open their replies, and let you write your own when you're signed in. Tap a time in one to jump there. Long lists of replies, here and under other videos, no longer stop at the first few.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 125</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-125"/>
@@ -385,15 +394,6 @@
     <updated>2026-12-26T13:40:26Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Download episodes:&lt;/strong&gt; Keep podcast episodes on your phone and listen without a connection. The button is beside Listen to this episode, and downloaded episodes get their own list next to Starred.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 120</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-120</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttlefeed/releases/tag/build-120"/>
-    <published>2026-12-26T12:41:33Z</published>
-    <updated>2026-12-26T12:41:33Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Search your articles:&lt;/strong&gt; Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleNotes build 47</title>
