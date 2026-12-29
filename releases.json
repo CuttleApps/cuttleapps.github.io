@@ -249,19 +249,53 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 150,
-      "date": "2026-12-28T21:52:02Z",
-      "size": 207829815,
-      "sha256": "48a2f537ab789565451e8eaa31603489dc9e77949c0991ca5cda7dce459c07e3",
-      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-150/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-150",
+      "build": 152,
+      "date": "2026-12-29T09:41:34Z",
+      "size": 207903191,
+      "sha256": "46b3c48140e703516e907b5d5ea30b2e1ac669e2a785e1f22fa4c3783731562a",
+      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-152/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-152",
       "phone": {
-        "size": 61461284,
-        "sha256": "5ae7af251cf343324a804fc6cb067551cdd2bd10d0864f0c8a440a2bd49fd04f",
-        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-150/CuttleTube-arm64-v8a.apk"
+        "size": 61534660,
+        "sha256": "eff76e6b63d71745bc9618b3a4746e68db1464f249d696cb62588d0ba482ce90",
+        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-152/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 152,
+        "date": "2026-12-29T09:41:34Z",
+        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-152",
+        "items": [
+          {
+            "title": "Videos start sooner",
+            "body": "A YouTube video now plays as soon as its picture and sound are found. Its description, likes and suggestions follow while you watch. Videos that stay on screen for a moment get ready before you tap them, and on Wi-Fi their first seconds load too."
+          },
+          {
+            "title": "Vimeo and YouTube together",
+            "body": "Tap the compass beside All on Home and turn on Vimeo videos. Films chosen by Vimeo's staff then appear among your YouTube videos, and Vimeo gets a button of its own beside All."
+          }
+        ]
+      },
+      {
+        "build": 151,
+        "date": "2026-12-29T02:36:10Z",
+        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-151",
+        "items": [
+          {
+            "title": "Pause while it's buffering",
+            "body": "Tap the buffering indicator to pause a video before it has loaded. Tap again to carry on."
+          },
+          {
+            "title": "More for Vimeo videos",
+            "body": "Vimeo videos now have their description, their creator's page and more of that person's videos, and you can follow people from Vimeo. Dragging the seek bar shows pictures, and Listen plays only the sound. Copy-protected ones get CuttleTube's own buttons over Vimeo's player."
+          },
+          {
+            "title": "When the sound cuts out",
+            "body": "Bluetooth headphones now get more of the sound ahead of time. If it still cuts out, the player's settings have a new page under Sound that shows what interrupted it."
+          }
+        ]
+      },
       {
         "build": 150,
         "date": "2026-12-28T21:52:02Z",
@@ -423,42 +457,43 @@
             "body": "Comments on Shorts now go all the way down, open their replies, and let you write your own when you're signed in. Tap a time in one to jump there. Long lists of replies, here and under other videos, no longer stop at the first few."
           }
         ]
-      },
-      {
-        "build": 140,
-        "date": "2026-12-27T01:33:34Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-140",
-        "items": [
-          {
-            "title": "Say what you're looking for",
-            "body": "The search bar has a microphone. Your phone's own voice app does the listening, so CuttleTube never asks for the microphone. Your past searches also stay exactly as you typed them, whichever language the app is in."
-          }
-        ]
-      },
-      {
-        "build": 139,
-        "date": "2026-12-27T00:27:56Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-139",
-        "items": [
-          {
-            "title": "Fewer words left in English",
-            "body": "Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 130,
-      "date": "2026-12-28T08:49:25Z",
-      "size": 9493817,
-      "sha256": "e9769add1e92e4caef661b5a8778615c72990a59a5cefa31ac8774583aaa59f3",
-      "url": "https://github.com/ShoalApps/cuttlefeed/releases/download/build-130/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-130"
+      "build": 131,
+      "date": "2026-12-29T07:42:22Z",
+      "size": 9504137,
+      "sha256": "a374d82b1a050c9fe7e8b5182ddfa0085c40f2da38161b4531d32d70da826534",
+      "url": "https://github.com/ShoalApps/cuttlefeed/releases/download/build-131/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-131"
     },
     "notes": [
+      {
+        "build": 131,
+        "date": "2026-12-29T07:42:22Z",
+        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-131",
+        "items": [
+          {
+            "title": "Twitter is a tab like the rest",
+            "body": "Choose Twitter on Home and its posts show right there, with no separate screen. It's in Search, Notifications and You too, and who you follow there joins All."
+          },
+          {
+            "title": "One menu for all your accounts",
+            "body": "Bluesky, Twitter, Lemmy and RSS now sit together. Tap Add on Home, or the switch icon on You, to add, switch or remove any of them."
+          },
+          {
+            "title": "More pictures in a post",
+            "body": "Put up to 10 pictures in one Bluesky post instead of 4."
+          },
+          {
+            "title": "See what was edited",
+            "body": "Bluesky posts that were changed now say Edited. Open one and tap Edited to read what it said before."
+          }
+        ]
+      },
       {
         "build": 130,
         "date": "2026-12-28T08:49:25Z",
@@ -581,17 +616,6 @@
           {
             "title": "Search your articles",
             "body": "Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline."
-          }
-        ]
-      },
-      {
-        "build": 119,
-        "date": "2026-12-26T11:43:20Z",
-        "page": "https://github.com/ShoalApps/cuttlefeed/releases/tag/build-119",
-        "items": [
-          {
-            "title": "Sleep timer for podcasts",
-            "body": "Have an episode stop by itself after 15, 30, 45 or 60 minutes. The timer is under the episode's controls."
           }
         ]
       }
