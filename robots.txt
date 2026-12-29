@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shoalapps.github.io/sitemap.xml
+Sitemap: https://cuttleapps.github.io/sitemap.xml

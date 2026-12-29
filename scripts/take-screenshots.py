@@ -165,7 +165,7 @@ def shoal():
 
 
 def download(app):
-    request = urllib.request.Request(f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY_OWNER', 'shoalapps')}/{app}/releases/latest")
+    request = urllib.request.Request(f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY_OWNER', 'cuttleapps')}/{app}/releases/latest")
     if os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
     release = json.load(urllib.request.urlopen(request, timeout=60))

@@ -84,10 +84,10 @@ def render(app,dark=False):
         '</svg>\n'])
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--org',default=os.environ.get('GITHUB_REPOSITORY_OWNER','ShoalApps'));parser.add_argument('--local-root',type=Path);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--org',default=os.environ.get('GITHUB_REPOSITORY_OWNER','CuttleApps'));parser.add_argument('--local-root',type=Path);args=parser.parse_args()
     apps=discover(args.org,args.local_root);out=ROOT/'assets/readme';out.mkdir(parents=True,exist_ok=True)
     shoal=next(a for a in apps if a['slug'] in('cuttleapps','shoal'))
-    family=dict(shoal,slug='shoalapps.github.io',description='Free, open-source Android apps for YouTube, Bluesky and notes')
+    family=dict(shoal,slug='cuttleapps.github.io',description='Free, open-source Android apps for YouTube, Bluesky and notes')
     # READMEs show the first of these, or the second to people who use GitHub's dark theme.
     for app in [*apps,family]:
         (out/(app['slug']+'.svg')).write_text(render(app))

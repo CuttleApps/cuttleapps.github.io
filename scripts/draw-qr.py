@@ -13,7 +13,7 @@ from pathlib import Path
 
 import segno
 
-address = sys.argv[1] if len(sys.argv) > 1 else 'https://shoalapps.github.io/'
+address = sys.argv[1] if len(sys.argv) > 1 else 'https://cuttleapps.github.io/'
 grid = [list(row) for row in segno.make(address, error='h', micro=False, boost_error=False).matrix]
 size = len(grid)
 middle, clear = size / 2, 4.6  # the round gap left for the logo, in modules

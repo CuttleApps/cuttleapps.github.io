@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from xml.sax.saxutils import escape, quoteattr
 
-ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "ShoalApps")
+ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "CuttleApps")
 SITE = f"https://{ORG.lower()}.github.io/"
 # The order the website shows them in, by repository. Each release's download is <file>.apk, with copies
 # under the app's older names for phones that still look for those.

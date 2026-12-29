@@ -312,31 +312,28 @@ def icon(kind, x, y):
     return f'<rect x="{x}" y="{y}" width="52" height="52" rx="16" fill="{bg}"/>{shape}<use href="#{kind}" transform="translate({x + 11} {y + 11}) scale(.536) translate(-26 -26)" fill="{ink}"/>'
 
 
-def entry(y, kind, name, lines, act, new=None):
-    h = 52 + 17 * (len(lines) + bool(new)) + 6
-    out = r(16, y, 380, h, 20, "c") + icon(kind, 30, y + (h - 52) / 2) + t(98, y + 30, name, 16.5, "s", 600) + i("next", 101 + len(name) * 8.9, y + 15, "v", 20)
-    for n, line in enumerate(lines):
-        out += t(98, y + 50 + n * 17, line, 13, "v")
-    if new:
-        out += t(98, y + 50 + len(lines) * 17, new, 13, "pt", 500)
-    bw = 92
-    return out + button(396 - 14 - bw, y + h / 2 - 20, bw, 40, act, *(("sc", "osc") if act == "Open" else ("p", "op"))), y + h + 10
+def entry(y, kind, name, lines, act):
+    """One app in the list. Lines are (text, class)."""
+    bw = 104 if act == "Open" else 78
+    out = r(12, y, 388, 108, 28, "c") + icon(kind, 28, y + 28) + t(95, y + 38, name, 21, "s", 500) + i("next", 98 + len(name) * 10.9, y + 21, "v", 20)
+    for n, (line, c) in enumerate(lines):
+        out += t(95, y + 57 + n * 16, line, 13, c)
+    return out + button(384 - bw, y + 30, bw, 48, act, *(("sc", "osc") if act == "Open" else ("p", "op")), 15)
 
 
 def apps_home():
-    out = status() + t(16, 92, "Cuttle Apps", 23, "s", 700) + i("spark", 276, 72, "s") + i("person", 324, 72, "s") + i("settings", 372, 72, "s")
-    out += r(16, 124, 380, 188, 28, "sea") + t(36, 162, "All your apps are up", 22, "osea", 700) + t(36, 190, "to date", 22, "osea", 700) + t(36, 214, "Looks for updates every hour.", 14, "osea") + t(376, 194, "Check now", 14, "osea", 500, "end")
-    out += o(150, 246, 11, "sun") + p("M16 268C70 252 110 276 170 264S300 250 396 270V284Q396 312 368 312H44Q16 312 16 284Z", "wave1")
-    out += fish("cuttle-apps", 300, 246, 44, "osea") + fish("cuttlenotes", 240, 252, 36, "osea")
-    out += p("M16 290C80 278 140 296 210 286S330 280 396 290Q392 312 368 312H44Q20 312 16 290Z", "wave2")
-    y, out = 356, out + t(16, 342, "Up to date", 14, "pt", 600)
-    for kind, name, lines, act, new in (("cuttletube", "CuttleTube", ("YouTube with SponsorBlock",), "Open", "New: Quiet hours"), ("cuttlenotes", "CuttleNotes", ("Notes, drawing, painting,", "documents and slides"), "Open", None),
-                                        ("cuttle-apps", "Cuttle Apps", ("Installs and updates the", "Cuttle apps"), "Open", None)):
-        part, y = entry(y, kind, name, lines, act, new)
-        out += part
-    out += t(16, y + 24, "Not installed", 14, "pt", 600)
-    part, y = entry(y + 38, "cuttlefeed", "CuttleFeed", ("Bluesky, X, Lemmy and RSS", "feeds, laid out like Bluesky", "9.5 MB"), "Install")
-    return out + part + bar()
+    out = status() + t(16, 92, "Cuttle Apps", 24, "s", 500) + i("spark", 276, 72, "v") + i("person", 324, 72, "v") + i("settings", 372, 72, "v")
+    out += r(12, 120, 388, 328, 32, "pc") + t(36, 180, "All your apps are up", 34, "opc", 500) + t(36, 224, "to date", 34, "opc", 500)
+    out += t(36, 260, "Looks for updates every hour.", 16, "opc") + t(36, 283, "Last checked just now", 14, "opc") + r(36, 304, 111, 48, 24, "swell") + t(91.5, 333, "Check now", 15, "opc", 500, "middle")
+    out += o(196, 367, 7, "sun") + "".join(r(195, 355, 2, 3, 1, "sun", f' transform="rotate({n * 45} 196 367)"') for n in range(8))
+    out += p("M12 395C70 386 130 384 190 391S320 396 400 388V416A32 32 0 0 1 368 448H44A32 32 0 0 1 12 416Z", "swell")
+    out += '<g transform="rotate(90 322 405)">' + fish("cuttle-apps", 298, 381, 48, "opc") + "</g>"
+    out += p("M12 412C60 420 90 404 140 408S230 422 290 412S360 404 400 411V416A32 32 0 0 1 368 448H44A32 32 0 0 1 12 416Z", "swell")
+    out += t(25, 500, "Up to date", 23, "s", 500)
+    out += entry(520, "cuttletube", "CuttleTube", (("YouTube with", "v"), ("SponsorBlock", "v"), ("New: Quiet hours", "pt")), "Open")
+    out += entry(636, "cuttlenotes", "CuttleNotes", (("Notes, drawing, painting,", "v"), ("documents and slides", "v")), "Open")
+    out += t(25, 789, "Not installed", 23, "s", 500)
+    return out + entry(809, "cuttlefeed", "CuttleFeed", (("Bluesky, RSS and Lemmy", "v"), ("9.5 MB", "v")), "Install") + bar()
 
 
 SCREENS = {
@@ -348,7 +345,7 @@ SCREENS = {
     "feed-article": (feed_article, "An article from an RSS feed, open in CuttleFeed’s reader"),
     "notes-home": (notes_home, "CuttleNotes, with notes and checklists as coloured cards"),
     "notes-note": (notes_note, "A note about an allotment, with tick boxes and a drawing"),
-    "apps-home": (apps_home, "Cuttle Apps, with three apps up to date and one ready to install"),
+    "apps-home": (apps_home, "Cuttle Apps, with two apps up to date and one ready to install"),
 }
 
 

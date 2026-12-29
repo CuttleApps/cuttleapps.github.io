@@ -7,7 +7,7 @@ import json
 import os
 import urllib.request
 
-ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "ShoalApps")
+ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "CuttleApps")
 # The maintainer's alternate accounts aren't followers to show off.
 HIDDEN = {"aaronateataco2", "calamitycocoa2"}
 
