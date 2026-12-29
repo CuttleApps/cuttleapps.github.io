@@ -51,4 +51,4 @@ the pictures. By 28 December 2026 it was credited on 42 of the 50 changes here, 
 
 ## Licence and support
 
-Free software under the GPL-3.0. If you'd like to give something, there's a [Liberapay page](https://liberapay.com/ShoalApps).
+Free software under the GPL-3.0. If you'd like to give something, there's a [Liberapay page](https://liberapay.com/CuttleApps).
