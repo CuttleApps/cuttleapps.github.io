@@ -6,8 +6,35 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-28T17:42:19Z</updated>
+  <updated>2026-12-29T00:59:34Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>Cuttle Apps build 97</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-97</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-97"/>
+    <published>2026-12-29T00:59:34Z</published>
+    <updated>2026-12-29T00:59:34Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Testing support for testers:&lt;/strong&gt; Cuttle Cinema is here for testers to try. It plays films and shows from sources you add yourself, and it's at an early stage.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 150</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-150</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-150"/>
+    <published>2026-12-28T21:52:02Z</published>
+    <updated>2026-12-28T21:52:02Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vimeo in CuttleTube's own player:&lt;/strong&gt; Most Vimeo videos that anyone may watch now play in the same player as YouTube, with its swipes, speed, captions, queue and history. Copy-protected ones, and those kept to certain sites, still open in Vimeo's player.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Paste a link into search:&lt;/strong&gt; A YouTube or Vimeo link in the search bar opens the video, channel or playlist straight away.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 149</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-149</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-149"/>
+    <published>2026-12-28T19:10:19Z</published>
+    <updated>2026-12-28T19:10:19Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Swipes on the player:&lt;/strong&gt; A short swipe on the player now works even if your finger rests first. A small player stays small when you come back from Shorts, and the message about resuming a video no longer covers it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vimeo videos:&lt;/strong&gt; Share a Vimeo link to CuttleTube to watch it here. It plays in Vimeo's own player, so it can't be downloaded or added to the queue.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Listen without the picture:&lt;/strong&gt; Tap Listen under a video to play only its sound, which uses far less data. It stays that way for the next videos until you tap Watch or close the player.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Keep tapping to seek further:&lt;/strong&gt; After a double tap on the video, keep tapping the same side to go further, ten seconds or your own step at a time.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A Skip button for sponsors:&lt;/strong&gt; Each kind of SponsorBlock segment can now be skipped, left alone, or given a Skip button so you decide. Find them in Settings, under SponsorBlock.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Follow a YouTube playlist:&lt;/strong&gt; Tap the bookmark at the top of a playlist to keep it on the You page. It opens with whatever YouTube has in it now, so new videos are there. It works without an account, and backups include it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Video quality that matches your screen:&lt;/strong&gt; Video quality in Settings has a new choice: Best for this screen. It plays videos and Shorts as sharply as your phone or TV can show them. Videos still step down when the connection can't keep up.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The sleep timer fades out:&lt;/strong&gt; The sleep timer now fades the sound over its last half minute instead of stopping all at once.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleNotes build 57</title>
     <id>tag:shoalapps.github.io,2026:squill/build-57</id>
@@ -297,15 +324,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Say what you're looking for:&lt;/strong&gt; The search bar has a microphone. Your phone's own voice app does the listening, so CuttleTube never asks for the microphone. Your past searches also stay exactly as you typed them, whichever language the app is in.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Cuttle Apps build 83</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-83</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttleapps/releases/tag/build-83"/>
-    <published>2026-12-27T01:01:02Z</published>
-    <updated>2026-12-27T01:01:02Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Take your setup to a new phone:&lt;/strong&gt; Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleTube build 139</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-139</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-139"/>
@@ -313,24 +331,6 @@
     <updated>2026-12-27T00:27:56Z</updated>
     <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer words left in English:&lt;/strong&gt; Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 138</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-138</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-138"/>
-    <published>2026-12-26T23:25:23Z</published>
-    <updated>2026-12-26T23:25:23Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Playlists, your way round:&lt;/strong&gt; Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 137</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-137</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/cuttletube/releases/tag/build-137"/>
-    <published>2026-12-26T22:29:27Z</published>
-    <updated>2026-12-26T22:29:27Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shorts without a connection:&lt;/strong&gt; Opening Shorts just as your connection drops could close the app. It now stays open and tells you what's wrong.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A queue you can shape:&lt;/strong&gt; The queue now shows each video's picture and how long it all takes. Drag a video by its handle to move it, shuffle the lot, or save the queue as a playlist. Removed something by mistake? Undo puts it back where it was.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleFeed build 125</title>

@@ -249,19 +249,73 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 148,
-      "date": "2026-12-28T08:30:27Z",
-      "size": 207818587,
-      "sha256": "e5fee26e4a6fea6aed9e3bfca0826844858eaf0dbbf46f10f98e0136396e8b5c",
-      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-148/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-148",
+      "build": 150,
+      "date": "2026-12-28T21:52:02Z",
+      "size": 207829815,
+      "sha256": "48a2f537ab789565451e8eaa31603489dc9e77949c0991ca5cda7dce459c07e3",
+      "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-150/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-150",
       "phone": {
-        "size": 61450056,
-        "sha256": "e72dede824b65b20a02903b3a98c4302b434f8ff539c68ef3d2a8d028f4d5d06",
-        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-148/CuttleTube-arm64-v8a.apk"
+        "size": 61461284,
+        "sha256": "5ae7af251cf343324a804fc6cb067551cdd2bd10d0864f0c8a440a2bd49fd04f",
+        "url": "https://github.com/ShoalApps/cuttletube/releases/download/build-150/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 150,
+        "date": "2026-12-28T21:52:02Z",
+        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-150",
+        "items": [
+          {
+            "title": "Vimeo in CuttleTube's own player",
+            "body": "Most Vimeo videos that anyone may watch now play in the same player as YouTube, with its swipes, speed, captions, queue and history. Copy-protected ones, and those kept to certain sites, still open in Vimeo's player."
+          },
+          {
+            "title": "Paste a link into search",
+            "body": "A YouTube or Vimeo link in the search bar opens the video, channel or playlist straight away."
+          }
+        ]
+      },
+      {
+        "build": 149,
+        "date": "2026-12-28T19:10:19Z",
+        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-149",
+        "items": [
+          {
+            "title": "Swipes on the player",
+            "body": "A short swipe on the player now works even if your finger rests first. A small player stays small when you come back from Shorts, and the message about resuming a video no longer covers it."
+          },
+          {
+            "title": "Vimeo videos",
+            "body": "Share a Vimeo link to CuttleTube to watch it here. It plays in Vimeo's own player, so it can't be downloaded or added to the queue."
+          },
+          {
+            "title": "Listen without the picture",
+            "body": "Tap Listen under a video to play only its sound, which uses far less data. It stays that way for the next videos until you tap Watch or close the player."
+          },
+          {
+            "title": "Keep tapping to seek further",
+            "body": "After a double tap on the video, keep tapping the same side to go further, ten seconds or your own step at a time."
+          },
+          {
+            "title": "A Skip button for sponsors",
+            "body": "Each kind of SponsorBlock segment can now be skipped, left alone, or given a Skip button so you decide. Find them in Settings, under SponsorBlock."
+          },
+          {
+            "title": "Follow a YouTube playlist",
+            "body": "Tap the bookmark at the top of a playlist to keep it on the You page. It opens with whatever YouTube has in it now, so new videos are there. It works without an account, and backups include it."
+          },
+          {
+            "title": "Video quality that matches your screen",
+            "body": "Video quality in Settings has a new choice: Best for this screen. It plays videos and Shorts as sharply as your phone or TV can show them. Videos still step down when the connection can't keep up."
+          },
+          {
+            "title": "The sleep timer fades out",
+            "body": "The sleep timer now fades the sound over its last half minute instead of stopping all at once."
+          }
+        ]
+      },
       {
         "build": 148,
         "date": "2026-12-28T08:30:27Z",
@@ -389,32 +443,6 @@
           {
             "title": "Fewer words left in English",
             "body": "Around 80 phrases in Settings, playlists, downloads and offline messages always appeared in English. They're now translated in 13 languages, and waiting account actions have proper names."
-          }
-        ]
-      },
-      {
-        "build": 138,
-        "date": "2026-12-26T23:25:23Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-138",
-        "items": [
-          {
-            "title": "Playlists, your way round",
-            "body": "Drag videos in your own playlists into any order by their handles, just like the queue. The three dots now remove a video, with an Undo, and can download it or play it next."
-          }
-        ]
-      },
-      {
-        "build": 137,
-        "date": "2026-12-26T22:29:27Z",
-        "page": "https://github.com/ShoalApps/cuttletube/releases/tag/build-137",
-        "items": [
-          {
-            "title": "Shorts without a connection",
-            "body": "Opening Shorts just as your connection drops could close the app. It now stays open and tells you what's wrong."
-          },
-          {
-            "title": "A queue you can shape",
-            "body": "The queue now shows each video's picture and how long it all takes. Drag a video by its handle to move it, shuffle the lot, or save the queue as a playlist. Removed something by mistake? Undo puts it back where it was."
           }
         ]
       }
@@ -572,14 +600,25 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 96,
-      "date": "2026-12-28T17:34:01Z",
-      "size": 7257247,
-      "sha256": "f84a2f53bf3dfc840e71469efc195bb7e6b4d64c52e6ff8d63a82e75a4574b75",
-      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-96/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-96"
+      "build": 97,
+      "date": "2026-12-29T00:59:34Z",
+      "size": 7259843,
+      "sha256": "b3a2c00e3d11f39aee7f750a8fa077c99ecc8414515dae5063a68cab658add38",
+      "url": "https://github.com/ShoalApps/cuttleapps/releases/download/build-97/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-97"
     },
     "notes": [
+      {
+        "build": 97,
+        "date": "2026-12-29T00:59:34Z",
+        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-97",
+        "items": [
+          {
+            "title": "Testing support for testers",
+            "body": "Cuttle Cinema is here for testers to try. It plays films and shows from sources you add yourself, and it's at an early stage."
+          }
+        ]
+      },
       {
         "build": 96,
         "date": "2026-12-28T17:34:01Z",
@@ -742,17 +781,6 @@
           {
             "title": "Downloads that don't get stuck",
             "body": "When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was."
-          }
-        ]
-      },
-      {
-        "build": 83,
-        "date": "2026-12-27T01:01:02Z",
-        "page": "https://github.com/ShoalApps/cuttleapps/releases/tag/build-83",
-        "items": [
-          {
-            "title": "Take your setup to a new phone",
-            "body": "Settings can save your apps and settings to a file. Open it on another phone, there or while setting Cuttle Apps up, and everything is as you had it, with your apps one tap away. Your accounts stay out of the file."
           }
         ]
       }
