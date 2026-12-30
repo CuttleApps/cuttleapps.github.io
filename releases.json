@@ -249,19 +249,29 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 153,
-      "date": "2026-12-29T18:56:58Z",
-      "size": 209530306,
-      "sha256": "3e7ccffdf3bb3956ac414c3c9eaed2123d2b6ba6c94050ee9a7c4b9fc54f8841",
-      "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-153/CuttleTube.apk",
-      "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-153",
+      "build": 154,
+      "date": "2026-12-30T02:36:56Z",
+      "size": 209530078,
+      "sha256": "dfeeea94ea73a120b359f2813c84dc457740c5363f0333400d4227f83a37a08b",
+      "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-154/CuttleTube.apk",
+      "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-154",
       "phone": {
-        "size": 63161771,
-        "sha256": "15b8fd77f7f4959b7719a51e041bba892025a780dac1edd71f738441dba333ec",
-        "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-153/CuttleTube-arm64-v8a.apk"
+        "size": 63161547,
+        "sha256": "91d2ba1e2fb59aca372133488d4d597d81be94a89623b9f3ca1e6d2bcf9e8976",
+        "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-154/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 154,
+        "date": "2026-12-30T02:36:56Z",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-154",
+        "items": [
+          {
+            "body": "Follow the organisation to CuttleApps (#87) [skip ci]"
+          }
+        ]
+      },
       {
         "build": 153,
         "date": "2026-12-29T18:56:58Z",
@@ -450,31 +460,30 @@
             "body": "Subscriptions are now sorted under Today, Yesterday, This week and so on. The new button at the top shows only today's videos, the ones you haven't watched, the ones you started, or what's live."
           }
         ]
-      },
-      {
-        "build": 142,
-        "date": "2026-12-27T03:34:59Z",
-        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-142",
-        "items": [
-          {
-            "title": "Easier on the eyes",
-            "body": "Titles and buttons on Shorts stay readable over pale videos. In search, the keyboard stays away once your results are up, even after you change the filters."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 132,
-      "date": "2026-12-29T18:57:35Z",
+      "build": 133,
+      "date": "2026-12-30T02:57:45Z",
       "size": 10843862,
-      "sha256": "2e175af28cc936ab742ac7605011d5c57041dd99869c9257d0b4544a2d4e83ad",
-      "url": "https://github.com/CuttleApps/cuttlefeed/releases/download/build-132/CuttleFeed.apk",
-      "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-132"
+      "sha256": "1ec74b198544d8900f249b98d5e3749111506b99eedb486f8a4e4afc0e5290a2",
+      "url": "https://github.com/CuttleApps/cuttlefeed/releases/download/build-133/CuttleFeed.apk",
+      "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-133"
     },
     "notes": [
+      {
+        "build": 133,
+        "date": "2026-12-30T02:57:45Z",
+        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-133",
+        "items": [
+          {
+            "body": "Follow the organisation to CuttleApps (#63) [skip ci]"
+          }
+        ]
+      },
       {
         "build": 132,
         "date": "2026-12-29T18:57:35Z",
@@ -613,17 +622,6 @@
           {
             "title": "Find podcasts by name",
             "body": "Under Feeds, RSS, tap Find podcasts and type a name. Links from Apple Podcasts work as well: paste one where you'd add a website."
-          }
-        ]
-      },
-      {
-        "build": 121,
-        "date": "2026-12-26T13:40:26Z",
-        "page": "https://github.com/CuttleApps/cuttlefeed/releases/tag/build-121",
-        "items": [
-          {
-            "title": "Download episodes",
-            "body": "Keep podcast episodes on your phone and listen without a connection. The button is beside Listen to this episode, and downloaded episodes get their own list next to Starred."
           }
         ]
       }
