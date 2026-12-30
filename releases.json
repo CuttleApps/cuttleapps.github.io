@@ -2,12 +2,12 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 58,
-      "date": "2026-12-29T18:17:47Z",
-      "size": 5663325,
-      "sha256": "b7bd777bdc239b00b6ba019defe6358b7a29d89380e2a850a5503ed1b9766031",
-      "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/build-58/CuttleNotes.apk",
-      "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-58"
+      "build": 59,
+      "date": "2026-12-30T06:28:14Z",
+      "size": 5663333,
+      "sha256": "be7122d86cf7d70c768771c8bb6d4f5b6ce4a583737ba3e51583c2e8eaa2a61e",
+      "url": "https://github.com/CuttleApps/cuttlenotes/releases/download/build-59/CuttleNotes.apk",
+      "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-59"
     },
     "desktop": [
       {
@@ -60,6 +60,16 @@
       }
     ],
     "notes": [
+      {
+        "build": 59,
+        "date": "2026-12-30T06:28:14Z",
+        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-59",
+        "items": [
+          {
+            "body": "Follow the organisation to CuttleApps (#27) [skip ci]"
+          }
+        ]
+      },
       {
         "build": 57,
         "date": "2026-12-28T17:42:19Z",
@@ -218,29 +228,6 @@
           {
             "title": "A much smaller download",
             "body": "The same app with the unused parts of its libraries taken out. Every release is now used on a test phone, updating from an old version, before it's published."
-          }
-        ]
-      },
-      {
-        "build": 42,
-        "date": "2026-12-25T00:02:00Z",
-        "page": "https://github.com/CuttleApps/cuttlenotes/releases/tag/build-42",
-        "items": [
-          {
-            "title": "Squill is now CuttleNotes",
-            "body": "A new name and icon, and part of Cuttle Apps, which was called Shoal. Your notes, settings, folders and paired devices all stay as they were, and this installs as a normal update."
-          },
-          {
-            "title": "Tick things off from the list",
-            "body": "Checklists show their first few items on the card, and you can tick them without opening the note."
-          },
-          {
-            "title": "One New button",
-            "body": "Notes, checklists, drawings, paintings and presentations all start from the same place."
-          },
-          {
-            "title": "Search up top",
-            "body": "The search bar is always there above your notes."
           }
         ]
       }
