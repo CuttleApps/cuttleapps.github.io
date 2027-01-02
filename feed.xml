@@ -6,8 +6,35 @@
   <link rel="self" type="application/atom+xml" href="https://cuttleapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cuttleapps.github.io/news.html"/>
   <icon>https://cuttleapps.github.io/logo.svg</icon>
-  <updated>2026-12-30T06:28:14Z</updated>
+  <updated>2027-01-02T08:40:23Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 156</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-156</id>
+    <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttletube/releases/tag/build-156"/>
+    <published>2027-01-02T08:40:23Z</published>
+    <updated>2027-01-02T08:40:23Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A better small window:&lt;/strong&gt; Picture-in-picture now takes the shape of the video, so tall videos have no black sides. If background play is off, turning the screen off pauses it. The screen also stays on while a video is still loading.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 99</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-99</id>
+    <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttleapps/releases/tag/build-99"/>
+    <published>2027-01-02T08:24:34Z</published>
+    <updated>2027-01-02T08:24:34Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Follow the organisation to CuttleApps&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleCinema build 25</title>
+    <id>tag:shoalapps.github.io,2026:cinema/build-25</id>
+    <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttlecinema/releases/tag/build-25"/>
+    <published>2027-01-02T08:21:02Z</published>
+    <updated>2027-01-02T08:21:02Z</updated>
+    <category term="cinema" label="CuttleCinema"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;CuttleCinema for computers:&lt;/strong&gt; An early version for Linux, Windows and Macs with Apple processors, with the same sources as on your phone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nuvio syncs by itself:&lt;/strong&gt; Whenever you come back to the app, every few minutes while it's open and every few hours while it's closed. You can turn that off on the Nuvio page in Settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Episodes start after the intro:&lt;/strong&gt; When an intro at the start would be skipped, it isn't loaded first. Watch intro still takes you back to it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A better small window:&lt;/strong&gt; It takes the shape of the film and has its own buttons. The player also shows the show's logo and which episode is on.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting:&lt;/strong&gt; Tap an episode to play it. The next one is got ready early, and changing sound or subtitles no longer downloads the film again.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Play on a TV:&lt;/strong&gt; With Google Cast or AirPlay, on the same Wi-Fi.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleNotes build 59</title>
     <id>tag:shoalapps.github.io,2026:squill/build-59</id>
@@ -342,15 +369,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A sky over the sea:&lt;/strong&gt; The sun crosses the home screen by day, the horizon turns red in the evening, and stars and the moon come out at night. The moon has its real phase.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 143</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-143</id>
-    <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttletube/releases/tag/build-143"/>
-    <published>2026-12-27T04:36:52Z</published>
-    <updated>2026-12-27T04:36:52Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Catch up in order:&lt;/strong&gt; Subscriptions are now sorted under Today, Yesterday, This week and so on. The new button at the top shows only today's videos, the ones you haven't watched, the ones you started, or what's live.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>Cuttle Apps build 85</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-85</id>
     <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttleapps/releases/tag/build-85"/>
@@ -358,15 +376,6 @@
     <updated>2026-12-27T03:51:44Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Easier to read:&lt;/strong&gt; With very large text, buttons move under the words instead of squeezing them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better in 18 more languages:&lt;/strong&gt; Machine translations that made no sense are gone. The main screens are rewritten in Arabic, Bulgarian, Catalan, Chinese, Czech, Danish, Finnish, Greek, Hebrew, Hindi, Hungarian, Indonesian, Norwegian, Persian, Romanian, Slovak, Ukrainian and Vietnamese.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 84</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-84</id>
-    <link rel="alternate" type="text/html" href="https://github.com/CuttleApps/cuttleapps/releases/tag/build-84"/>
-    <published>2026-12-27T02:36:21Z</published>
-    <updated>2026-12-27T02:36:21Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fewer notifications:&lt;/strong&gt; Turn it on in Settings to hear about waiting updates at most once a day. Updates that go in by themselves then arrive without a sound.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads that don't get stuck:&lt;/strong&gt; When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleFeed build 125</title>

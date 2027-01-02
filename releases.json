@@ -236,19 +236,30 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 154,
-      "date": "2026-12-30T02:36:56Z",
-      "size": 209530078,
-      "sha256": "dfeeea94ea73a120b359f2813c84dc457740c5363f0333400d4227f83a37a08b",
-      "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-154/CuttleTube.apk",
-      "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-154",
+      "build": 156,
+      "date": "2027-01-02T08:40:23Z",
+      "size": 209530706,
+      "sha256": "c1998b6c079892935ebb2d6e69210822e4f24b02a0da2a3debb13d354cc3b7bb",
+      "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-156/CuttleTube.apk",
+      "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-156",
       "phone": {
-        "size": 63161547,
-        "sha256": "91d2ba1e2fb59aca372133488d4d597d81be94a89623b9f3ca1e6d2bcf9e8976",
-        "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-154/CuttleTube-arm64-v8a.apk"
+        "size": 63162171,
+        "sha256": "f9fc51e1d943524ca858ad0a41423b6c6a061e8bd6703be4ec0b538e3849628d",
+        "url": "https://github.com/CuttleApps/cuttletube/releases/download/build-156/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 156,
+        "date": "2027-01-02T08:40:23Z",
+        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-156",
+        "items": [
+          {
+            "title": "A better small window",
+            "body": "Picture-in-picture now takes the shape of the video, so tall videos have no black sides. If background play is off, turning the screen off pauses it. The screen also stays on while a video is still loading."
+          }
+        ]
+      },
       {
         "build": 154,
         "date": "2026-12-30T02:36:56Z",
@@ -436,17 +447,6 @@
             "body": "In languages other than English, the line under every video mixed English with misplaced words. View counts and dates now read the way your language writes them, and titles and channel names are left alone."
           }
         ]
-      },
-      {
-        "build": 143,
-        "date": "2026-12-27T04:36:52Z",
-        "page": "https://github.com/CuttleApps/cuttletube/releases/tag/build-143",
-        "items": [
-          {
-            "title": "Catch up in order",
-            "body": "Subscriptions are now sorted under Today, Yesterday, This week and so on. The new button at the top shows only today's videos, the ones you haven't watched, the ones you started, or what's live."
-          }
-        ]
       }
     ]
   },
@@ -617,63 +617,105 @@
   "cinema": {
     "name": "CuttleCinema",
     "latest": {
-      "build": 24,
-      "date": "2026-12-29T22:55:09Z",
-      "size": 79722244,
-      "sha256": "87d984d93e7dc027c288d4c1ceb6e0185ed5a09e41eb98ccf7c286ed7fbfca8c",
-      "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-24/CuttleCinema.apk",
-      "page": "https://github.com/CuttleApps/cuttlecinema/releases/tag/build-24",
+      "build": 25,
+      "date": "2027-01-02T08:21:02Z",
+      "size": 79722268,
+      "sha256": "e3133db96fcbd230a8003c86f9a85f17123f497e6657f5a2bffdcf0a0e79a017",
+      "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-25/CuttleCinema.apk",
+      "page": "https://github.com/CuttleApps/cuttlecinema/releases/tag/build-25",
       "phone": {
-        "size": 23161412,
-        "sha256": "08b4b936887d82975a2f9788d1e51d6bb0d73c25b6fe41aca99560a3ca910887",
-        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-24/CuttleCinema-arm64-v8a.apk"
+        "size": 23161432,
+        "sha256": "44cadd1790b49afd7383f7002556e04b30e7654c48f43aa58cefa9dfc1d09683",
+        "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/build-25/CuttleCinema-arm64-v8a.apk"
       }
     },
     "desktop": [
       {
         "name": "CuttleCinema-linux.AppImage",
         "size": 215038456,
-        "sha256": "1b90780ef3cc58dd9081366571eb66c5e98a74cd1962c6c67035c1634e28a215",
+        "sha256": "d28ee2a69b9d89a21f9ab8d95ee6196041e01ef4984cee90d5ff46399e739043",
         "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.AppImage"
       },
       {
         "name": "CuttleCinema-linux.deb",
-        "size": 195400704,
-        "sha256": "bd6b6b33dbc2601adfd2bed88013cf0f38ed68da0f849d36b4588fa4d837e5b4",
+        "size": 195400344,
+        "sha256": "6806f388fa6aec0f4ab1e76e1a3b9c9060de518a3dbbd7aa358c2f64382e7487",
         "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.deb"
       },
       {
         "name": "CuttleCinema-linux.tar.gz",
-        "size": 224530227,
-        "sha256": "3deca86c8a8119b7bae28d41a106ed902e85cc86a207899558e4edda0dde34f8",
+        "size": 224529753,
+        "sha256": "30fd4632b4aa315504a44475e3106cd870c8bc303ba4d0ecf4d022dded0a68e1",
         "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-linux.tar.gz"
       },
       {
         "name": "CuttleCinema-mac.dmg",
-        "size": 124498585,
-        "sha256": "cd6cecf52a26c8a03296132bcf911cf61d1bf3fca29811f0d2a4f03bf4f01200",
+        "size": 124489963,
+        "sha256": "b93012731c687363eeda38ab71206e3437e3ce33677fa67bf4bdd3266f0f717a",
         "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-mac.dmg"
       },
       {
         "name": "CuttleCinema-windows.msi",
         "size": 160001924,
-        "sha256": "977f6eb5056613c5509f4ed732e5cd2d20d2c45ff0f2a916b3932c0af9d9b3b5",
+        "sha256": "cc6d5e4e7f722da8af3c5c85352be3f1ebb71a657e46242a5cc36c4872139cf8",
         "url": "https://github.com/CuttleApps/cuttlecinema/releases/download/desktop-latest/CuttleCinema-windows.msi"
       }
     ],
-    "notes": []
+    "notes": [
+      {
+        "build": 25,
+        "date": "2027-01-02T08:21:02Z",
+        "page": "https://github.com/CuttleApps/cuttlecinema/releases/tag/build-25",
+        "items": [
+          {
+            "title": "CuttleCinema for computers",
+            "body": "An early version for Linux, Windows and Macs with Apple processors, with the same sources as on your phone."
+          },
+          {
+            "title": "Nuvio syncs by itself",
+            "body": "Whenever you come back to the app, every few minutes while it's open and every few hours while it's closed. You can turn that off on the Nuvio page in Settings."
+          },
+          {
+            "title": "Episodes start after the intro",
+            "body": "When an intro at the start would be skipped, it isn't loaded first. Watch intro still takes you back to it."
+          },
+          {
+            "title": "A better small window",
+            "body": "It takes the shape of the film and has its own buttons. The player also shows the show's logo and which episode is on."
+          },
+          {
+            "title": "Less waiting",
+            "body": "Tap an episode to play it. The next one is got ready early, and changing sound or subtitles no longer downloads the film again."
+          },
+          {
+            "title": "Play on a TV",
+            "body": "With Google Cast or AirPlay, on the same Wi-Fi."
+          }
+        ]
+      }
+    ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 98,
-      "date": "2026-12-29T22:04:10Z",
-      "size": 7259763,
-      "sha256": "c4145b17f42675753e636f6322fec0228c8fd034f8df8476831387798fd32e73",
-      "url": "https://github.com/CuttleApps/cuttleapps/releases/download/build-98/CuttleApps.apk",
-      "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-98"
+      "build": 99,
+      "date": "2027-01-02T08:24:34Z",
+      "size": 7259787,
+      "sha256": "e6c2db6e3d60516cd07b480c046704f98a2dd854fb1b5df915952d9c594ffe73",
+      "url": "https://github.com/CuttleApps/cuttleapps/releases/download/build-99/CuttleApps.apk",
+      "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-99"
     },
     "notes": [
+      {
+        "build": 99,
+        "date": "2027-01-02T08:24:34Z",
+        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-99",
+        "items": [
+          {
+            "body": "Follow the organisation to CuttleApps"
+          }
+        ]
+      },
       {
         "build": 97,
         "date": "2026-12-29T00:59:34Z",
@@ -832,21 +874,6 @@
           {
             "title": "Better in 18 more languages",
             "body": "Machine translations that made no sense are gone. The main screens are rewritten in Arabic, Bulgarian, Catalan, Chinese, Czech, Danish, Finnish, Greek, Hebrew, Hindi, Hungarian, Indonesian, Norwegian, Persian, Romanian, Slovak, Ukrainian and Vietnamese."
-          }
-        ]
-      },
-      {
-        "build": 84,
-        "date": "2026-12-27T02:36:21Z",
-        "page": "https://github.com/CuttleApps/cuttleapps/releases/tag/build-84",
-        "items": [
-          {
-            "title": "Fewer notifications",
-            "body": "Turn it on in Settings to hear about waiting updates at most once a day. Updates that go in by themselves then arrive without a sound."
-          },
-          {
-            "title": "Downloads that don't get stuck",
-            "body": "When a connection goes quiet part-way, as mobile data sometimes does, the download asks again after 20 seconds and carries on from where it was."
           }
         ]
       }
